@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "release": "v2.4D.19.2",
- "updated_at": "2026-11-29T02:41:32.403852+00:00",
+ "updated_at": "2026-11-29T11:02:04.923559+00:00",
  "mode": "observation_and_offline_drills",
  "feed_outcomes": {
   "aggregator": {
    "total": 121,
-   "successful_nonempty": 108,
-   "successful_empty": 13,
+   "successful_nonempty": 110,
+   "successful_empty": 11,
    "transport_failure": 0,
    "unknown_item_count": 0,
    "unknown_status": 0,
@@ -20,25 +20,39 @@
     "google/environment/AU",
     "google/environment/NG",
     "google/environment/CA",
-    "google/hazards/NG",
     "google/hazards/BR",
     "google/science/GB",
-    "google/science/NG",
-    "google/science/CA"
+    "google/science/NG"
    ],
    "failure_samples": []
   },
   "publisher": {
    "total": 52,
-   "successful_nonempty": 49,
+   "successful_nonempty": 45,
    "successful_empty": 0,
-   "transport_failure": 3,
+   "transport_failure": 7,
    "unknown_item_count": 0,
    "unknown_status": 0,
    "empty_samples": [],
    "failure_samples": [
     {
+     "source": "direct/France24",
+     "error": ""
+    },
+    {
      "source": "direct/CBC World",
+     "error": ""
+    },
+    {
+     "source": "direct/ReliefWeb Updates",
+     "error": ""
+    },
+    {
+     "source": "direct/France24 FR",
+     "error": ""
+    },
+    {
+     "source": "direct/France24 ES",
      "error": ""
     },
     {
@@ -106,7 +120,7 @@
     "google_successful_empty": 0
    }
   ],
-  "frozen_snapshot_fingerprint": "b1e10a756bfb9a7b240fed5f49b4dca239d91de60434f96d28d30cb9e6dc1b03",
+  "frozen_snapshot_fingerprint": "ef9379f0f0947395e8e212e0b261ac3ec1ee67726dc05fe26e7253d49fda7fc4",
   "note": "Synthetic in-memory scenarios confirm gate decisions and snapshot immutability; they do not simulate network fetches, GitHub commits, or guarantee future source availability."
  },
  "limits": [
