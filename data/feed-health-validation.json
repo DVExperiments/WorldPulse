@@ -1,40 +1,37 @@
 {
  "schema": 1,
  "release": "v2.4D.19.2",
- "updated_at": "2026-12-01T12:19:19.758559+00:00",
+ "updated_at": "2026-12-02T11:21:25.460255+00:00",
  "mode": "observation_and_offline_drills",
  "feed_outcomes": {
   "aggregator": {
    "total": 121,
-   "successful_nonempty": 116,
-   "successful_empty": 5,
+   "successful_nonempty": 115,
+   "successful_empty": 6,
    "transport_failure": 0,
    "unknown_item_count": 0,
    "unknown_status": 0,
    "empty_samples": [
-    "google/environment/GB",
-    "google/environment/AU",
-    "google/environment/NG",
-    "google/environment/CA",
+    "google/politics/GB",
+    "google/politics/AU",
+    "google/politics/NG",
+    "google/politics/CA",
+    "google/hazards/BR",
     "google/society/BR"
    ],
    "failure_samples": []
   },
   "publisher": {
    "total": 52,
-   "successful_nonempty": 49,
+   "successful_nonempty": 50,
    "successful_empty": 0,
-   "transport_failure": 3,
+   "transport_failure": 2,
    "unknown_item_count": 0,
    "unknown_status": 0,
    "empty_samples": [],
    "failure_samples": [
     {
      "source": "direct/CBC World",
-     "error": ""
-    },
-    {
-     "source": "direct/UN News",
      "error": ""
     },
     {
@@ -98,7 +95,7 @@
     "google_successful_empty": 0
    }
   ],
-  "frozen_snapshot_fingerprint": "5536b2110470ffef93640eecf019bbdf398cd6e10f91e010a5ec5441c231753e",
+  "frozen_snapshot_fingerprint": "14529a9a09bbae0f86491e8780638563893d942041b8c4ff444b101b821576c4",
   "note": "Synthetic in-memory scenarios confirm gate decisions and snapshot immutability; they do not simulate network fetches, GitHub commits, or guarantee future source availability."
  },
  "limits": [
