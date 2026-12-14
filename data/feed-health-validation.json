@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "release": "v2.4D.19.2",
- "updated_at": "2026-12-13T07:58:56.626780+00:00",
+ "updated_at": "2026-12-13T23:50:56.307725+00:00",
  "mode": "observation_and_offline_drills",
  "feed_outcomes": {
   "aggregator": {
    "total": 121,
-   "successful_nonempty": 104,
-   "successful_empty": 17,
+   "successful_nonempty": 103,
+   "successful_empty": 18,
    "transport_failure": 0,
    "unknown_item_count": 0,
    "unknown_status": 0,
@@ -16,31 +16,35 @@
     "google/politics/AU",
     "google/politics/NG",
     "google/politics/CA",
-    "google/environment/GB",
-    "google/environment/AU",
-    "google/environment/NG",
-    "google/environment/CA",
+    "google/hazards/US",
     "google/hazards/GB",
+    "google/hazards/IN",
     "google/hazards/AU",
+    "google/hazards/ZA",
     "google/hazards/NG",
+    "google/hazards/PH",
     "google/hazards/CA",
     "google/hazards/BR",
-    "google/science/GB",
-    "google/science/AU"
+    "google/hazards/KE",
+    "google/science/GB"
    ],
    "failure_samples": []
   },
   "publisher": {
    "total": 52,
-   "successful_nonempty": 49,
+   "successful_nonempty": 48,
    "successful_empty": 0,
-   "transport_failure": 3,
+   "transport_failure": 4,
    "unknown_item_count": 0,
    "unknown_status": 0,
    "empty_samples": [],
    "failure_samples": [
     {
      "source": "direct/CBC World",
+     "error": ""
+    },
+    {
+     "source": "direct/ReliefWeb Updates",
      "error": ""
     },
     {
@@ -108,7 +112,7 @@
     "google_successful_empty": 0
    }
   ],
-  "frozen_snapshot_fingerprint": "bcf7c171761bb6a60696ec91d7f6af5e678047840a9edf9c27802fd43749f63f",
+  "frozen_snapshot_fingerprint": "d0d32c42cef5a7c79f97fcdbfa1790d3d209fca66b447d3b2bb3e8fb97aaa29d",
   "note": "Synthetic in-memory scenarios confirm gate decisions and snapshot immutability; they do not simulate network fetches, GitHub commits, or guarantee future source availability."
  },
  "limits": [
