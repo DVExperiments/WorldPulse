@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "release": "v2.4D.19.2",
- "updated_at": "2026-12-16T05:15:16.668301+00:00",
+ "updated_at": "2026-12-16T16:05:42.522528+00:00",
  "mode": "observation_and_offline_drills",
  "feed_outcomes": {
   "aggregator": {
    "total": 121,
-   "successful_nonempty": 112,
-   "successful_empty": 9,
+   "successful_nonempty": 108,
+   "successful_empty": 13,
    "transport_failure": 0,
    "unknown_item_count": 0,
    "unknown_status": 0,
@@ -20,15 +20,19 @@
     "google/environment/AU",
     "google/environment/NG",
     "google/environment/CA",
+    "google/hazards/GB",
+    "google/hazards/AU",
+    "google/hazards/NG",
+    "google/hazards/CA",
     "google/hazards/BR"
    ],
    "failure_samples": []
   },
   "publisher": {
    "total": 52,
-   "successful_nonempty": 49,
+   "successful_nonempty": 48,
    "successful_empty": 0,
-   "transport_failure": 3,
+   "transport_failure": 4,
    "unknown_item_count": 0,
    "unknown_status": 0,
    "empty_samples": [],
@@ -38,11 +42,15 @@
      "error": ""
     },
     {
-     "source": "direct/DW Español",
+     "source": "direct/NASA News",
      "error": ""
     },
     {
-     "source": "direct/Inter Press Service Headlines",
+     "source": "direct/France24 ES",
+     "error": ""
+    },
+    {
+     "source": "direct/DW Español",
      "error": ""
     }
    ]
@@ -102,7 +110,7 @@
     "google_successful_empty": 0
    }
   ],
-  "frozen_snapshot_fingerprint": "051aff3d2f0d506f616ad2c4fb58c7e454adc0ec2c2a66a2f542df9626876789",
+  "frozen_snapshot_fingerprint": "4ea02f473f9e278a0de9e8e40aae67fb8e4c8ec2d6808063506934b865974260",
   "note": "Synthetic in-memory scenarios confirm gate decisions and snapshot immutability; they do not simulate network fetches, GitHub commits, or guarantee future source availability."
  },
  "limits": [
