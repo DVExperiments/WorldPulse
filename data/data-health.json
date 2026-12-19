@@ -1,122 +1,127 @@
 {
  "schema": 1,
- "updated_at": "2026-12-19T13:16:03.041681+00:00",
+ "updated_at": "2026-12-19T17:41:53.569913+00:00",
  "feeds_total": 173,
- "feeds_ok": 170,
+ "feeds_ok": 165,
  "feeds_failed": [
   "direct/CBC World",
-  "direct/UN News",
-  "direct/DW Español"
+  "direct/ReliefWeb Updates",
+  "direct/DW Español",
+  "direct/AllAfrica West Africa",
+  "direct/AllAfrica East Africa",
+  "direct/AllAfrica Central Africa",
+  "direct/AllAfrica Southern Africa",
+  "direct/Inter Press Service Headlines"
  ],
  "google_feeds_by_region": {
   "US": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 134
+   "mapped_pre_dedupe": 132
   },
   "GB": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 104
+   "mapped_pre_dedupe": 98
   },
   "IN": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 143
+   "mapped_pre_dedupe": 138
   },
   "AU": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 104
+   "mapped_pre_dedupe": 91
   },
   "ZA": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 138
+   "mapped_pre_dedupe": 128
   },
   "NG": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 109
+   "mapped_pre_dedupe": 87
   },
   "PH": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 137
+   "mapped_pre_dedupe": 132
   },
   "CA": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 101
+   "mapped_pre_dedupe": 90
   },
   "BR": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 77
+   "mapped_pre_dedupe": 82
   },
   "MX": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 232
+   "mapped_pre_dedupe": 213
   },
   "KE": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 135
+   "mapped_pre_dedupe": 122
   }
  },
  "mapped_articles_by_category": {
-  "health": 103,
-  "education": 93,
-  "economy": 99,
-  "science": 49,
-  "community": 216,
-  "conflict": 65,
-  "politics": 63,
-  "rights": 24,
-  "society": 36,
-  "hazards": 15,
-  "environment": 36
+  "education": 89,
+  "health": 100,
+  "science": 46,
+  "economy": 80,
+  "conflict": 53,
+  "rights": 26,
+  "community": 169,
+  "politics": 53,
+  "society": 33,
+  "environment": 33,
+  "hazards": 10
  },
  "mapped_articles_by_location_precision": {
-  "country": 436,
-  "place": 343,
-  "region": 20
+  "country": 367,
+  "place": 308,
+  "region": 17
  },
  "location_evidence_counts": {
-  "headline": 656,
-  "description": 143
+  "description": 140,
+  "headline": 552
  },
  "geographic_quadrants": {
-  "NE": 359,
-  "NW": 247,
-  "SW": 126,
-  "SE": 67
+  "NE": 326,
+  "NW": 212,
+  "SW": 110,
+  "SE": 44
  },
- "geo_signal_count": 465,
- "mapped_total": 799,
+ "geo_signal_count": 413,
+ "mapped_total": 692,
  "geo_match_rate_note": "Do not divide mapped records by total fetched: repeat entries, missing timestamps and expired items distort the rate.",
- "unmapped_sample_count": 1719,
- "unmapped_distinct_titles": 822,
+ "unmapped_sample_count": 1524,
+ "unmapped_distinct_titles": 748,
  "unmapped_by_feed": {
-  "Google News MX": 248,
-  "Google News US": 181,
-  "Google News IN": 178,
-  "Google News PH": 177,
-  "Google News BR": 175,
-  "Google News ZA": 172,
-  "Google News KE": 169,
-  "Google News NG": 82,
-  "Google News AU": 80,
-  "Google News GB": 79,
-  "Google News CA": 77,
+  "Google News MX": 247,
+  "Google News BR": 148,
+  "Google News IN": 146,
+  "Google News US": 143,
+  "Google News PH": 141,
+  "Google News ZA": 139,
+  "Google News KE": 139,
+  "Google News NG": 87,
+  "Google News AU": 81,
+  "Google News GB": 80,
+  "Google News CA": 79,
   "ABC Australia": 15,
-  "BBC World": 10,
-  "France24 ES": 9,
+  "France24 ES": 10,
+  "BBC World": 9,
   "RNZ National": 8,
-  "NASA News": 8,
-  "France24 FR": 6,
-  "The Conversation France": 6
+  "France24 FR": 8,
+  "BBC Brasil": 7,
+  "The Guardian World": 5
  },
  "unmapped_examples": [
   {
@@ -128,22 +133,6 @@
    "description_excerpt": " Schools That Invest in AI Tools for Teachers See Gains in Student Achievement    Governing "
   },
   {
-   "title": "American Heart Association and American Stroke Association Recognize Nine AHN Hospitals for Excellence in Heart and Stroke Care",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPNFZWSlQ2NTZ6TXV0UjUySVJKWC1iRUVQNG54M1F5UHc1SlhTYW5ncHRNQnlsdHBWRTZ0di15TVZsTnRjTWw5UV9VaVRWQkZFNnFLS09LRFlFWnJLbGp3SFFoaU1OYzZPbktxbUxxTDZDMjdWQy0wdUsyUFJxRHlOdl8waWJyR2FTZ00tWksxdkY5V0hmWUQ2eHQtUU5tRjQ3cUo3YnZuUm1MRnlZVXBvR3A3NkdJNk1HZHh3WUlQRGJ0YUpmN2RDbGdFdUFxTHo4cHBWY0ZMWHlZNXVOQTU2cVg4cFVXRHlXVGlKNzQwYzBXbUtsWjJTSFZ5UVFCVUEyWjNBTXhxV2xtTlZlM1ZaRw?oc=5",
-   "publisher": "PR Newswire",
-   "feed_occurrences": 10,
-   "feed_count": 5,
-   "description_excerpt": " American Heart Association and American Stroke Association Recognize Nine AHN Hospitals for Excellence in Heart and Stroke Care    PR Newswire "
-  },
-  {
-   "title": "A generation at its boiling point",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZUGw3Q0RqbHdTLVNacWk1MzZxUFBDUXBMQmlucW9VcXZWV2R4eUVrVi1yVk1FSl92cFItYTlKbGtiUm55QTRINWljajU4NFhfLWpiS3ZDMXJkWjZXZ0llbG80dXVESVJFNWg5T2Y2ckJ0bGU2SXhRR0FaTWw?oc=5",
-   "publisher": "GZERO Media",
-   "feed_occurrences": 9,
-   "feed_count": 5,
-   "description_excerpt": " A generation at its boiling point    GZERO Media "
-  },
-  {
    "title": "How did John Wilkes win election as the member of Parliament for Middlesex in 1768?",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTEFwMHQ1TmtpeU9kRWYzRUVncnNPcEdLZ3c0V1NVcEtVbnZRNzR3aGZTSVRNamN2UXFJNU5kdmp2eEpibXVieFJkdXRzUUFxSHJNaFMwLUhBMTFrY2xYRnlmNkdib2trRGRYWTFLNElDMjA5SHJvLUd6a2w5WDcyUk5FRzdjQ3puWXY5YlZlaTNYSkFJckpHRlVZMWdOYzlzZTZNYW1wS3doZHAzUnpCYjZNSUc2aFJEaGtN?oc=5",
    "publisher": "Britannica",
@@ -152,12 +141,12 @@
    "description_excerpt": " How did John Wilkes win election as the member of Parliament for Middlesex in 1768?    Britannica "
   },
   {
-   "title": "King Charles’s meddling in Burnham’s plan is a misstep – there’s no defending the Lords | Jonathan Freedland",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSjhybmZiaUZmRm9CdDBINXpOYmJ4RTg5eVRJN0xVWU1YN2NmckJVZEUyd3BSYWpWR21UQ0puQjM5R0pPazZOM2ctNTZOT0tuOU11ZmIyeVhCVW5qYjVYWEpTa19hdG9WUlg2d1hleUQ1SGhGekthZkhnT1NReDg4Qkh0bDl6eFNlVnVYYTRjdmdCcHNwOUhNb1MxRWJWck0?oc=5",
-   "publisher": "The Guardian",
+   "title": "The members of parliament took their oaths, and the election of the Parliament's Presidium was postponed to January 4th.",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdS03QWtpZHVOQ2lwcXlDdHB1TGJVNGhaU0pRa1AtcG9HR2syeXdMRG5lS194alUzZWdIODFyZGNYWEFvNDlmZGdLY3pKYnpGcjJjcjdqdklmOU5keHp2MzRNU1RvSV9sUUUtQ3pQQ0M4NDdrWmJVaDRNMU1WS0o2aWhBTW9YSFJxa2R0TVlKaTRmWE1Zckd2WWQ1LTNwcFFQUFhENHJR?oc=5",
+   "publisher": "Bugün Kıbrıs",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " King Charles’s meddling in Burnham’s plan is a misstep – there’s no defending the Lords | Jonathan Freedland    The Guardian "
+   "description_excerpt": " The members of parliament took their oaths, and the election of the Parliament's Presidium was postponed to January 4th.    Bugün Kıbrıs "
   },
   {
    "title": "Modi’s ONOE Agenda: A divided opposition faces another constitutional blow",
@@ -168,6 +157,14 @@
    "description_excerpt": " Modi’s ONOE Agenda: A divided opposition faces another constitutional blow    Open Magazine "
   },
   {
+   "title": "Post-election arrests: What did the state know, and for how long? Does accountability require falling from power?",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSE1sNk91ekhlU0JabzJIRm0zWTAyZXdobFFpUUhDMVNQa1pUaVRlUFFFMjJvMXJHWkFNTkFwZWZJc2g2cFNIRlRHN2UxQW41enh0UUlFS3lMMURoa2FrX0ZkWXJsRG5aRWl5MmQ0Qy11UGpnMDY2ME11alh3YlFwM0VYenpqNzNub3RxMldLWmlHMzZBSU1ybVR2ZV8tTFAtdG83eUFZbFRvRlU3TFVFLTlRNlBtSUc5eW9oRjBmZXhYRDgwSmE4d1NQWi1BRm9Bd3g0?oc=5",
+   "publisher": "Bugün Kıbrıs",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Post-election arrests: What did the state know, and for how long? Does accountability require falling from power?    Bugün Kıbrıs "
+  },
+  {
    "title": "French parliament passes 2027 social security and state budgets",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcU1Ra2d4dFhpaUpiZjI4cGZZdTVPd3Flcy1pQlkyT0dZZzRWeHF3NjA2bUtObjFXcnFPT2o5SUFMZThnc1dNZFFMUmJMaDE0VFRqMVpsblhIQnRCWG4wWTFzVzVrdXhSeFhUS0xiZ2NVWWJwMG5idk8tVXRwakU0VXRiYnA1LW5WNm1XcURqdldReVVxTDFvNHVlSUdUVlhJdHFDdXd3?oc=5",
    "publisher": "联合早报",
@@ -176,12 +173,12 @@
    "description_excerpt": " French parliament passes 2027 social security and state budgets    联合早报 "
   },
   {
-   "title": "Post-election arrests: What did the state know, and for how long? Does accountability require falling from power?",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSE1sNk91ekhlU0JabzJIRm0zWTAyZXdobFFpUUhDMVNQa1pUaVRlUFFFMjJvMXJHWkFNTkFwZWZJc2g2cFNIRlRHN2UxQW41enh0UUlFS3lMMURoa2FrX0ZkWXJsRG5aRWl5MmQ0Qy11UGpnMDY2ME11alh3YlFwM0VYenpqNzNub3RxMldLWmlHMzZBSU1ybVR2ZV8tTFAtdG83eUFZbFRvRlU3TFVFLTlRNlBtSUc5eW9oRjBmZXhYRDgwSmE4d1NQWi1BRm9Bd3g0?oc=5",
-   "publisher": "Bugün Kıbrıs",
+   "title": "Eisenkot still without Charedi coalition deal on eve of confidence vote",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGZST0pWRzFsdDNndUxMdXJmZGk5Y2UwTVVvUWt5OEdSNjZQaUlOaklrQkVfS2ZIV09DV3IweG9xRlV2V3ZMZXhSdGd0REU4eGFmQkpqa3VSbTZfclVRYWZ4X1FWTXRrSnl4RTBVNVJKTGhHNWNoN1BPSDJxc3pKTGd3cFp5UmZuekZoQzhrajRzeFJuRHJqekhmVDlpU0xENXZmYkRYRENVaE92RVFsZF80ZGo?oc=5",
+   "publisher": "The Jewish Chronicle",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Post-election arrests: What did the state know, and for how long? Does accountability require falling from power?    Bugün Kıbrıs "
+   "description_excerpt": " Eisenkot still without Charedi coalition deal on eve of confidence vote    The Jewish Chronicle "
   },
   {
    "title": "Umno leaders dismiss ‘toppling government’ talk, reaffirm backing for PM Anwar’s unity government",
@@ -192,12 +189,12 @@
    "description_excerpt": " Umno leaders dismiss ‘toppling government’ talk, reaffirm backing for PM Anwar’s unity government    The Straits Times "
   },
   {
-   "title": "Eisenkot still without Charedi coalition deal on eve of confidence vote",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGZST0pWRzFsdDNndUxMdXJmZGk5Y2UwTVVvUWt5OEdSNjZQaUlOaklrQkVfS2ZIV09DV3IweG9xRlV2V3ZMZXhSdGd0REU4eGFmQkpqa3VSbTZfclVRYWZ4X1FWTXRrSnl4RTBVNVJKTGhHNWNoN1BPSDJxc3pKTGd3cFp5UmZuekZoQzhrajRzeFJuRHJqekhmVDlpU0xENXZmYkRYRENVaE92RVFsZF80ZGo?oc=5",
-   "publisher": "The Jewish Chronicle",
+   "title": "Ministry backs 30 percent women’s quota in elections",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IOTFBNkRwNU5lYW1UNWlUSkhsdzJFT01obDZCSEpjX1RBZnhQUkEwX01iR3RrSHpic2VnSGZwUUJWSTloYVZyUmstWkZMNlJtQkIzVURYVzNLamt1VmV6ZjEtd0ROQkMxckVyMjNNRnBWV3FKNVlwcnVPdHNtUQ?oc=5",
+   "publisher": "Nation Online",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Eisenkot still without Charedi coalition deal on eve of confidence vote    The Jewish Chronicle "
+   "description_excerpt": " Ministry backs 30 percent women’s quota in elections    Nation Online "
   },
   {
    "title": "Agany cautions SPLM against assuming it will retain majority in elections",
@@ -216,28 +213,20 @@
    "description_excerpt": " Victorian premier Jess Wilson defends response to allegations against David Kitchen    OUTinPerth "
   },
   {
-   "title": "Çeler: “There needs to be a government formed in an atmosphere of trust.”",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONzhFbXB3LTk2RU5sZ0s0MnBKUTlpS04tbWhEZkZycTRnZ2lXVm4xY09tNmNjaVV3b0xyNnhtUzZTUTFNY005em1zNXg5VjFZS2NVVDNtTHFDVEJWN00zeGlSaEF4SDZ6T3JpNjhEQmVsRDFJWTUwdk0yZ0YtR25ScmFNRThpajU0MFM0?oc=5",
-   "publisher": "Bugün Kıbrıs",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Çeler: “There needs to be a government formed in an atmosphere of trust.”    Bugün Kıbrıs "
-  },
-  {
-   "title": "How Republika Srpska changed its opinion about students",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoQzZEUHRkUlhfcC1IU3VOS0VmZlNvMGdRSjQzY1FOelhfdkhYLW1HeUZVOUxkOHI2RE81UV9KNDE3SjBOMUwxODFNNXpDQ1p2VDctZHlqMm1zeUJpRkhIMmg1T09DUkJCTFJ1bFdR?oc=5",
-   "publisher": "vreme.com",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " How Republika Srpska changed its opinion about students    vreme.com "
-  },
-  {
    "title": "CAB3 Absence Row: Constitution Draws the Line on Ministers’ Voting Role",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUGtvQ1pweHc0WjVpZDhrNnlXYm1Jb3Y1LVFBeEFoX3YyWl80cmV3QnBQdkdaZmktR3lTY3YwalBueUhjdWRzdXM5MlIyM1lyazd0eWltdGVzeldydWpJZ0Q2V0NBVm9jZTYtSHIwQlJNekdWb1l1RlN2SFRjb0Z2M3IxNmdPUWZvOW1xM3QwU3VqZDJhYkZYNnB3?oc=5",
    "publisher": "263Chat",
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " CAB3 Absence Row: Constitution Draws the Line on Ministers’ Voting Role    263Chat "
+  },
+  {
+   "title": "NDC elects new leaders today as four battle to succeed Asiedu Nketiah",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTGZucXVyNVA5VDlPTXdTRU5RZkV0OWd6Ukoxc2J0bkpUcEk1bFhTMW1DRWtpakJHTTNFb1ZKMVpuVGl3TU8wX2lNWFR4d0ZXb254ZE5LYThOa0NYZ1dUc3FEMkpIOTNJSWRfcDBrMXc5bUtGVnJXRUotRHJlYmJTM0Uxb0FzMURKRDhPUEdqZ0huelpIbnBRYVpYNWt6aTA?oc=5",
+   "publisher": "MyJoyOnline",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " NDC elects new leaders today as four battle to succeed Asiedu Nketiah    MyJoyOnline "
   },
   {
    "title": "Bipartisan Grasslands Conservation Bill Would Reverse Habitat Loss, Restore Endangered Landscape",
@@ -264,6 +253,14 @@
    "description_excerpt": " Under deadline pressure, FWS stalls on grizzly bear protections under the ESA    Montana Free Press "
   },
   {
+   "title": "Jersey Zoo seeks designs for new public art trail",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hcnhDOEh0UEpsWHhpaC1ScjJjd2FSMzFaVzdlQ1QxZTR6NlZNOEwwRE1idTliY2lHWlZ5QW8xY19QcGlQMWpWdnlnZ05LZ1BFMkN5QUtqNXR0V3M?oc=5",
+   "publisher": "BBC",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Jersey Zoo seeks designs for new public art trail    BBC "
+  },
+  {
    "title": "Michigan Great Lakes report warns of invasive carp, pollution and climate threats",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOWtpWHF6dXhIQzA0X2VBNHJRajlSTWotejlRdDN1dEtvSWlpLVhCbnVVWHkwSUVJQkp6d2pwcUR1TEhHZnk4RGtiNmhVWGkwZXFyZ2ctT3RaSzBzV2pyX1F2cWZRNWVkTjNsNHJnTjUtc2swQVZYT3RIQUhyX0FjUU9ONUNFbUdOZ2R3VUUyQ1Y2ZUVnQTEzOHZ5YWtpS0cxX0RHTGlKblhHVDIwSmsxbkZxTEJIdEV6R05QWWpFSm9DQQ?oc=5",
    "publisher": "FOX 17 West Michigan News",
@@ -288,22 +285,6 @@
    "description_excerpt": " Local Counts, Big Picture: Counting Birds at Great Salt Lake’s Bear River Migratory Bird Refuge    National Audubon Society "
   },
   {
-   "title": "Baby seagull raised with the help of a puppet parent",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ocFM0anlDVVZKcnJrQTNFYm5BUGtNUVFiWDMzaFYyMGxtSjhTd3JVaXA3QUFSelNwZF9GM0JPaGkwZkNnMGt6NGxWNUZXRjRkWnktY0tHcXVBX3BuNTdWdTZ1RmdDczdtY2NYaWhnTTV4MWJZaUlGX0FqWXc?oc=5",
-   "publisher": "Popular Science",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Baby seagull raised with the help of a puppet parent    Popular Science "
-  },
-  {
-   "title": "80+ Must-See High-Impact Grants for Social and Environmental Change – Apply before the Year ends!",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeFg3ZFNuUi10bkRpZlhCdENXaWdkZXZqWHN4cTgxMjNtaVNYWldqWEk5Vi1vMnc3OEhtRUNZclR1TUh2cy1ncHBhamNnZVdhLVV3UUhJQ0NUMU8zSFZWNTJ0bi14WnhNcEFNWERmbnc2ZXlHVVRzXzlma0dDZ3pDZklvZVRlSmRiTkdMNnBDVWdBc21NNEhrS3dhcERZZVRDQWdHQktVWlNaVk9sRDNBOFdvaUVRZUlzZ3JDSF9Uek5iMzZkbkJFb01zM2LSAdIBQVVfeXFMTXczSXgtVXRKdGg0bHA0bHh0MkN6TE5FRHJXMjNkUUtyVk1kV19LOEVlOUFCRVdYaFJFbGNFQUpGYkJrTkFBMmxZRl9DVXV5RC1hZXVoMFRvQjQyMXhLNUZUTFc3UHkxRTdPS2M4V2d6enpkZkFHYkJ0QnoyYk1xb1R0bW1oNHo4bVE2TmVxejR2bGZrS0lQd2tPT25sMU93bU1Ob0JON1hVdXNKT1RqU2Z2ZVU2TGUyeENPeUFtT2YwQ0dVQ21mRnNqNTlwZE9VNW5R?oc=5",
-   "publisher": "fundsforNGOs",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " 80+ Must-See High-Impact Grants for Social and Environmental Change – Apply before the Year ends!    fundsforNGOs "
-  },
-  {
    "title": "Nagaland loses 795 sq km of forest cover in a decade",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYVhwWEJsdXREYUxTT3pYNElBMmE4VDNWa1F0VWxyY2ZXcFE2QWRhTXdWd1JWZFBKZXJ4WjBGT0dIRzJ3RjBSbFdKam9SUkVkWVlybG1NNFBMb2I1R1JIeGM4eC0xN05FblRuNDB1TVJ4X2J1a2lCeWlyajQtOElQanUwRVdJWjNDaHNBbl9yQ0hkR01P?oc=5",
    "publisher": "Eastern Mirror",
@@ -320,14 +301,6 @@
    "description_excerpt": " Billionaire’s Highland estate donation a ‘gift of opportunity’ in climate emergency fight    Ross-shire Journal "
   },
   {
-   "title": "Common dolphin sightings soar 80-fold off Hebrides as seas warm",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRk95WmxsTFQyaGJjMFItLVlTY01wckdVMDhvMkhldmgxaUcxd2tQY2tEYzFoQ2ZGSDFKN05aMW9PVW5SYW5ETkNGVkJZVGxjMTJKbF9zTWgyT2pNeU02NkdaeVVGZ3Jsc1I5UmV4TW9UeDYxYmJqUWlweWFwNUs0RUhZQnM0MmFrbmEwcnlYSTMzNzBDSGVRT1M1NU1LcWREZUcyN0hB?oc=5",
-   "publisher": "Oceanographic Magazine",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Common dolphin sightings soar 80-fold off Hebrides as seas warm    Oceanographic Magazine "
-  },
-  {
    "title": "Govt working to upgrade National Zoo to international standards: State Minister Tuku",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcW5zRVlCU201ZThKLVlTVUNXRXhfSldIbzlZVUE5WG1TbThNQm43NjBxWmRWWlJwVUZyVmxJRGZySFRjckF6emd6VnYxRW5aOXVKNW05Zkl0bEVWR2l1MmZpYjdWWkxIMkpVcWJMTUdSbkZkbG5vYkRkVzB0R1F6U3UzZVdJbFdSekF1R0c3UTk4WGlLeXZfbG5pQXBpdHlIOU5UdHo2S1FKbENacmZxeDMzQ0RKdlpNM3Q5Uw?oc=5",
    "publisher": "The Business Standard",
@@ -336,12 +309,12 @@
    "description_excerpt": " Govt working to upgrade National Zoo to international standards: State Minister Tuku    The Business Standard "
   },
   {
-   "title": "Billionaire Gifts Highland Estates to Expand Scottish Rewilding Reserve",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDhnYUtMYXBndXMyeFAyS19jbDFBeTVPU0tfNzFuVHZSRmEzUmdqX2tfaGZsRVJKX09tZVFicGpTb0Q3TnFHdEJxMnd3SE01QjRmUnNHU1l5SFVxRDRGV2R5bEpnYnk4VlhNbEd0Yy1EcTRWaE1tNUF4cTBGZGhsWV83ZWhPRXFNS0ZDWXdrTGZ3d1JkWjhDTml1R2ljLS1HakhiQ0NERnk?oc=5",
-   "publisher": "https://streamlinefeed.co.ke/",
+   "title": "Common dolphin sightings soar 80-fold off Hebrides as seas warm",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRk95WmxsTFQyaGJjMFItLVlTY01wckdVMDhvMkhldmgxaUcxd2tQY2tEYzFoQ2ZGSDFKN05aMW9PVW5SYW5ETkNGVkJZVGxjMTJKbF9zTWgyT2pNeU02NkdaeVVGZ3Jsc1I5UmV4TW9UeDYxYmJqUWlweWFwNUs0RUhZQnM0MmFrbmEwcnlYSTMzNzBDSGVRT1M1NU1LcWREZUcyN0hB?oc=5",
+   "publisher": "Oceanographic Magazine",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Billionaire Gifts Highland Estates to Expand Scottish Rewilding Reserve    https://streamlinefeed.co.ke/ "
+   "description_excerpt": " Common dolphin sightings soar 80-fold off Hebrides as seas warm    Oceanographic Magazine "
   },
   {
    "title": "Swiss Re CEO: ‘The need for reinsurance is greater than ever’",
@@ -350,14 +323,6 @@
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " Swiss Re CEO: ‘The need for reinsurance is greater than ever’    SWI swissinfo.ch "
-  },
-  {
-   "title": "MEPs Call for Urgent EU Action to Address Rising Costs of Living, Energy, Housing",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWENjMFhIVVpreVNtSDMxd0Q5QzFaNGhBYk9naU1tWDFMUlkwOEtuTU9YelVMVVNQM28xX0wzd1hUZTNZMHA0NUJtczc4enpyT2M2RkF3VUNIZ2x5ZnNVYnozOGE2Qms0WWFyUkVyU1hEdkJNbTNUN0RSaVUwbkVOSkFYeEZicDktUVhXWHFNQjRjVDdoa2NHYTlLVmMwNHVFV00yLWl5UVR0QmlfeVlESVoySHN2YnZZVHJN?oc=5",
-   "publisher": "БТА",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " MEPs Call for Urgent EU Action to Address Rising Costs of Living, Energy, Housing    БТА "
   },
   {
    "title": "RSV responsible for substantial burden of pediatric hospital stays, researchers find",
@@ -376,14 +341,6 @@
    "description_excerpt": " Iowan twice accused of running an unlicensed hospital pursues another plea deal    Iowa Capital Dispatch "
   },
   {
-   "title": "Area hospitals to implement visitation restrictions due to respiratory illnesses - Springfield News-Sun",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVzRVd1kyVTJ1WDd1VXc1b21FMllaenQ0d29GeTI5RlBjNFhCdmZvY2JaakJUcDhBMzJwZVV6NlFOTWJZajlvVFVId1pXOFpqQV9ad19VWFNYQ2VLeVIxNlJVaXhHbFdud1JPeDRFc3FEanJET3EyUVhrZEFFeXZKRDNHY2RLYmZuQzVqNVZaNGY3alpsbnR6NnBhNTJOOXBGZ1R0SS1LVkdZemJLT1ZXQm8zSmVMUlZRdnFPeFRTNUJSY21aSVRKVXdHdUloY2NLOTZaV25uaG5oNVVBOGFKckpGU3B6SFc5eTZEb05nbVhxNHNJano4cER4RUU?oc=5",
-   "publisher": "Springfield News-Sun",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Area hospitals to implement visitation restrictions due to respiratory illnesses    Springfield News-Sun "
-  },
-  {
    "title": "2026 Ebola outbreak in Central Africa",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81eFIxVFlfNlk5SFdGZDRyN0JjQ2RWVlB0Y2Q0VkJIaTUyWjV5TXVNbmUxRnJycVFSZ1VwMGl4SkhkS0FXT0ZWbkNSeTQxLVlSYTZvT29FWmFyeGhuRzd6WWhMbmJTMEJZZHE3elgwUkdFb0hGdEppdlFn?oc=5",
    "publisher": "Britannica",
@@ -392,45 +349,93 @@
    "description_excerpt": " 2026 Ebola outbreak in Central Africa    Britannica "
   },
   {
-   "title": "Future health risks: Hospital data reveal more than conventional indices capture",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdDZRNGdvM0lGcTBqVEFYWG9WOXg2OXUyZXJKdGhqaWl4akdVeUpEcDMwWXFBcTVseHo2ZGtYU2YtYTlaTnhtUm1id2lRYll2LXNWOTdZXzRaYkk1SzJiV0hIVTFLSFI4dnk4STFTaUlEUkd1RFZCVWFSSnFNTGdtekwxRHJ2UjB2bGxHN2xRZw?oc=5",
-   "publisher": "Medical Xpress",
+   "title": "Area hospitals to implement visitation restrictions due to respiratory illnesses - Springfield News-Sun",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVzRVd1kyVTJ1WDd1VXc1b21FMllaenQ0d29GeTI5RlBjNFhCdmZvY2JaakJUcDhBMzJwZVV6NlFOTWJZajlvVFVId1pXOFpqQV9ad19VWFNYQ2VLeVIxNlJVaXhHbFdud1JPeDRFc3FEanJET3EyUVhrZEFFeXZKRDNHY2RLYmZuQzVqNVZaNGY3alpsbnR6NnBhNTJOOXBGZ1R0SS1LVkdZemJLT1ZXQm8zSmVMUlZRdnFPeFRTNUJSY21aSVRKVXdHdUloY2NLOTZaV25uaG5oNVVBOGFKckpGU3B6SFc5eTZEb05nbVhxNHNJano4cER4RUU?oc=5",
+   "publisher": "Springfield News-Sun",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Future health risks: Hospital data reveal more than conventional indices capture    Medical Xpress "
+   "description_excerpt": " Area hospitals to implement visitation restrictions due to respiratory illnesses    Springfield News-Sun "
+  },
+  {
+   "title": "Mercer Health Outlines Visitor Restrictions and Additional Guidance to Prevent Spread of Illness",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUGlydWl3bjBockdhSUdwNGhPNV9fc3RsNkhZcG5lMjhzd1FwNS1zczhjMDZxcnFLTEx6Wk5JTV81Qk5ZQ3VLOEpYMWtQWjJWY3N0aXhIME84Q3BTMzNPQjFDd1BnTW9xNzhtZkRhSjZVQklrLUJzVTE1c2NTeks4U1AtZXIzVzNVYkNtNXhuemNUbzk3TjhSLVY0MmVZcFJzRm1YMjhtSlNGN2hhblFHZUFLVjFNdk44NGVrdGN0RWFWX0xPZnJtWHgxcjF6VXVtX0dwZzM5WQ?oc=5",
+   "publisher": "Mercer County Outlook",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Mercer Health Outlines Visitor Restrictions and Additional Guidance to Prevent Spread of Illness    Mercer County Outlook "
+  },
+  {
+   "title": "McDonough District Hospital updates visitor guidelines amid flu season",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMG5UYTNwUW4yRjQ0bHVILUV6VzJuOFE0aEdjdTFVTFpubkZMUGpKVXQzbVlKRzFHY3hIODEwZFRsTW9xWUp1UzFZT3JGQ1BCbVVtYmJWbHJwdUpDNXJJdUNZOWlzczdXS3U1WHpiUDZvR1ZoMWdRLXQ3MERvRnh0R1pkemNfTEY1NlJKTFhWUGVtQ0c1V2xNNjljY1BHeUVhNE9jcFhyVTdrblhDSlV6VmhXOEhUR3Z2ZEJoZ2VVTHRQVVNFZ3N2Z1ZZajNOb0RsMzdoMlBLd0drdVQzNUhKd0JFQmNyTk0?oc=5",
+   "publisher": "KHQA",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " McDonough District Hospital updates visitor guidelines amid flu season    KHQA "
+  },
+  {
+   "title": "Airport mpox screening lapses exposed",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZnhSWHBYQlcyNkd0TFQ0aDU0WDRyUFcycnlEcjhRazZMYzF3Y0RYZ25sMWpqLXFEUjNiTElTWkdSTzRncHAwSjVMd2o3NV9sSVhIb3lGUlhPcWpUbFlfNF9xRzRQVUNQaTV0eTJRdm5fVFJvX0pucHlsVm1fZkZxSTNBN3l3SDQxLWYwVFF3?oc=5",
+   "publisher": "New Age BD",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Airport mpox screening lapses exposed    New Age BD "
+  },
+  {
+   "title": "Affordable and Accessible Healthcare for All",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UUjEtcWZkMHdlbm1qa1RKQTlBbWRHM0x1SVZfSlkyTllRWm9hRHhSNE1xRHJLNXZ1b2s1dlp0OHVSaEFIWG9UWUduTXJJbmhVRm9rMndZSjhkWW5INlBkY001RE9RNGM4YWpYNFVzNklUQmptNldQag?oc=5",
+   "publisher": "Press Information Bureau",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Affordable and Accessible Healthcare for All    Press Information Bureau "
+  },
+  {
+   "title": "American Heart Association and American Stroke Association Recognize Nine AHN Hospitals for Excellence in Heart and Stroke Care",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPNFZWSlQ2NTZ6TXV0UjUySVJKWC1iRUVQNG54M1F5UHc1SlhTYW5ncHRNQnlsdHBWRTZ0di15TVZsTnRjTWw5UV9VaVRWQkZFNnFLS09LRFlFWnJLbGp3SFFoaU1OYzZPbktxbUxxTDZDMjdWQy0wdUsyUFJxRHlOdl8waWJyR2FTZ00tWksxdkY5V0hmWUQ2eHQtUU5tRjQ3cUo3YnZuUm1MRnlZVXBvR3A3NkdJNk1HZHh3WUlQRGJ0YUpmN2RDbGdFdUFxTHo4cHBWY0ZMWHlZNXVOQTU2cVg4cFVXRHlXVGlKNzQwYzBXbUtsWjJTSFZ5UVFCVUEyWjNBTXhxV2xtTlZlM1ZaRw?oc=5",
+   "publisher": "PR Newswire",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " American Heart Association and American Stroke Association Recognize Nine AHN Hospitals for Excellence in Heart and Stroke Care    PR Newswire "
+  },
+  {
+   "title": "Respiratory Virus Update: Dec. 18, 2026",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LSmZ3Uk9lSmNmTm9sdTN0NmpCZThHcEJzREFsa2p5ZHJoWmxXdkZQZXRvZTc0cmw1dENMWDRQU3ZkcUJUcHE1WGNmZlIzTnRqcFU3bTlTVEo4bHN4SU0xeW1mOW40R0JMWHNN?oc=5",
+   "publisher": "San Mateo County Health",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Respiratory Virus Update: Dec. 18, 2026    San Mateo County Health "
   }
  ],
  "unmapped_review_file": "data/unmatched-review.json",
  "direct_source_breakdown": {
   "configured": 52,
-  "successful": 49,
-  "mapped_pre_dedupe": 226
+  "successful": 44,
+  "mapped_pre_dedupe": 166
  },
  "publisher_by_editorial_region": {
   "africa": {
    "configured": 6,
-   "successful": 6,
-   "mapped_pre_dedupe": 22,
+   "successful": 2,
+   "mapped_pre_dedupe": 2,
    "feeds": [
     {
      "source": "direct/AllAfrica West Africa",
-     "status": "ok",
-     "mapped_pre_dedupe": 5
+     "status": "failed",
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/AllAfrica East Africa",
-     "status": "ok",
-     "mapped_pre_dedupe": 11
+     "status": "failed",
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/AllAfrica Central Africa",
-     "status": "ok",
+     "status": "failed",
      "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/AllAfrica Southern Africa",
-     "status": "ok",
-     "mapped_pre_dedupe": 4
+     "status": "failed",
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/Africa Arguments",
@@ -447,7 +452,7 @@
   "asia": {
    "configured": 3,
    "successful": 3,
-   "mapped_pre_dedupe": 15,
+   "mapped_pre_dedupe": 4,
    "feeds": [
     {
      "source": "direct/Mongabay Indonesia",
@@ -462,7 +467,7 @@
     {
      "source": "direct/The Diplomat",
      "status": "ok",
-     "mapped_pre_dedupe": 15
+     "mapped_pre_dedupe": 4
     }
    ]
   },
@@ -485,8 +490,8 @@
   },
   "global": {
    "configured": 6,
-   "successful": 6,
-   "mapped_pre_dedupe": 8,
+   "successful": 5,
+   "mapped_pre_dedupe": 4,
    "feeds": [
     {
      "source": "direct/Global Voices English",
@@ -511,11 +516,11 @@
     {
      "source": "direct/Mongabay Global",
      "status": "ok",
-     "mapped_pre_dedupe": 8
+     "mapped_pre_dedupe": 4
     },
     {
      "source": "direct/Inter Press Service Headlines",
-     "status": "ok",
+     "status": "failed",
      "mapped_pre_dedupe": 0
     }
    ]
@@ -523,17 +528,17 @@
   "international": {
    "configured": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 86,
+   "mapped_pre_dedupe": 87,
    "feeds": [
     {
      "source": "direct/BBC World",
      "status": "ok",
-     "mapped_pre_dedupe": 8
+     "mapped_pre_dedupe": 12
     },
     {
      "source": "direct/BBC Science",
      "status": "ok",
-     "mapped_pre_dedupe": 2
+     "mapped_pre_dedupe": 1
     },
     {
      "source": "direct/BBC Business",
@@ -543,12 +548,12 @@
     {
      "source": "direct/Al Jazeera",
      "status": "ok",
-     "mapped_pre_dedupe": 22
+     "mapped_pre_dedupe": 23
     },
     {
      "source": "direct/The Guardian World",
      "status": "ok",
-     "mapped_pre_dedupe": 23
+     "mapped_pre_dedupe": 21
     },
     {
      "source": "direct/The Guardian Environment",
@@ -558,12 +563,12 @@
     {
      "source": "direct/DW World",
      "status": "ok",
-     "mapped_pre_dedupe": 5
+     "mapped_pre_dedupe": 3
     },
     {
      "source": "direct/France24",
      "status": "ok",
-     "mapped_pre_dedupe": 19
+     "mapped_pre_dedupe": 21
     },
     {
      "source": "direct/NPR World",
@@ -578,19 +583,19 @@
     {
      "source": "direct/The Conversation",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 0
     }
    ]
   },
   "north-america": {
    "configured": 1,
    "successful": 1,
-   "mapped_pre_dedupe": 1,
+   "mapped_pre_dedupe": 0,
    "feeds": [
     {
      "source": "direct/The Conversation Canada",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 0
     }
    ]
   },
@@ -609,7 +614,7 @@
   "regional": {
    "configured": 17,
    "successful": 15,
-   "mapped_pre_dedupe": 73,
+   "mapped_pre_dedupe": 67,
    "feeds": [
     {
      "source": "direct/ABC Australia",
@@ -624,7 +629,7 @@
     {
      "source": "direct/RNZ National",
      "status": "ok",
-     "mapped_pre_dedupe": 11
+     "mapped_pre_dedupe": 9
     },
     {
      "source": "direct/CBC World",
@@ -639,12 +644,12 @@
     {
      "source": "direct/France24 FR",
      "status": "ok",
-     "mapped_pre_dedupe": 18
+     "mapped_pre_dedupe": 16
     },
     {
      "source": "direct/France24 ES",
      "status": "ok",
-     "mapped_pre_dedupe": 15
+     "mapped_pre_dedupe": 14
     },
     {
      "source": "direct/DW Español",
@@ -654,12 +659,12 @@
     {
      "source": "direct/BBC Brasil",
      "status": "ok",
-     "mapped_pre_dedupe": 5
+     "mapped_pre_dedupe": 3
     },
     {
      "source": "direct/BBC Africa",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 2
     },
     {
      "source": "direct/BBC Asia",
@@ -669,7 +674,7 @@
     {
      "source": "direct/BBC Latin America",
      "status": "ok",
-     "mapped_pre_dedupe": 2
+     "mapped_pre_dedupe": 1
     },
     {
      "source": "direct/BBC Middle East",
@@ -679,7 +684,7 @@
     {
      "source": "direct/BBC Europe",
      "status": "ok",
-     "mapped_pre_dedupe": 2
+     "mapped_pre_dedupe": 3
     },
     {
      "source": "direct/RNZ Pacific",
@@ -701,12 +706,12 @@
   "south-america": {
    "configured": 2,
    "successful": 2,
-   "mapped_pre_dedupe": 1,
+   "mapped_pre_dedupe": 0,
    "feeds": [
     {
      "source": "direct/The Conversation Brasil",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/Mongabay Latam",
@@ -718,16 +723,16 @@
   "specialist": {
    "configured": 3,
    "successful": 2,
-   "mapped_pre_dedupe": 20,
+   "mapped_pre_dedupe": 2,
    "feeds": [
     {
      "source": "direct/ReliefWeb Updates",
-     "status": "ok",
-     "mapped_pre_dedupe": 18
+     "status": "failed",
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/UN News",
-     "status": "failed",
+     "status": "ok",
      "mapped_pre_dedupe": 0
     },
     {
@@ -739,7 +744,7 @@
   }
  },
  "geographic_mapping_review": {
-  "distinct_unmapped_titles": 822,
+  "distinct_unmapped_titles": 748,
   "high_repeat_unmapped_examples": [
    {
     "title": "Schools That Invest in AI Tools for Teachers See Gains in Student Achievement",
@@ -750,22 +755,6 @@
     "description_excerpt": " Schools That Invest in AI Tools for Teachers See Gains in Student Achievement    Governing "
    },
    {
-    "title": "American Heart Association and American Stroke Association Recognize Nine AHN Hospitals for Excellence in Heart and Stroke Care",
-    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPNFZWSlQ2NTZ6TXV0UjUySVJKWC1iRUVQNG54M1F5UHc1SlhTYW5ncHRNQnlsdHBWRTZ0di15TVZsTnRjTWw5UV9VaVRWQkZFNnFLS09LRFlFWnJLbGp3SFFoaU1OYzZPbktxbUxxTDZDMjdWQy0wdUsyUFJxRHlOdl8waWJyR2FTZ00tWksxdkY5V0hmWUQ2eHQtUU5tRjQ3cUo3YnZuUm1MRnlZVXBvR3A3NkdJNk1HZHh3WUlQRGJ0YUpmN2RDbGdFdUFxTHo4cHBWY0ZMWHlZNXVOQTU2cVg4cFVXRHlXVGlKNzQwYzBXbUtsWjJTSFZ5UVFCVUEyWjNBTXhxV2xtTlZlM1ZaRw?oc=5",
-    "publisher": "PR Newswire",
-    "feed_occurrences": 10,
-    "feed_count": 5,
-    "description_excerpt": " American Heart Association and American Stroke Association Recognize Nine AHN Hospitals for Excellence in Heart and Stroke Care    PR Newswire "
-   },
-   {
-    "title": "A generation at its boiling point",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZUGw3Q0RqbHdTLVNacWk1MzZxUFBDUXBMQmlucW9VcXZWV2R4eUVrVi1yVk1FSl92cFItYTlKbGtiUm55QTRINWljajU4NFhfLWpiS3ZDMXJkWjZXZ0llbG80dXVESVJFNWg5T2Y2ckJ0bGU2SXhRR0FaTWw?oc=5",
-    "publisher": "GZERO Media",
-    "feed_occurrences": 9,
-    "feed_count": 5,
-    "description_excerpt": " A generation at its boiling point    GZERO Media "
-   },
-   {
     "title": "How did John Wilkes win election as the member of Parliament for Middlesex in 1768?",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTEFwMHQ1TmtpeU9kRWYzRUVncnNPcEdLZ3c0V1NVcEtVbnZRNzR3aGZTSVRNamN2UXFJNU5kdmp2eEpibXVieFJkdXRzUUFxSHJNaFMwLUhBMTFrY2xYRnlmNkdib2trRGRYWTFLNElDMjA5SHJvLUd6a2w5WDcyUk5FRzdjQ3puWXY5YlZlaTNYSkFJckpHRlVZMWdOYzlzZTZNYW1wS3doZHAzUnpCYjZNSUc2aFJEaGtN?oc=5",
     "publisher": "Britannica",
@@ -774,12 +763,12 @@
     "description_excerpt": " How did John Wilkes win election as the member of Parliament for Middlesex in 1768?    Britannica "
    },
    {
-    "title": "King Charles’s meddling in Burnham’s plan is a misstep – there’s no defending the Lords | Jonathan Freedland",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSjhybmZiaUZmRm9CdDBINXpOYmJ4RTg5eVRJN0xVWU1YN2NmckJVZEUyd3BSYWpWR21UQ0puQjM5R0pPazZOM2ctNTZOT0tuOU11ZmIyeVhCVW5qYjVYWEpTa19hdG9WUlg2d1hleUQ1SGhGekthZkhnT1NReDg4Qkh0bDl6eFNlVnVYYTRjdmdCcHNwOUhNb1MxRWJWck0?oc=5",
-    "publisher": "The Guardian",
+    "title": "The members of parliament took their oaths, and the election of the Parliament's Presidium was postponed to January 4th.",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdS03QWtpZHVOQ2lwcXlDdHB1TGJVNGhaU0pRa1AtcG9HR2syeXdMRG5lS194alUzZWdIODFyZGNYWEFvNDlmZGdLY3pKYnpGcjJjcjdqdklmOU5keHp2MzRNU1RvSV9sUUUtQ3pQQ0M4NDdrWmJVaDRNMU1WS0o2aWhBTW9YSFJxa2R0TVlKaTRmWE1Zckd2WWQ1LTNwcFFQUFhENHJR?oc=5",
+    "publisher": "Bugün Kıbrıs",
     "feed_occurrences": 5,
     "feed_count": 5,
-    "description_excerpt": " King Charles’s meddling in Burnham’s plan is a misstep – there’s no defending the Lords | Jonathan Freedland    The Guardian "
+    "description_excerpt": " The members of parliament took their oaths, and the election of the Parliament's Presidium was postponed to January 4th.    Bugün Kıbrıs "
    },
    {
     "title": "Modi’s ONOE Agenda: A divided opposition faces another constitutional blow",
@@ -790,6 +779,14 @@
     "description_excerpt": " Modi’s ONOE Agenda: A divided opposition faces another constitutional blow    Open Magazine "
    },
    {
+    "title": "Post-election arrests: What did the state know, and for how long? Does accountability require falling from power?",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSE1sNk91ekhlU0JabzJIRm0zWTAyZXdobFFpUUhDMVNQa1pUaVRlUFFFMjJvMXJHWkFNTkFwZWZJc2g2cFNIRlRHN2UxQW41enh0UUlFS3lMMURoa2FrX0ZkWXJsRG5aRWl5MmQ0Qy11UGpnMDY2ME11alh3YlFwM0VYenpqNzNub3RxMldLWmlHMzZBSU1ybVR2ZV8tTFAtdG83eUFZbFRvRlU3TFVFLTlRNlBtSUc5eW9oRjBmZXhYRDgwSmE4d1NQWi1BRm9Bd3g0?oc=5",
+    "publisher": "Bugün Kıbrıs",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " Post-election arrests: What did the state know, and for how long? Does accountability require falling from power?    Bugün Kıbrıs "
+   },
+   {
     "title": "French parliament passes 2027 social security and state budgets",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcU1Ra2d4dFhpaUpiZjI4cGZZdTVPd3Flcy1pQlkyT0dZZzRWeHF3NjA2bUtObjFXcnFPT2o5SUFMZThnc1dNZFFMUmJMaDE0VFRqMVpsblhIQnRCWG4wWTFzVzVrdXhSeFhUS0xiZ2NVWWJwMG5idk8tVXRwakU0VXRiYnA1LW5WNm1XcURqdldReVVxTDFvNHVlSUdUVlhJdHFDdXd3?oc=5",
     "publisher": "联合早报",
@@ -798,12 +795,12 @@
     "description_excerpt": " French parliament passes 2027 social security and state budgets    联合早报 "
    },
    {
-    "title": "Post-election arrests: What did the state know, and for how long? Does accountability require falling from power?",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSE1sNk91ekhlU0JabzJIRm0zWTAyZXdobFFpUUhDMVNQa1pUaVRlUFFFMjJvMXJHWkFNTkFwZWZJc2g2cFNIRlRHN2UxQW41enh0UUlFS3lMMURoa2FrX0ZkWXJsRG5aRWl5MmQ0Qy11UGpnMDY2ME11alh3YlFwM0VYenpqNzNub3RxMldLWmlHMzZBSU1ybVR2ZV8tTFAtdG83eUFZbFRvRlU3TFVFLTlRNlBtSUc5eW9oRjBmZXhYRDgwSmE4d1NQWi1BRm9Bd3g0?oc=5",
-    "publisher": "Bugün Kıbrıs",
+    "title": "Eisenkot still without Charedi coalition deal on eve of confidence vote",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGZST0pWRzFsdDNndUxMdXJmZGk5Y2UwTVVvUWt5OEdSNjZQaUlOaklrQkVfS2ZIV09DV3IweG9xRlV2V3ZMZXhSdGd0REU4eGFmQkpqa3VSbTZfclVRYWZ4X1FWTXRrSnl4RTBVNVJKTGhHNWNoN1BPSDJxc3pKTGd3cFp5UmZuekZoQzhrajRzeFJuRHJqekhmVDlpU0xENXZmYkRYRENVaE92RVFsZF80ZGo?oc=5",
+    "publisher": "The Jewish Chronicle",
     "feed_occurrences": 5,
     "feed_count": 5,
-    "description_excerpt": " Post-election arrests: What did the state know, and for how long? Does accountability require falling from power?    Bugün Kıbrıs "
+    "description_excerpt": " Eisenkot still without Charedi coalition deal on eve of confidence vote    The Jewish Chronicle "
    },
    {
     "title": "Umno leaders dismiss ‘toppling government’ talk, reaffirm backing for PM Anwar’s unity government",
@@ -814,12 +811,12 @@
     "description_excerpt": " Umno leaders dismiss ‘toppling government’ talk, reaffirm backing for PM Anwar’s unity government    The Straits Times "
    },
    {
-    "title": "Eisenkot still without Charedi coalition deal on eve of confidence vote",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGZST0pWRzFsdDNndUxMdXJmZGk5Y2UwTVVvUWt5OEdSNjZQaUlOaklrQkVfS2ZIV09DV3IweG9xRlV2V3ZMZXhSdGd0REU4eGFmQkpqa3VSbTZfclVRYWZ4X1FWTXRrSnl4RTBVNVJKTGhHNWNoN1BPSDJxc3pKTGd3cFp5UmZuekZoQzhrajRzeFJuRHJqekhmVDlpU0xENXZmYkRYRENVaE92RVFsZF80ZGo?oc=5",
-    "publisher": "The Jewish Chronicle",
+    "title": "Ministry backs 30 percent women’s quota in elections",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IOTFBNkRwNU5lYW1UNWlUSkhsdzJFT01obDZCSEpjX1RBZnhQUkEwX01iR3RrSHpic2VnSGZwUUJWSTloYVZyUmstWkZMNlJtQkIzVURYVzNLamt1VmV6ZjEtd0ROQkMxckVyMjNNRnBWV3FKNVlwcnVPdHNtUQ?oc=5",
+    "publisher": "Nation Online",
     "feed_occurrences": 5,
     "feed_count": 5,
-    "description_excerpt": " Eisenkot still without Charedi coalition deal on eve of confidence vote    The Jewish Chronicle "
+    "description_excerpt": " Ministry backs 30 percent women’s quota in elections    Nation Online "
    },
    {
     "title": "Agany cautions SPLM against assuming it will retain majority in elections",
@@ -838,28 +835,20 @@
     "description_excerpt": " Victorian premier Jess Wilson defends response to allegations against David Kitchen    OUTinPerth "
    },
    {
-    "title": "Çeler: “There needs to be a government formed in an atmosphere of trust.”",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONzhFbXB3LTk2RU5sZ0s0MnBKUTlpS04tbWhEZkZycTRnZ2lXVm4xY09tNmNjaVV3b0xyNnhtUzZTUTFNY005em1zNXg5VjFZS2NVVDNtTHFDVEJWN00zeGlSaEF4SDZ6T3JpNjhEQmVsRDFJWTUwdk0yZ0YtR25ScmFNRThpajU0MFM0?oc=5",
-    "publisher": "Bugün Kıbrıs",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " Çeler: “There needs to be a government formed in an atmosphere of trust.”    Bugün Kıbrıs "
-   },
-   {
-    "title": "How Republika Srpska changed its opinion about students",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoQzZEUHRkUlhfcC1IU3VOS0VmZlNvMGdRSjQzY1FOelhfdkhYLW1HeUZVOUxkOHI2RE81UV9KNDE3SjBOMUwxODFNNXpDQ1p2VDctZHlqMm1zeUJpRkhIMmg1T09DUkJCTFJ1bFdR?oc=5",
-    "publisher": "vreme.com",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " How Republika Srpska changed its opinion about students    vreme.com "
-   },
-   {
     "title": "CAB3 Absence Row: Constitution Draws the Line on Ministers’ Voting Role",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUGtvQ1pweHc0WjVpZDhrNnlXYm1Jb3Y1LVFBeEFoX3YyWl80cmV3QnBQdkdaZmktR3lTY3YwalBueUhjdWRzdXM5MlIyM1lyazd0eWltdGVzeldydWpJZ0Q2V0NBVm9jZTYtSHIwQlJNekdWb1l1RlN2SFRjb0Z2M3IxNmdPUWZvOW1xM3QwU3VqZDJhYkZYNnB3?oc=5",
     "publisher": "263Chat",
     "feed_occurrences": 5,
     "feed_count": 5,
     "description_excerpt": " CAB3 Absence Row: Constitution Draws the Line on Ministers’ Voting Role    263Chat "
+   },
+   {
+    "title": "NDC elects new leaders today as four battle to succeed Asiedu Nketiah",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTGZucXVyNVA5VDlPTXdTRU5RZkV0OWd6Ukoxc2J0bkpUcEk1bFhTMW1DRWtpakJHTTNFb1ZKMVpuVGl3TU8wX2lNWFR4d0ZXb254ZE5LYThOa0NYZ1dUc3FEMkpIOTNJSWRfcDBrMXc5bUtGVnJXRUotRHJlYmJTM0Uxb0FzMURKRDhPUEdqZ0huelpIbnBRYVpYNWt6aTA?oc=5",
+    "publisher": "MyJoyOnline",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " NDC elects new leaders today as four battle to succeed Asiedu Nketiah    MyJoyOnline "
    },
    {
     "title": "Bipartisan Grasslands Conservation Bill Would Reverse Habitat Loss, Restore Endangered Landscape",
@@ -886,6 +875,14 @@
     "description_excerpt": " Under deadline pressure, FWS stalls on grizzly bear protections under the ESA    Montana Free Press "
    },
    {
+    "title": "Jersey Zoo seeks designs for new public art trail",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hcnhDOEh0UEpsWHhpaC1ScjJjd2FSMzFaVzdlQ1QxZTR6NlZNOEwwRE1idTliY2lHWlZ5QW8xY19QcGlQMWpWdnlnZ05LZ1BFMkN5QUtqNXR0V3M?oc=5",
+    "publisher": "BBC",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " Jersey Zoo seeks designs for new public art trail    BBC "
+   },
+   {
     "title": "Michigan Great Lakes report warns of invasive carp, pollution and climate threats",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOWtpWHF6dXhIQzA0X2VBNHJRajlSTWotejlRdDN1dEtvSWlpLVhCbnVVWHkwSUVJQkp6d2pwcUR1TEhHZnk4RGtiNmhVWGkwZXFyZ2ctT3RaSzBzV2pyX1F2cWZRNWVkTjNsNHJnTjUtc2swQVZYT3RIQUhyX0FjUU9ONUNFbUdOZ2R3VUUyQ1Y2ZUVnQTEzOHZ5YWtpS0cxX0RHTGlKblhHVDIwSmsxbkZxTEJIdEV6R05QWWpFSm9DQQ?oc=5",
     "publisher": "FOX 17 West Michigan News",
@@ -900,149 +897,154 @@
     "feed_occurrences": 5,
     "feed_count": 5,
     "description_excerpt": " El Niño and wildlife: How can we help Africa’s animals cope?    SAPeople "
+   },
+   {
+    "title": "Local Counts, Big Picture: Counting Birds at Great Salt Lake’s Bear River Migratory Bird Refuge",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGo1V3BkSXNlcTJSZ29seGRsTTNfalNMcFVZTFNvTFB4elMxV2Q0cldKMEdBYnVGbVhnMm9jM2FtNFhMWEpVVXlMc1R0Tml6X01UaEZlOFRXYWNocFBHdlF3bTMxeWhhUG1jOXpXUV9nd0V4alhhZWxCR19Fc1V0RDRCdWtVZWlzN3lzSG93R2VtMy1mbExvT1pvX2dhUEtablhNR1VuVzZFMi1ySXdOMXhJQ1BUNHBRY1E?oc=5",
+    "publisher": "National Audubon Society",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " Local Counts, Big Picture: Counting Birds at Great Salt Lake’s Bear River Migratory Bird Refuge    National Audubon Society "
    }
   ],
   "country_label_concentration": {
    "largest_label": "Vietnam",
-   "largest_label_articles": 72,
-   "share_of_country_labelled_articles": 0.165
+   "largest_label_articles": 76,
+   "share_of_country_labelled_articles": 0.207
   },
   "note": "High concentration or unmapped examples require manual inspection; no automatic suppression, no inferred geolocation."
  },
  "publisher_network_contributions": {
-  "unique_direct_urls_not_in_google_sample": 214,
-  "unique_google_urls_not_in_direct_sample": 600,
+  "unique_direct_urls_not_in_google_sample": 152,
+  "unique_google_urls_not_in_direct_sample": 559,
   "urls_found_in_both_channels": 0,
   "warning": "URL comparisons underestimate syndication and Google News links often differ from publisher URLs; counts are not verified distinct real-world events",
   "direct_feed_unique_url_contributions": {
-   "The Guardian World": 23,
-   "Al Jazeera": 22,
-   "France24": 19,
-   "ReliefWeb Updates": 18,
-   "France24 FR": 18,
-   "The Diplomat": 15,
-   "France24 ES": 14,
-   "RNZ National": 11,
-   "AllAfrica East Africa": 11,
+   "Al Jazeera": 23,
+   "The Guardian World": 21,
+   "France24": 21,
+   "France24 FR": 16,
+   "France24 ES": 13,
+   "BBC World": 12,
    "ABC Australia": 10,
-   "Mongabay Global": 8,
-   "BBC World": 8,
-   "AllAfrica West Africa": 5,
-   "DW World": 5,
-   "BBC Brasil": 5,
-   "AllAfrica Southern Africa": 4,
+   "RNZ National": 9,
+   "Mongabay Global": 4,
+   "The Diplomat": 4,
    "BBC Asia": 3,
+   "BBC Brasil": 3,
    "Guardian Asia": 3,
-   "The Guardian Environment": 2,
-   "BBC Europe": 2,
-   "NPR World": 2,
-   "BBC Latin America": 2,
-   "BBC Science": 2,
-   "BBC Business": 2,
+   "BBC Europe": 3,
+   "DW World": 3,
+   "BBC Africa": 2,
    "NASA News": 2,
-   "The Conversation Brasil": 1,
-   "Africa Arguments": 1,
+   "The Guardian Environment": 2,
+   "BBC Business": 2,
+   "NPR World": 2,
    "Guardian Africa": 1,
-   "The Conversation": 1,
-   "BBC Africa": 1
+   "RNZ Pacific": 1,
+   "BBC Latin America": 1,
+   "BBC Science": 1,
+   "BBC Middle East": 1,
+   "Africa Arguments": 1,
+   "The Conversation Africa": 1
   }
  },
  "coverage_overview": {
-  "country_labelled_articles": 436,
-  "country_labels_count": 87,
+  "country_labelled_articles": 367,
+  "country_labels_count": 71,
   "top_country_subjects": {
-   "Vietnam": 72,
-   "India": 21,
-   "Nigeria": 21,
+   "Vietnam": 76,
+   "India": 22,
    "France": 20,
    "Mexico": 18,
-   "China": 17,
-   "Israel": 14,
-   "Cuba": 14,
-   "Ukraine": 13,
-   "Canada": 11,
-   "United States": 10,
+   "Cuba": 15,
+   "China": 14,
+   "Israel": 12,
+   "Nigeria": 12,
+   "Ukraine": 10,
    "Peru": 9,
    "Colombia": 9,
-   "Japan": 8,
-   "Brazil": 8,
+   "United States": 9,
+   "Brazil": 9,
    "Iran": 8,
    "Lebanon": 7,
-   "Ecuador": 6,
    "Fiji": 6,
-   "Singapore": 6,
+   "Japan": 6,
    "Chile": 6,
    "Australia": 5,
-   "Germany": 5,
-   "Paraguay": 5,
-   "Zimbabwe": 5,
-   "Kenya": 5,
-   "Venezuela": 5,
-   "Uganda": 4,
-   "Guyana": 4,
-   "Greece": 4
+   "Singapore": 5,
+   "Canada": 5,
+   "Ghana": 4,
+   "Venezuela": 4,
+   "Paraguay": 4,
+   "Malaysia": 4,
+   "Guyana": 3,
+   "Hong Kong": 3,
+   "Kenya": 3,
+   "Ecuador": 3,
+   "Romania": 2
   },
-  "distinct_geographic_signal_centers": 300,
+  "distinct_geographic_signal_centers": 278,
   "warning": "Articles matched to cities/regions are not included in country-labelled counts; lack of mapped articles does not mean no news occurred"
  },
  "source_editions": {
   "US": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 134
+   "mapped_pre_dedupe": 132
   },
   "GB": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 104
+   "mapped_pre_dedupe": 98
   },
   "IN": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 143
+   "mapped_pre_dedupe": 138
   },
   "AU": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 104
+   "mapped_pre_dedupe": 91
   },
   "ZA": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 138
+   "mapped_pre_dedupe": 128
   },
   "NG": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 109
+   "mapped_pre_dedupe": 87
   },
   "PH": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 137
+   "mapped_pre_dedupe": 132
   },
   "CA": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 101
+   "mapped_pre_dedupe": 90
   },
   "BR": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 77
+   "mapped_pre_dedupe": 82
   },
   "MX": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 232
+   "mapped_pre_dedupe": 213
   },
   "KE": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 135
+   "mapped_pre_dedupe": 122
   }
  },
- "duplicates_removed": 841,
+ "duplicates_removed": 787,
  "gazetteer_entries": 1204,
  "contextual_alias_groups": 16,
  "global_gazetteer": {
@@ -1060,35 +1062,35 @@
   "retention_days": 90,
   "observations": [
    {
-    "at": "2026-12-19T13:16:03+00:00",
-    "mapped_articles": 799,
-    "geographic_signals": 465,
-    "feeds_ok": 170,
+    "at": "2026-12-19T17:41:53+00:00",
+    "mapped_articles": 692,
+    "geographic_signals": 413,
+    "feeds_ok": 165,
     "feeds_attempted": 173,
-    "rejected_matching_occurrences": 29,
+    "rejected_matching_occurrences": 27,
     "ambiguous_mapped_signal_count": 1
    }
   ],
   "latest": {
-   "at": "2026-12-19T13:16:03+00:00",
-   "mapped_articles": 799,
-   "geographic_signals": 465,
-   "feeds_ok": 170,
+   "at": "2026-12-19T17:41:53+00:00",
+   "mapped_articles": 692,
+   "geographic_signals": 413,
+   "feeds_ok": 165,
    "feeds_attempted": 173,
-   "rejected_matching_occurrences": 29,
+   "rejected_matching_occurrences": 27,
    "ambiguous_mapped_signal_count": 1
   },
   "recent_change": {
-   "baseline_at": "2026-12-19T13:16:03+00:00",
+   "baseline_at": "2026-12-19T17:41:53+00:00",
    "geographic_signals_delta": 0,
    "rejected_occurrences_delta": 0,
    "feed_successes_delta": 0
   },
   "rejected_place_labels_in_examples": {
-   "Union": 15,
+   "Union": 11,
    "David": 7,
    "Forest": 5,
-   "Rubio": 1,
+   "Rubio": 3,
    "Serra": 1
   },
   "ambiguous_mapped_review": [

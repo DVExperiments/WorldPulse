@@ -1,39 +1,46 @@
 {
  "schema": 1,
  "release": "v2.5.0",
- "generated_at": "2026-12-19T13:16:03.041681+00:00",
+ "generated_at": "2026-12-19T17:41:53.569913+00:00",
  "mode": "observational_non_mutating",
- "source_rows": 1640,
- "displayed_articles": 799,
- "signal_groups": 465,
- "mapped_location_names": 299,
+ "source_rows": 1479,
+ "displayed_articles": 691,
+ "signal_groups": 413,
+ "mapped_location_names": 276,
  "feeds_total": 173,
  "feeds_failed_by_kind": {
-  "publisher": 3
+  "publisher": 8
  },
  "feeds_successful_empty_by_kind": {
   "aggregator": 10
  },
  "geo_match_basis": {
-  "headline": 1100,
-  "headline-expanded": 32,
-  "description": 448,
-  "headline-multilingual": 5,
-  "title-normalized": 16,
-  "d4_explicit_country": 11,
-  "description-normalized": 6,
+  "headline": 1011,
+  "headline-expanded": 30,
+  "description": 379,
+  "headline-multilingual": 6,
+  "title-normalized": 12,
+  "d4_explicit_country": 9,
+  "headline-curated": 13,
+  "description-normalized": 7,
   "headline-reviewed-correction": 5,
-  "headline-curated": 5,
-  "description-expanded": 4,
-  "description-curated": 4,
+  "description-expanded": 3,
   "description-multilingual": 4
  },
- "unmapped_sample_rows": 1719,
+ "unmapped_sample_rows": 1524,
  "publisher_concentration_hotspots": [
   {
    "location": "Berwick",
-   "matched_rows": 10,
+   "matched_rows": 13,
    "leading_publisher": "Berwick Star News",
+   "leading_rows": 13,
+   "publisher_concentration_pct": 100.0,
+   "distinct_publishers": 1
+  },
+  {
+   "location": "Bozeman",
+   "matched_rows": 10,
+   "leading_publisher": "Bozeman Daily Chronicle",
    "leading_rows": 10,
    "publisher_concentration_pct": 100.0,
    "distinct_publishers": 1
@@ -47,9 +54,9 @@
    "distinct_publishers": 1
   },
   {
-   "location": "Nakuru",
+   "location": "Detroit",
    "matched_rows": 8,
-   "leading_publisher": "Education News",
+   "leading_publisher": "The Detroit News",
    "leading_rows": 8,
    "publisher_concentration_pct": 100.0,
    "distinct_publishers": 1
@@ -58,25 +65,17 @@
    "location": "Vietnam",
    "matched_rows": 129,
    "leading_publisher": "Vietnam.vn",
-   "leading_rows": 123,
-   "publisher_concentration_pct": 95.3,
-   "distinct_publishers": 3
-  },
-  {
-   "location": "California",
-   "matched_rows": 8,
-   "leading_publisher": "New York Post",
-   "leading_rows": 5,
-   "publisher_concentration_pct": 62.5,
-   "distinct_publishers": 3
+   "leading_rows": 122,
+   "publisher_concentration_pct": 94.6,
+   "distinct_publishers": 4
   },
   {
    "location": "Japan",
-   "matched_rows": 23,
+   "matched_rows": 17,
    "leading_publisher": "www.tmgm.com",
-   "leading_rows": 14,
-   "publisher_concentration_pct": 60.9,
-   "distinct_publishers": 6
+   "leading_rows": 13,
+   "publisher_concentration_pct": 76.5,
+   "distinct_publishers": 5
   },
   {
    "location": "Charlotte",
@@ -87,20 +86,20 @@
    "distinct_publishers": 2
   },
   {
-   "location": "Edison",
-   "matched_rows": 10,
-   "leading_publisher": "MobiHealthNews",
-   "leading_rows": 5,
+   "location": "Malaysia",
+   "matched_rows": 18,
+   "leading_publisher": "Free Malaysia Today",
+   "leading_rows": 9,
    "publisher_concentration_pct": 50.0,
-   "distinct_publishers": 2
+   "distinct_publishers": 3
   },
   {
-   "location": "Miami",
-   "matched_rows": 10,
-   "leading_publisher": "Campus Security Today",
-   "leading_rows": 5,
+   "location": "Afghanistan",
+   "matched_rows": 8,
+   "leading_publisher": "Khaama Press",
+   "leading_rows": 4,
    "publisher_concentration_pct": 50.0,
-   "distinct_publishers": 6
+   "distinct_publishers": 2
   },
   {
    "location": "Hohoe",
@@ -119,92 +118,84 @@
    "distinct_publishers": 2
   },
   {
-   "location": "Pennsylvania",
+   "location": "Odisha",
    "matched_rows": 8,
-   "leading_publisher": "The River Reporter",
+   "leading_publisher": "Industry Odisha",
    "leading_rows": 4,
    "publisher_concentration_pct": 50.0,
    "distinct_publishers": 2
   },
   {
-   "location": "Brazil",
-   "matched_rows": 21,
-   "leading_publisher": "GOODNET - Gateway to Doing Good",
-   "leading_rows": 10,
-   "publisher_concentration_pct": 47.6,
-   "distinct_publishers": 8
-  },
-  {
-   "location": "Kenya",
-   "matched_rows": 17,
-   "leading_publisher": "Education News",
-   "leading_rows": 8,
-   "publisher_concentration_pct": 47.1,
-   "distinct_publishers": 4
-  },
-  {
-   "location": "Fiji",
-   "matched_rows": 22,
-   "leading_publisher": "The Fiji Times",
-   "leading_rows": 10,
-   "publisher_concentration_pct": 45.5,
-   "distinct_publishers": 4
-  },
-  {
-   "location": "Afghanistan",
-   "matched_rows": 9,
-   "leading_publisher": "Khaama Press",
+   "location": "Paris",
+   "matched_rows": 8,
+   "leading_publisher": "France24 FR",
    "leading_rows": 4,
-   "publisher_concentration_pct": 44.4,
-   "distinct_publishers": 3
-  },
-  {
-   "location": "Moldova",
-   "matched_rows": 9,
-   "leading_publisher": "logos-pres",
-   "leading_rows": 4,
-   "publisher_concentration_pct": 44.4,
-   "distinct_publishers": 3
-  },
-  {
-   "location": "Russia",
-   "matched_rows": 9,
-   "leading_publisher": "Türkiye Today",
-   "leading_rows": 4,
-   "publisher_concentration_pct": 44.4,
-   "distinct_publishers": 4
-  },
-  {
-   "location": "Greece",
-   "matched_rows": 21,
-   "leading_publisher": "The National Herald",
-   "leading_rows": 9,
-   "publisher_concentration_pct": 42.9,
-   "distinct_publishers": 4
-  },
-  {
-   "location": "Germany",
-   "matched_rows": 12,
-   "leading_publisher": "The New Voice of Ukraine",
-   "leading_rows": 5,
-   "publisher_concentration_pct": 41.7,
+   "publisher_concentration_pct": 50.0,
    "distinct_publishers": 5
   },
   {
-   "location": "Zimbabwe",
-   "matched_rows": 12,
-   "leading_publisher": "NewsDay Zimbabwe",
+   "location": "Kenya",
+   "matched_rows": 11,
+   "leading_publisher": "Daily Nation",
    "leading_rows": 5,
-   "publisher_concentration_pct": 41.7,
+   "publisher_concentration_pct": 45.5,
    "distinct_publishers": 3
   },
   {
-   "location": "Boston",
-   "matched_rows": 13,
-   "leading_publisher": "The Boston Globe",
+   "location": "Texas",
+   "matched_rows": 11,
+   "leading_publisher": "Texas A&M Stories",
    "leading_rows": 5,
-   "publisher_concentration_pct": 38.5,
+   "publisher_concentration_pct": 45.5,
    "distinct_publishers": 3
+  },
+  {
+   "location": "New York",
+   "matched_rows": 21,
+   "leading_publisher": "The New York Times",
+   "leading_rows": 9,
+   "publisher_concentration_pct": 42.9,
+   "distinct_publishers": 8
+  },
+  {
+   "location": "Ghana",
+   "matched_rows": 12,
+   "leading_publisher": "Ghana News Agency",
+   "leading_rows": 5,
+   "publisher_concentration_pct": 41.7,
+   "distinct_publishers": 4
+  },
+  {
+   "location": "Brazil",
+   "matched_rows": 25,
+   "leading_publisher": "GOODNET - Gateway to Doing Good",
+   "leading_rows": 10,
+   "publisher_concentration_pct": 40.0,
+   "distinct_publishers": 10
+  },
+  {
+   "location": "Fiji",
+   "matched_rows": 25,
+   "leading_publisher": "The Fiji Times",
+   "leading_rows": 10,
+   "publisher_concentration_pct": 40.0,
+   "distinct_publishers": 4
+  },
+  {
+   "location": "Boston",
+   "matched_rows": 10,
+   "leading_publisher": "Facebook",
+   "leading_rows": 4,
+   "publisher_concentration_pct": 40.0,
+   "distinct_publishers": 3
+  },
+  {
+   "location": "Canada",
+   "matched_rows": 23,
+   "leading_publisher": "insauga.com",
+   "leading_rows": 9,
+   "publisher_concentration_pct": 39.1,
+   "distinct_publishers": 5
   },
   {
    "location": "Colombia",
@@ -212,38 +203,14 @@
    "leading_publisher": "Noticias Ambientales",
    "leading_rows": 5,
    "publisher_concentration_pct": 38.5,
-   "distinct_publishers": 9
-  },
-  {
-   "location": "Odisha",
-   "matched_rows": 13,
-   "leading_publisher": "Pragativadi",
-   "leading_rows": 5,
-   "publisher_concentration_pct": 38.5,
-   "distinct_publishers": 3
-  },
-  {
-   "location": "New York",
-   "matched_rows": 24,
-   "leading_publisher": "The New York Times",
-   "leading_rows": 9,
-   "publisher_concentration_pct": 37.5,
    "distinct_publishers": 8
   },
   {
-   "location": "Malaysia",
+   "location": "Guyana",
    "matched_rows": 11,
-   "leading_publisher": "UNESCO",
+   "leading_publisher": "Caribbean National Weekly",
    "leading_rows": 4,
    "publisher_concentration_pct": 36.4,
-   "distinct_publishers": 3
-  },
-  {
-   "location": "Texas",
-   "matched_rows": 14,
-   "leading_publisher": "Texas A&M Stories",
-   "leading_rows": 5,
-   "publisher_concentration_pct": 35.7,
    "distinct_publishers": 3
   },
   {
@@ -260,52 +227,74 @@
    "leading_publisher": "Medium",
    "leading_rows": 5,
    "publisher_concentration_pct": 33.3,
-   "distinct_publishers": 4
+   "distinct_publishers": 3
   },
   {
-   "location": "Ghana",
+   "location": "Greece",
+   "matched_rows": 12,
+   "leading_publisher": "eKathimerini.com",
+   "leading_rows": 4,
+   "publisher_concentration_pct": 33.3,
+   "distinct_publishers": 3
+  },
+  {
+   "location": "Iran",
    "matched_rows": 16,
-   "leading_publisher": "Modern Ghana",
+   "leading_publisher": "IndraStra Global",
    "leading_rows": 5,
    "publisher_concentration_pct": 31.2,
-   "distinct_publishers": 4
+   "distinct_publishers": 7
+  },
+  {
+   "location": "Lebanon",
+   "matched_rows": 16,
+   "leading_publisher": "Military.com",
+   "leading_rows": 5,
+   "publisher_concentration_pct": 31.2,
+   "distinct_publishers": 6
+  },
+  {
+   "location": "Peru",
+   "matched_rows": 10,
+   "leading_publisher": "El Comercio Perú",
+   "leading_rows": 3,
+   "publisher_concentration_pct": 30.0,
+   "distinct_publishers": 8
+  },
+  {
+   "location": "Gaza",
+   "matched_rows": 31,
+   "leading_publisher": "Al Jazeera",
+   "leading_rows": 9,
+   "publisher_concentration_pct": 29.0,
+   "distinct_publishers": 12
   }
  ],
  "top_mapped_publishers": [
   {
    "publisher": "Vietnam.vn",
-   "matched_rows": 152,
+   "matched_rows": 156,
    "mapped_locations": 15
   },
   {
    "publisher": "Al Jazeera",
-   "matched_rows": 30,
-   "mapped_locations": 17
+   "matched_rows": 31,
+   "mapped_locations": 16
+  },
+  {
+   "publisher": "The Times of India",
+   "matched_rows": 26,
+   "mapped_locations": 4
   },
   {
    "publisher": "The Guardian World",
-   "matched_rows": 23,
-   "mapped_locations": 21
-  },
-  {
-   "publisher": "Education News",
-   "matched_rows": 20,
-   "mapped_locations": 3
+   "matched_rows": 21,
+   "mapped_locations": 19
   },
   {
    "publisher": "France24",
-   "matched_rows": 19,
-   "mapped_locations": 11
-  },
-  {
-   "publisher": "ReliefWeb Updates",
-   "matched_rows": 18,
-   "mapped_locations": 11
-  },
-  {
-   "publisher": "France24 FR",
-   "matched_rows": 18,
-   "mapped_locations": 8
+   "matched_rows": 21,
+   "mapped_locations": 12
   },
   {
    "publisher": "Facebook",
@@ -313,54 +302,44 @@
    "mapped_locations": 4
   },
   {
-   "publisher": "France 24",
-   "matched_rows": 15,
-   "mapped_locations": 2
-  },
-  {
-   "publisher": "France24 ES",
-   "matched_rows": 15,
-   "mapped_locations": 11
-  },
-  {
-   "publisher": "The Diplomat",
-   "matched_rows": 15,
-   "mapped_locations": 10
-  },
-  {
-   "publisher": "www.tmgm.com",
-   "matched_rows": 14,
-   "mapped_locations": 1
+   "publisher": "France24 FR",
+   "matched_rows": 16,
+   "mapped_locations": 8
   },
   {
    "publisher": "Britannica",
-   "matched_rows": 13,
+   "matched_rows": 15,
    "mapped_locations": 2
   },
   {
    "publisher": "The New York Times",
-   "matched_rows": 13,
+   "matched_rows": 14,
    "mapped_locations": 2
   },
   {
-   "publisher": "News Agency of Nigeria",
+   "publisher": "France 24",
+   "matched_rows": 14,
+   "mapped_locations": 2
+  },
+  {
+   "publisher": "France24 ES",
+   "matched_rows": 14,
+   "mapped_locations": 10
+  },
+  {
+   "publisher": "Berwick Star News",
    "matched_rows": 13,
    "mapped_locations": 1
   },
   {
-   "publisher": "The Times of India",
+   "publisher": "www.tmgm.com",
    "matched_rows": 13,
-   "mapped_locations": 4
+   "mapped_locations": 1
   },
   {
-   "publisher": "RNZ National",
-   "matched_rows": 11,
-   "mapped_locations": 7
-  },
-  {
-   "publisher": "AllAfrica East Africa",
-   "matched_rows": 11,
-   "mapped_locations": 6
+   "publisher": "BBC World",
+   "matched_rows": 12,
+   "mapped_locations": 12
   },
   {
    "publisher": "DW.com",
@@ -368,12 +347,12 @@
    "mapped_locations": 2
   },
   {
-   "publisher": "The Fiji Times",
+   "publisher": "The New Indian Express",
    "matched_rows": 10,
-   "mapped_locations": 1
+   "mapped_locations": 3
   },
   {
-   "publisher": "Berwick Star News",
+   "publisher": "The Fiji Times",
    "matched_rows": 10,
    "mapped_locations": 1
   },
@@ -383,19 +362,39 @@
    "mapped_locations": 1
   },
   {
+   "publisher": "Bozeman Daily Chronicle",
+   "matched_rows": 10,
+   "mapped_locations": 1
+  },
+  {
    "publisher": "GOODNET - Gateway to Doing Good",
    "matched_rows": 10,
    "mapped_locations": 1
   },
   {
-   "publisher": "The Guardian",
+   "publisher": "THISDAYLIVE",
    "matched_rows": 10,
    "mapped_locations": 2
   },
   {
-   "publisher": "THISDAYLIVE",
+   "publisher": "ABC Australia",
    "matched_rows": 10,
+   "mapped_locations": 7
+  },
+  {
+   "publisher": "Ghana News Agency",
+   "matched_rows": 9,
    "mapped_locations": 2
+  },
+  {
+   "publisher": "Free Malaysia Today",
+   "matched_rows": 9,
+   "mapped_locations": 1
+  },
+  {
+   "publisher": "Forth.News",
+   "matched_rows": 9,
+   "mapped_locations": 1
   }
  ],
  "same_url_multiple_locations_samples": [],
