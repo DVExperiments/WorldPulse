@@ -1,35 +1,50 @@
 {
  "schema": 1,
  "release": "v2.5.0",
- "generated_at": "2026-12-20T14:54:27.073589+00:00",
+ "generated_at": "2026-12-20T19:21:24.078051+00:00",
  "mode": "observational_non_mutating",
- "source_rows": 1415,
- "displayed_articles": 626,
- "signal_groups": 393,
- "mapped_location_names": 254,
+ "source_rows": 1436,
+ "displayed_articles": 643,
+ "signal_groups": 402,
+ "mapped_location_names": 251,
  "feeds_total": 173,
  "feeds_failed_by_kind": {
-  "aggregator": 2,
-  "publisher": 3
+  "publisher": 2
  },
  "feeds_successful_empty_by_kind": {
-  "aggregator": 19
+  "aggregator": 20
  },
  "geo_match_basis": {
-  "headline": 928,
-  "description": 439,
+  "headline": 945,
+  "description": 444,
+  "d4_explicit_country": 11,
   "description-normalized": 6,
-  "headline-multilingual": 3,
-  "headline-expanded": 16,
-  "headline-curated": 4,
+  "headline-multilingual": 2,
+  "headline-expanded": 8,
+  "description-expanded": 3,
+  "headline-curated": 5,
   "title-normalized": 7,
-  "headline-reviewed-correction": 5,
-  "description-multilingual": 1,
-  "description-expanded": 1,
-  "d4_explicit_country": 5
+  "headline-reviewed-correction": 4,
+  "description-multilingual": 1
  },
- "unmapped_sample_rows": 1471,
+ "unmapped_sample_rows": 1534,
  "publisher_concentration_hotspots": [
+  {
+   "location": "Vietnam",
+   "matched_rows": 183,
+   "leading_publisher": "Vietnam.vn",
+   "leading_rows": 183,
+   "publisher_concentration_pct": 100.0,
+   "distinct_publishers": 1
+  },
+  {
+   "location": "Hanoi",
+   "matched_rows": 10,
+   "leading_publisher": "Vietnam.vn",
+   "leading_rows": 10,
+   "publisher_concentration_pct": 100.0,
+   "distinct_publishers": 1
+  },
   {
    "location": "Kathmandu",
    "matched_rows": 10,
@@ -39,9 +54,17 @@
    "distinct_publishers": 1
   },
   {
-   "location": "Hanoi",
+   "location": "Los Angeles",
+   "matched_rows": 10,
+   "leading_publisher": "Los Angeles Times",
+   "leading_rows": 10,
+   "publisher_concentration_pct": 100.0,
+   "distinct_publishers": 1
+  },
+  {
+   "location": "New York",
    "matched_rows": 9,
-   "leading_publisher": "Vietnam.vn",
+   "leading_publisher": "The New York Times",
    "leading_rows": 9,
    "publisher_concentration_pct": 100.0,
    "distinct_publishers": 1
@@ -63,52 +86,44 @@
    "distinct_publishers": 1
   },
   {
-   "location": "Vietnam",
-   "matched_rows": 165,
-   "leading_publisher": "Vietnam.vn",
-   "leading_rows": 164,
-   "publisher_concentration_pct": 99.4,
-   "distinct_publishers": 2
-  },
-  {
-   "location": "Los Angeles",
-   "matched_rows": 12,
-   "leading_publisher": "Los Angeles Times",
-   "leading_rows": 10,
-   "publisher_concentration_pct": 83.3,
+   "location": "Kashmir",
+   "matched_rows": 17,
+   "leading_publisher": "Brighter Kashmir",
+   "leading_rows": 13,
+   "publisher_concentration_pct": 76.5,
    "distinct_publishers": 2
   },
   {
    "location": "Malaysia",
-   "matched_rows": 19,
+   "matched_rows": 14,
    "leading_publisher": "Free Malaysia Today",
-   "leading_rows": 15,
-   "publisher_concentration_pct": 78.9,
+   "leading_rows": 10,
+   "publisher_concentration_pct": 71.4,
    "distinct_publishers": 2
   },
   {
-   "location": "New York",
-   "matched_rows": 18,
-   "leading_publisher": "The New York Times",
-   "leading_rows": 14,
-   "publisher_concentration_pct": 77.8,
-   "distinct_publishers": 2
-  },
-  {
-   "location": "Romania",
+   "location": "Sabha",
    "matched_rows": 8,
-   "leading_publisher": "NewsBreak: Local News & Alerts",
+   "leading_publisher": "India Today NE",
+   "leading_rows": 5,
+   "publisher_concentration_pct": 62.5,
+   "distinct_publishers": 2
+  },
+  {
+   "location": "Spain",
+   "matched_rows": 8,
+   "leading_publisher": "Euro Weekly News",
    "leading_rows": 5,
    "publisher_concentration_pct": 62.5,
    "distinct_publishers": 4
   },
   {
-   "location": "Kashmir",
-   "matched_rows": 21,
-   "leading_publisher": "Brighter Kashmir",
-   "leading_rows": 13,
-   "publisher_concentration_pct": 61.9,
-   "distinct_publishers": 4
+   "location": "Guyana",
+   "matched_rows": 9,
+   "leading_publisher": "Guyana Chronicle",
+   "leading_rows": 5,
+   "publisher_concentration_pct": 55.6,
+   "distinct_publishers": 2
   },
   {
    "location": "Ontario",
@@ -119,43 +134,27 @@
    "distinct_publishers": 2
   },
   {
-   "location": "Sabha",
-   "matched_rows": 9,
-   "leading_publisher": "India Today NE",
-   "leading_rows": 5,
-   "publisher_concentration_pct": 55.6,
-   "distinct_publishers": 2
+   "location": "Delhi",
+   "matched_rows": 15,
+   "leading_publisher": "Dailyhunt",
+   "leading_rows": 8,
+   "publisher_concentration_pct": 53.3,
+   "distinct_publishers": 3
   },
   {
-   "location": "Seoul",
-   "matched_rows": 9,
-   "leading_publisher": "Seoul Economic Daily",
-   "leading_rows": 5,
-   "publisher_concentration_pct": 55.6,
-   "distinct_publishers": 2
-  },
-  {
-   "location": "Singapore",
-   "matched_rows": 9,
-   "leading_publisher": "Borneo Bulletin",
-   "leading_rows": 5,
-   "publisher_concentration_pct": 55.6,
-   "distinct_publishers": 2
-  },
-  {
-   "location": "Syria",
-   "matched_rows": 9,
-   "leading_publisher": "OnlineKhabar English News",
-   "leading_rows": 5,
-   "publisher_concentration_pct": 55.6,
-   "distinct_publishers": 2
+   "location": "Iran",
+   "matched_rows": 15,
+   "leading_publisher": "ABC News - Breaking News, Latest News and Videos",
+   "leading_rows": 8,
+   "publisher_concentration_pct": 53.3,
+   "distinct_publishers": 7
   },
   {
    "location": "Ghana",
-   "matched_rows": 17,
-   "leading_publisher": "Modern Ghana",
+   "matched_rows": 18,
+   "leading_publisher": "MyJoyOnline",
    "leading_rows": 9,
-   "publisher_concentration_pct": 52.9,
+   "publisher_concentration_pct": 50.0,
    "distinct_publishers": 2
   },
   {
@@ -164,39 +163,47 @@
    "leading_publisher": "International Business Times UK",
    "leading_rows": 5,
    "publisher_concentration_pct": 50.0,
+   "distinct_publishers": 5
+  },
+  {
+   "location": "Nepal",
+   "matched_rows": 10,
+   "leading_publisher": "myRepublica",
+   "leading_rows": 5,
+   "publisher_concentration_pct": 50.0,
+   "distinct_publishers": 2
+  },
+  {
+   "location": "Singapore",
+   "matched_rows": 10,
+   "leading_publisher": "Borneo Bulletin",
+   "leading_rows": 5,
+   "publisher_concentration_pct": 50.0,
    "distinct_publishers": 3
   },
   {
-   "location": "Odisha",
+   "location": "Enugu",
    "matched_rows": 8,
-   "leading_publisher": "Industry Odisha",
+   "leading_publisher": "Vanguard News",
    "leading_rows": 4,
    "publisher_concentration_pct": 50.0,
    "distinct_publishers": 2
   },
   {
-   "location": "Portmore",
+   "location": "Srinagar",
    "matched_rows": 8,
-   "leading_publisher": "Jamaica Information Service",
+   "leading_publisher": "Greater Kashmir",
    "leading_rows": 4,
    "publisher_concentration_pct": 50.0,
    "distinct_publishers": 2
   },
   {
-   "location": "Bangladesh",
-   "matched_rows": 17,
-   "leading_publisher": "Bangladesh Sangbad Sangstha (BSS)",
-   "leading_rows": 8,
-   "publisher_concentration_pct": 47.1,
-   "distinct_publishers": 4
-  },
-  {
-   "location": "Delhi",
-   "matched_rows": 17,
-   "leading_publisher": "Dailyhunt",
-   "leading_rows": 8,
-   "publisher_concentration_pct": 47.1,
-   "distinct_publishers": 3
+   "location": "Uganda",
+   "matched_rows": 8,
+   "leading_publisher": "NewVision.co.ug",
+   "leading_rows": 4,
+   "publisher_concentration_pct": 50.0,
+   "distinct_publishers": 2
   },
   {
    "location": "Mexico",
@@ -204,128 +211,105 @@
    "leading_publisher": "CEOWORLD magazine",
    "leading_rows": 4,
    "publisher_concentration_pct": 44.4,
-   "distinct_publishers": 5
-  },
-  {
-   "location": "Iran",
-   "matched_rows": 17,
-   "leading_publisher": "ABC News - Breaking News, Latest News and Videos",
-   "leading_rows": 7,
-   "publisher_concentration_pct": 41.2,
-   "distinct_publishers": 7
+   "distinct_publishers": 4
   },
   {
    "location": "United States",
-   "matched_rows": 14,
-   "leading_publisher": "Latin Times",
+   "matched_rows": 12,
+   "leading_publisher": "Rebellion Research",
    "leading_rows": 5,
-   "publisher_concentration_pct": 35.7,
-   "distinct_publishers": 6
-  },
-  {
-   "location": "Tel Aviv",
-   "matched_rows": 16,
-   "leading_publisher": "PBS",
-   "leading_rows": 5,
-   "publisher_concentration_pct": 31.2,
-   "distinct_publishers": 6
-  },
-  {
-   "location": "Egypt",
-   "matched_rows": 27,
-   "leading_publisher": "Ahram Online",
-   "leading_rows": 8,
-   "publisher_concentration_pct": 29.6,
-   "distinct_publishers": 6
-  },
-  {
-   "location": "Ukraine",
-   "matched_rows": 19,
-   "leading_publisher": "EU Today",
-   "leading_rows": 5,
-   "publisher_concentration_pct": 26.3,
-   "distinct_publishers": 10
+   "publisher_concentration_pct": 41.7,
+   "distinct_publishers": 8
   },
   {
    "location": "Russia",
-   "matched_rows": 8,
+   "matched_rows": 10,
    "leading_publisher": "MLQ.ai",
-   "leading_rows": 2,
-   "publisher_concentration_pct": 25.0,
+   "leading_rows": 4,
+   "publisher_concentration_pct": 40.0,
    "distinct_publishers": 5
   },
   {
-   "location": "Nigeria",
-   "matched_rows": 42,
-   "leading_publisher": "Business News Nigeria",
-   "leading_rows": 10,
-   "publisher_concentration_pct": 23.8,
-   "distinct_publishers": 6
+   "location": "Seoul",
+   "matched_rows": 13,
+   "leading_publisher": "Seoul Economic Daily",
+   "leading_rows": 5,
+   "publisher_concentration_pct": 38.5,
+   "distinct_publishers": 4
+  },
+  {
+   "location": "Pakistan",
+   "matched_rows": 11,
+   "leading_publisher": "UrduPoint",
+   "leading_rows": 4,
+   "publisher_concentration_pct": 36.4,
+   "distinct_publishers": 4
+  },
+  {
+   "location": "Bangladesh",
+   "matched_rows": 15,
+   "leading_publisher": "New Age BD",
+   "leading_rows": 5,
+   "publisher_concentration_pct": 33.3,
+   "distinct_publishers": 5
+  },
+  {
+   "location": "Dhaka",
+   "matched_rows": 15,
+   "leading_publisher": "New Age BD",
+   "leading_rows": 5,
+   "publisher_concentration_pct": 33.3,
+   "distinct_publishers": 3
   },
   {
    "location": "India",
-   "matched_rows": 65,
+   "matched_rows": 73,
    "leading_publisher": "The Times of India",
-   "leading_rows": 15,
-   "publisher_concentration_pct": 23.1,
+   "leading_rows": 24,
+   "publisher_concentration_pct": 32.9,
    "distinct_publishers": 15
   }
  ],
  "top_mapped_publishers": [
   {
    "publisher": "Vietnam.vn",
-   "matched_rows": 195,
-   "mapped_locations": 12
+   "matched_rows": 217,
+   "mapped_locations": 14
   },
   {
-   "publisher": "France24 FR",
-   "matched_rows": 23,
-   "mapped_locations": 13
+   "publisher": "The Times of India",
+   "matched_rows": 29,
+   "mapped_locations": 3
   },
   {
    "publisher": "ABC News - Breaking News, Latest News and Videos",
-   "matched_rows": 22,
+   "matched_rows": 23,
    "mapped_locations": 4
+  },
+  {
+   "publisher": "France24 ES",
+   "matched_rows": 21,
+   "mapped_locations": 16
   },
   {
    "publisher": "France24",
    "matched_rows": 20,
-   "mapped_locations": 12
-  },
-  {
-   "publisher": "France24 ES",
-   "matched_rows": 20,
-   "mapped_locations": 14
-  },
-  {
-   "publisher": "The New York Times",
-   "matched_rows": 19,
-   "mapped_locations": 2
-  },
-  {
-   "publisher": "The Times of India",
-   "matched_rows": 19,
-   "mapped_locations": 2
+   "mapped_locations": 13
   },
   {
    "publisher": "Al Jazeera",
-   "matched_rows": 19,
-   "mapped_locations": 17
+   "matched_rows": 18,
+   "mapped_locations": 14
   },
   {
-   "publisher": "CEOWORLD magazine",
+   "publisher": "France24 FR",
+   "matched_rows": 18,
+   "mapped_locations": 10
+  },
+  {
+   "publisher": "Facebook",
    "matched_rows": 17,
-   "mapped_locations": 6
-  },
-  {
-   "publisher": "The Guardian World",
-   "matched_rows": 17,
-   "mapped_locations": 12
-  },
-  {
-   "publisher": "Free Malaysia Today",
-   "matched_rows": 15,
-   "mapped_locations": 1
+   "mapped_locations": 5
   },
   {
    "publisher": "Education News",
@@ -333,9 +317,14 @@
    "mapped_locations": 3
   },
   {
-   "publisher": "Facebook",
-   "matched_rows": 14,
-   "mapped_locations": 4
+   "publisher": "CEOWORLD magazine",
+   "matched_rows": 15,
+   "mapped_locations": 6
+  },
+  {
+   "publisher": "ANI News",
+   "matched_rows": 13,
+   "mapped_locations": 3
   },
   {
    "publisher": "Brighter Kashmir",
@@ -343,12 +332,27 @@
    "mapped_locations": 1
   },
   {
-   "publisher": "ABC Australia",
-   "matched_rows": 12,
-   "mapped_locations": 7
+   "publisher": "RNZ National",
+   "matched_rows": 13,
+   "mapped_locations": 10
   },
   {
-   "publisher": "Los Angeles Times",
+   "publisher": "The Guardian World",
+   "matched_rows": 12,
+   "mapped_locations": 10
+  },
+  {
+   "publisher": "ABC Australia",
+   "matched_rows": 12,
+   "mapped_locations": 9
+  },
+  {
+   "publisher": "The New York Times",
+   "matched_rows": 11,
+   "mapped_locations": 2
+  },
+  {
+   "publisher": "Modern Ghana",
    "matched_rows": 11,
    "mapped_locations": 2
   },
@@ -358,14 +362,24 @@
    "mapped_locations": 1
   },
   {
+   "publisher": "Free Malaysia Today",
+   "matched_rows": 10,
+   "mapped_locations": 1
+  },
+  {
+   "publisher": "NewsBreak: Local News & Alerts",
+   "matched_rows": 10,
+   "mapped_locations": 2
+  },
+  {
    "publisher": "New Age BD",
    "matched_rows": 10,
    "mapped_locations": 2
   },
   {
-   "publisher": "Latin Times",
+   "publisher": "Los Angeles Times",
    "matched_rows": 10,
-   "mapped_locations": 2
+   "mapped_locations": 1
   },
   {
    "publisher": "Business News Nigeria",
@@ -375,27 +389,12 @@
   {
    "publisher": "BBC World",
    "matched_rows": 10,
-   "mapped_locations": 9
+   "mapped_locations": 7
   },
   {
-   "publisher": "BBC",
+   "publisher": "DW.com",
    "matched_rows": 9,
-   "mapped_locations": 2
-  },
-  {
-   "publisher": "Nacionale",
-   "matched_rows": 9,
-   "mapped_locations": 1
-  },
-  {
-   "publisher": "Puerto Rico Federal Affairs Administration (.gov)",
-   "matched_rows": 9,
-   "mapped_locations": 1
-  },
-  {
-   "publisher": "Independent Newspaper Nigeria",
-   "matched_rows": 9,
-   "mapped_locations": 1
+   "mapped_locations": 3
   }
  ],
  "same_url_multiple_locations_samples": [],
