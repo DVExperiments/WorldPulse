@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "release": "v2.4D.19.2",
- "updated_at": "2026-12-21T08:59:25.350678+00:00",
+ "updated_at": "2026-12-21T19:02:40.147513+00:00",
  "mode": "observation_and_offline_drills",
  "feed_outcomes": {
   "aggregator": {
    "total": 121,
-   "successful_nonempty": 104,
-   "successful_empty": 17,
+   "successful_nonempty": 111,
+   "successful_empty": 10,
    "transport_failure": 0,
    "unknown_item_count": 0,
    "unknown_status": 0,
@@ -20,13 +20,8 @@
     "google/environment/AU",
     "google/environment/NG",
     "google/environment/CA",
-    "google/hazards/GB",
-    "google/hazards/AU",
-    "google/hazards/NG",
-    "google/hazards/CA",
     "google/hazards/BR",
-    "google/society/BR",
-    "google/community/GB"
+    "google/society/BR"
    ],
    "failure_samples": []
   },
@@ -40,15 +35,15 @@
    "empty_samples": [],
    "failure_samples": [
     {
-     "source": "direct/RNZ World",
-     "error": ""
-    },
-    {
      "source": "direct/CBC World",
      "error": ""
     },
     {
      "source": "direct/DW Español",
+     "error": ""
+    },
+    {
+     "source": "direct/Global Voices English",
      "error": ""
     }
    ]
@@ -108,7 +103,7 @@
     "google_successful_empty": 0
    }
   ],
-  "frozen_snapshot_fingerprint": "c4a3ad547e9232f8aae6aa997f45e8b2d6014b00a4efcdf9f77fd56d12ec8fc0",
+  "frozen_snapshot_fingerprint": "b06ce9786640e9ba19c18634055fb50cc9f9608c653104b729753bcfaa48fe0e",
   "note": "Synthetic in-memory scenarios confirm gate decisions and snapshot immutability; they do not simulate network fetches, GitHub commits, or guarantee future source availability."
  },
  "limits": [
