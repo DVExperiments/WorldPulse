@@ -1,14 +1,14 @@
 {
  "schema": 1,
  "release": "v2.4D.19.2",
- "updated_at": "2026-12-22T07:59:31.160737+00:00",
+ "updated_at": "2026-12-22T15:54:51.531751+00:00",
  "mode": "observation_and_offline_drills",
  "feed_outcomes": {
   "aggregator": {
    "total": 121,
-   "successful_nonempty": 111,
-   "successful_empty": 10,
-   "transport_failure": 0,
+   "successful_nonempty": 107,
+   "successful_empty": 13,
+   "transport_failure": 1,
    "unknown_item_count": 0,
    "unknown_status": 0,
    "empty_samples": [
@@ -20,16 +20,24 @@
     "google/environment/AU",
     "google/environment/NG",
     "google/environment/CA",
+    "google/hazards/IN",
+    "google/hazards/ZA",
     "google/hazards/BR",
+    "google/hazards/KE",
     "google/society/BR"
    ],
-   "failure_samples": []
+   "failure_samples": [
+    {
+     "source": "google/economy/ZA",
+     "error": ""
+    }
+   ]
   },
   "publisher": {
    "total": 52,
-   "successful_nonempty": 47,
+   "successful_nonempty": 48,
    "successful_empty": 0,
-   "transport_failure": 5,
+   "transport_failure": 4,
    "unknown_item_count": 0,
    "unknown_status": 0,
    "empty_samples": [],
@@ -39,19 +47,15 @@
      "error": ""
     },
     {
-     "source": "direct/ReliefWeb Updates",
+     "source": "direct/France24 FR",
      "error": ""
     },
     {
-     "source": "direct/UN News",
+     "source": "direct/France24 ES",
      "error": ""
     },
     {
      "source": "direct/DW Español",
-     "error": ""
-    },
-    {
-     "source": "direct/Inter Press Service Headlines",
      "error": ""
     }
    ]
@@ -111,7 +115,7 @@
     "google_successful_empty": 0
    }
   ],
-  "frozen_snapshot_fingerprint": "6595275d049275ddf5f606340d27c27b1414d7c352a7053b5b4320b4069ab371",
+  "frozen_snapshot_fingerprint": "4e157698df7c0bf4b8a3c65db3a40663201fd615ddafcf898168c66cc8edc0dc",
   "note": "Synthetic in-memory scenarios confirm gate decisions and snapshot immutability; they do not simulate network fetches, GitHub commits, or guarantee future source availability."
  },
  "limits": [
