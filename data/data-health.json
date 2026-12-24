@@ -1,23 +1,17 @@
 {
  "schema": 1,
- "updated_at": "2026-12-24T01:58:16.442745+00:00",
+ "updated_at": "2026-12-24T08:54:52.865750+00:00",
  "feeds_total": 173,
- "feeds_ok": 165,
+ "feeds_ok": 171,
  "feeds_failed": [
-  "google/education/US",
-  "direct/France24",
   "direct/CBC World",
-  "direct/ReliefWeb Updates",
-  "direct/France24 FR",
-  "direct/France24 ES",
-  "direct/DW Español",
-  "direct/Inter Press Service Headlines"
+  "direct/DW Español"
  ],
  "google_feeds_by_region": {
   "US": {
    "total": 11,
-   "ok": 10,
-   "mapped_pre_dedupe": 123
+   "ok": 11,
+   "mapped_pre_dedupe": 154
   },
   "GB": {
    "total": 11,
@@ -27,103 +21,111 @@
   "IN": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 153
+   "mapped_pre_dedupe": 157
   },
   "AU": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 104
+   "mapped_pre_dedupe": 103
   },
   "ZA": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 137
+   "mapped_pre_dedupe": 159
   },
   "NG": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 112
+   "mapped_pre_dedupe": 107
   },
   "PH": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 139
+   "mapped_pre_dedupe": 152
   },
   "CA": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 102
+   "mapped_pre_dedupe": 101
   },
   "BR": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 83
+   "mapped_pre_dedupe": 99
   },
   "MX": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 244
+   "mapped_pre_dedupe": 255
   },
   "KE": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 140
+   "mapped_pre_dedupe": 160
   }
  },
  "mapped_articles_by_category": {
-  "conflict": 113,
-  "education": 94,
-  "community": 247,
-  "society": 45,
-  "science": 42,
-  "health": 96,
-  "economy": 99,
-  "environment": 55,
-  "politics": 44,
-  "hazards": 11,
+  "education": 93,
+  "conflict": 120,
+  "health": 107,
+  "community": 272,
+  "economy": 117,
+  "science": 40,
+  "society": 36,
+  "environment": 63,
+  "politics": 64,
+  "hazards": 19,
   "rights": 20
  },
  "mapped_articles_by_location_precision": {
-  "country": 515,
-  "place": 341,
-  "region": 10
+  "country": 582,
+  "place": 361,
+  "region": 8
  },
  "location_evidence_counts": {
-  "headline": 728,
-  "description": 138
+  "description": 154,
+  "headline": 797
  },
  "geographic_quadrants": {
-  "NE": 436,
-  "SE": 107,
-  "NW": 199,
-  "SW": 124
+  "NE": 482,
+  "SW": 144,
+  "SE": 111,
+  "NW": 214
  },
- "geo_signal_count": 461,
- "mapped_total": 866,
+ "geo_signal_count": 479,
+ "mapped_total": 951,
  "geo_match_rate_note": "Do not divide mapped records by total fetched: repeat entries, missing timestamps and expired items distort the rate.",
- "unmapped_sample_count": 1922,
- "unmapped_distinct_titles": 881,
+ "unmapped_sample_count": 1958,
+ "unmapped_distinct_titles": 920,
  "unmapped_by_feed": {
-  "Google News MX": 243,
-  "Google News IN": 201,
-  "Google News KE": 196,
-  "Google News ZA": 194,
-  "Google News PH": 193,
-  "Google News BR": 172,
-  "Google News US": 152,
-  "Google News GB": 115,
-  "Google News AU": 114,
-  "Google News CA": 111,
-  "Google News NG": 110,
+  "Google News MX": 256,
+  "Google News KE": 193,
+  "Google News PH": 191,
+  "Google News US": 186,
+  "Google News IN": 186,
+  "Google News BR": 183,
+  "Google News ZA": 181,
+  "Google News CA": 113,
+  "Google News AU": 112,
+  "Google News GB": 109,
+  "Google News NG": 103,
   "ABC Australia": 16,
-  "RNZ National": 12,
-  "The Conversation España": 11,
-  "BBC Brasil": 9,
-  "Al Jazeera": 7,
-  "The Guardian World": 7,
-  "The Conversation France": 7
+  "RNZ National": 15,
+  "France24 FR": 13,
+  "The Conversation España": 10,
+  "France24 ES": 9,
+  "BBC Brasil": 8,
+  "BBC Business": 7
  },
  "unmapped_examples": [
+  {
+   "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbDRHdlBqVDZRY1B2eEd2STlQSzJsWUtPdE5GMW5IcE1pSm4xVGQwYUhZNUVsSm9jOFJHdWRLYm5zU29MeTE5d0o3LTkxWFc0ZDg1ZG1XcDM0ZDRMeGRFeHVqTlRzTkRTeFMzSWdVVXljUHEtMllNSDVHZ3RNaTFZMjZMX2UwekNCUmNsQkd3SzlUdk5fTkFxbjZXZmFiRXFXTHlLODdDSDU3V1h00gGyAUFVX3lxTE5nZGhWbmNyc2VFdkJOR2NQZDdBdDNrdzR2bkFaWmtVeFh0MWQwRUFwV3lCd255YW0wVy1qaEN6S3kxX1RYOVNsS3Z3LUtadFpKcG1UY0ZLVm51S1FLSjhJQjYxclZKUHVsZjRUYVZENmswUDZueWtGZVVXUmp2TVRYMVc3U3MtT2ZnUF9acVdDb0cxZ2RCamZ3aThaU0hmaUxMbzlVc1FNaVdkdW94emxuYmc?oc=5",
+   "publisher": "Al Jazeera",
+   "feed_occurrences": 10,
+   "feed_count": 10,
+   "description_excerpt": " Myanmar to pause offensives over Christmas as air strikes continue    Al Jazeera "
+  },
   {
    "title": "Myanmar Military Declares Christmas Truce as Opposition Rejects Move",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNemVzOEZuWUNWOHhLZjRjRll2VlZxbzIweE1ENmhUWDdoV0VneFNyTk56QVF6cExLc3dlbWZrcnU5TTg5MW5vWGJQRFROTENySGJWMWtTQnNlaEZZZzZNVnJDb1FsWkR2WXBkSHQxWElhbldENFdIbFNPNFg5ZUpxaFpKbEZyaXdRdmhGaWVEeDhiVFBtZWRBNXRZMkdiQ2hmeDVQNFZpZVVKbkxpVjVkb3FxR3ctY05DdFRn?oc=5",
@@ -133,44 +135,52 @@
    "description_excerpt": " Myanmar Military Declares Christmas Truce as Opposition Rejects Move    ClashReport "
   },
   {
-   "title": "Over 5,000 university students set to march against chief justice's impeachment",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbU5nYWJjd0VxeFU4S2NOdE9PemVQQTdydjZsV1V1Y28tcG9sS0VUTWhqcGRUOWFxTWFBS3F2SFhhWWx3dTk3ZXU4UkZwMXhJZURJc1BZWmFaZm1QNHA0SllMLWEwcmR5c2RsdF9YcVdtZnlrQ01ZQVZ5NDVVTUpUazdybzJQVHNod2hPLUluc3l4RE5jSXZpd2pKM0FLTzBjZkZKSFdOUEUzWkdfMzhTUFBOaFZ3YjRGd1d1MlRLUWNJX2ZMX3hOaHhaZFlHU3PSAdQBQVVfeXFMTm9ZV2JjUlA4VXR0TWRid3h6bFF0UmtEamZhclFMQWx4ZG9nWk5qd0ZfckJDRGtsaVk5X1Ezd0JGeGFpTGhPVUdFRzkwSzlNeDNWVmxEQloyY2U3Z2xPNlpDWXNxN2lZTnBEQVdxSVRTNkk5YlUyR3M0SklhU0hESElEQjFwYU40d3ZfOHI4OGlpV253UlhhUk9HbVV1aFVRQkV1X0JaVFlXYldHMDRhdkY5NjZpNVEwWW9IREhyUnBaWlpzbTBWRG41cXIxMnBSYnJHLW0?oc=5",
-   "publisher": "The Korea Times",
-   "feed_occurrences": 8,
-   "feed_count": 8,
-   "description_excerpt": " Over 5,000 university students set to march against chief justice's impeachment    The Korea Times "
-  },
-  {
-   "title": "Myanmar to pause offensives over Christmas as air strikes continue",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbDRHdlBqVDZRY1B2eEd2STlQSzJsWUtPdE5GMW5IcE1pSm4xVGQwYUhZNUVsSm9jOFJHdWRLYm5zU29MeTE5d0o3LTkxWFc0ZDg1ZG1XcDM0ZDRMeGRFeHVqTlRzTkRTeFMzSWdVVXljUHEtMllNSDVHZ3RNaTFZMjZMX2UwekNCUmNsQkd3SzlUdk5fTkFxbjZXZmFiRXFXTHlLODdDSDU3V1h00gGyAUFVX3lxTE5nZGhWbmNyc2VFdkJOR2NQZDdBdDNrdzR2bkFaWmtVeFh0MWQwRUFwV3lCd255YW0wVy1qaEN6S3kxX1RYOVNsS3Z3LUtadFpKcG1UY0ZLVm51S1FLSjhJQjYxclZKUHVsZjRUYVZENmswUDZueWtGZVVXUmp2TVRYMVc3U3MtT2ZnUF9acVdDb0cxZ2RCamZ3aThaU0hmaUxMbzlVc1FNaVdkdW94emxuYmc?oc=5",
-   "publisher": "Al Jazeera",
-   "feed_occurrences": 7,
-   "feed_count": 7,
-   "description_excerpt": " Myanmar to pause offensives over Christmas as air strikes continue    Al Jazeera "
-  },
-  {
-   "title": "Africa Moves to Reduce Medicine Import Dependence With $2.1 Billion Healthcare Investment",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQzJHMVh3SkE1eC04UzRIUXRqdl9DSFlqaWYweng4VjI2ai0zYXNGOFJLdVg0ZmQ1X3NDMF9Dd1BTTUtYNVpGODZzX0pvUVZ1QW5nMG9CN3B1MEdzOHpaNi15Wk9NMjZyb2NSeWE0bmRFdFo4UXpqWDRwUTdIb0dHOVVTX3BfNFc0Sk9ueFFOMHVKTzg1R3o0d2N0SGpIWmUwTFhyZlAyNDFJNU1xeTNBc2tMck9oTGVreVdhblFnaWFsN2RrMEZYMVFKWnhGZUhNUjRQYjRn0gHbAUFVX3lxTFB0eS1hd2tPLXhFM2Y0VGpNcW1JS1h6Vi0wSGRrUXdkal96Zk1ncEZVRGczaDNLZ3NtSkxoRW1BeDNQb3RiejFCWkZ6clJkVzNaTDhhaTc4V0c1UzZtQkE3c2lqNnpLRTJPcDJCa3czY2dQTGo4b1JhV2lkY1NhUHRiUUhIN21Fc09NUlVtRHEtaHczbnRpeVpVTFpzOXdQY2Q2dS1FNkY5Z2Rad181emRRTzlKRUVDRHZScFBBalRMMTBaaGlBTXVOdmswZnZqVExQaWdKV2NrZzY2QQ?oc=5",
-   "publisher": "Devdiscourse",
+   "title": "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ2JHU3J4Rm1YcFczTTFiUDkxajFVZEY2U2VTZ3NQVVZrbm9qYVNtelBnSGNLTkF2TkNqV2VWZDF6Sy1mZDdGR0ZRclFJQzBxVk4zYlo2TEdib3gxODhOTGRCQ0tNZllXMkhTZE1RVU1QODhxek9UNV9jampqa202ZUY1NWlwVlJqOVVSejVzRzNVNjJFTXpoc1NrTTlYVEhfVDc2WTY5dFVkNEJKQ2hvMWVnVldodEpqUUswUWM3Zjg5QQ?oc=5",
+   "publisher": "Mongabay",
    "feed_occurrences": 6,
    "feed_count": 6,
-   "description_excerpt": " Africa Moves to Reduce Medicine Import Dependence With $2.1 Billion Healthcare Investment    Devdiscourse "
+   "description_excerpt": " First ‘state of the Arctic’ report published without NOAA support paints grim picture    Mongabay "
+  },
+  {
+   "title": "WHAT NOW, WEDNESDAY | 2026 Economic Year-Ender: The Year the Numbers Stopped Reassuring Us",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSzJGcnppekt3NjZnZTJJeUdrelF5aEp6SGdaa0ZnS3BQUVJwbjFBTElVRUdZSVNYZmNUOHZsM3c5aE5LeDR4NW9QY0hvWTJzeldCZ3FGdGVTZTB4by1jOVlMS3FvZG1vb2paT0pQRUtIZXMwMnE0UXVQTDNfck9xM19qZWI5WGdKb0dwMDZ2U2xGOXRreGs2Y0p5TFpEZTV1SURLN0M0QkZJajZFUS1yR0V6SzJkaFN0X1lLMWlRRHN2VXVTc19r?oc=5",
+   "publisher": "MindaNews",
+   "feed_occurrences": 6,
+   "feed_count": 6,
+   "description_excerpt": " WHAT NOW, WEDNESDAY | 2026 Economic Year-Ender: The Year the Numbers Stopped Reassuring Us    MindaNews "
   },
   {
    "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
    "publisher": "Reuters",
-   "feed_occurrences": 10,
+   "feed_occurrences": 12,
    "feed_count": 5,
    "description_excerpt": " Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution    Reuters "
   },
   {
-   "title": "\"Cheap\" knowledge accelerated by large models",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TNUMwTXV1aDdKelNfVWNoOTdOY1hQUGRkb3NPRlg4Sm1uaTRpd3ZnX3N6ZzRsaUpsSG9jV290SXNBS2JLbS1QNGRBN1h1eEpxeG5R?oc=5",
-   "publisher": "36Kr",
+   "title": "Argonne in 2026: Turning Powerful Ideas Into National Impact",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYkh1Ni1Pdi1DSy0ySGYxZVZrSXEzb1dqWVRPeWV6clRsSWtuaWoxd1I0MEFtaXEtdlp2ZmdxNXVERGpFSjYxWXYxSnI0Y0VZdHpDdXQ4YmFfOERqa2ExSmpQbVpQcHozMU5LaVNNOHNteV9hd3dHWUdjR3UydnNrZEhteUpMN1lkNmd0bUl1OUxScENzRXo0LUFSVdIBmwFBVV95cUxNYkh1Ni1Pdi1DSy0ySGYxZVZrSXEzb1dqWVRPeWV6clRsSWtuaWoxd1I0MEFtaXEtdlp2ZmdxNXVERGpFSjYxWXYxSnI0Y0VZdHpDdXQ4YmFfOERqa2ExSmpQbVpQcHozMU5LaVNNOHNteV9hd3dHWUdjR3UydnNrZEhteUpMN1lkNmd0bUl1OUxScENzRXo0LUFSVQ?oc=5",
+   "publisher": "Newswise",
    "feed_occurrences": 10,
    "feed_count": 5,
-   "description_excerpt": " \"Cheap\" knowledge accelerated by large models    36Kr "
+   "description_excerpt": " Argonne in 2026: Turning Powerful Ideas Into National Impact    Newswise "
+  },
+  {
+   "title": "US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaldMY1FsMjh2cEF2OE1FbmdJS3lsTEN3SDlNcE9oa3daXzljTkNyYjcweUctSmZ6aEcwUElFZ3pxMDVLUUtfTWtmYVR3SzMyRV90TVlMVDB6Zng4OFJ6Y01Sb2VXWFY4LTlfT21ZazJYY2hZUWItSEp0Y2RUMkFjc0xEbDVhWW8zejJ6NmxCVXotNFY5Z3dUQnZJbVJVS3o2eEZtdkNiUDdDVUNXdl85LVJNTXFYYTJFek1rckpNQlRuTURy?oc=5",
+   "publisher": "VernonReporter",
+   "feed_occurrences": 8,
+   "feed_count": 5,
+   "description_excerpt": " US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent    VernonReporter "
+  },
+  {
+   "title": "Non-Parliamentary Party Coalition Urges Government and Parliament to Quickly Discuss Election Law Bill",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbl8tLVowRFVQYnA2cFBscWRiemhjdUdrZ1pxZ0JmSl9MeWJWNlczcm5CMmhEbndiUDZ6ZHNrcmZwRnVRYlNhSnE2d3FUazVZMThwelUzSmJLaWdPdVNCRVlTTV9HZGw3R3hwS3M3VFhnWXZUOTZwd0x3VWZ0dWR3a2F4WWw3cVAtc191cHJRVHNqc3lmQ0hGaGNudVNEWGs2WWRXXzhnbzhMYUZ0VmY5aVBkX1FubGhESXAxbVR6bGI?oc=5",
+   "publisher": "Kompas.com",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Non-Parliamentary Party Coalition Urges Government and Parliament to Quickly Discuss Election Law Bill    Kompas.com "
   },
   {
    "title": "Jess Wilson’s government has ‘unfettered power’ in Victoria’s lower house. But in the upper house, it’s a different story",
@@ -181,12 +191,28 @@
    "description_excerpt": " Jess Wilson’s government has ‘unfettered power’ in Victoria’s lower house. But in the upper house, it’s a different story    The Guardian "
   },
   {
-   "title": "Karnataka government cannot reject law cleared by Parliament: BJP",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdHJjamZLMDBEak1QMnBuQmlyb1NzZzNUbUQtTlNYckFGY1loLVN2YmI1dW9aTjRIamg5SFE3T0J6Q2pQTmg5V254LXhkREdXT0RYS0FqcUNVclk2N3p1akYtd0ZsZm9KSEs5cUlVNzI0RVhMRlJmdzItbTFuSWtMd2djWlVQSGtWZmlORGQyTTd3VkkxSTFLSWc1M0JOenZlQnVjblRmMXdTNlRSVUtjemQxRmJWWHhjMDA2ajFSN3RLZHJF0gHSAUFVX3lxTFAxRWZYaklERTRReGFIcExmYkM5Ny1rbjZvaTBxVmdXblM1XzQyX1ltdWFGZUxfSjU5OW5yckFzaWdvSjhkMUl4cUhPUGpZbGtYZ2ZibHJHd2FhY2dQd1lKRVFRQjZoTUxxVFFIMXc5RjA5TzZaT1RHR0VoZUhNN1BVX3Vka3lUenpFVmYwekhObi00LXlLVUZNZzdRNFhUckxxTFdfRGdRbU1yRTRoaUlLU0syWmM5aU9zXzZHb01pSWZHVFo1ekpJWnFuZWk5N2gtZw?oc=5",
-   "publisher": "The New Indian Express",
+   "title": "Joy demands election within 90 days",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tallCNVowRnViaXdpMElqRVdxTzAzTU0zWEFfUmJPSmx3WWNUdm5MTkNienpNNWd4WmhEbTBrQjJUUDMxZENTSlo1SHI1Tzc2TDZ4TDRqc1BfbVVmaldQdzFrblZNUHB0MHF6aE82cXNzUQ?oc=5",
+   "publisher": "New Age BD",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Karnataka government cannot reject law cleared by Parliament: BJP    The New Indian Express "
+   "description_excerpt": " Joy demands election within 90 days    New Age BD "
+  },
+  {
+   "title": "Non-Parliamentary Party Coalition Calls for Involvement in Election Law Revision",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeFBxdjk1dEt3WElMZXdnRkhQTXU0VXFBMEJ4blJndVFFX3Nwc3EzbEpNakFldkdJdXNFZWFBaWFYd1ExT1d0N2VrWWVDR29rZnE4N3lJNFZ0czNjcDBOUWZGQk1EN2UxaHYxX2txaTVsdU02cmFaeEhCMV9rRW40dkhUMDFGVzRKZXd0SmZ0cFN2V01PSVM3VEJHaVNNczN4aFlZU05VLXdZN0pIVEZFMW9lVnoxaHA1LUFtR0tUUGpVNHFwQ0E?oc=5",
+   "publisher": "Kompas.com",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Non-Parliamentary Party Coalition Calls for Involvement in Election Law Revision    Kompas.com "
+  },
+  {
+   "title": "Colorado Parks and Wildlife and Great Outdoors Colorado award $9.99 million to projects advancing #Colorado’s Outdoors Strategy — Travis Duncan",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNVczc3Bfd0lUV21SSTJXXzktRTBuRERxdC1oUm4tMkVTa1JpMzBwaEtNUXU1cE01RFZOXzI2Qzc1Rm1DMkw3NHZIcXA5TzNqbG5vQU45UVdBSi1iQ2ZNZl92eHVOald0S1A0QXJiRkQ4MzdCUWk0QTRIX3JMMVVUNFQ5NWhVdEVsQ1MzVUxxc2U5c29XdDNYYm1maGdaM0ZZRk5YcVFhazJiNXhlaEJPdzhqTFVOaGtyVUlaYVhPQnNTUC1NSkxmYlZTZjBxZExtNXdhTlJvSDJXM3R4VFZUMXVIZVViNm9PazdPQkxPV0JMQkVEUzZhYWdvVllCQlZHRlVBVE1n?oc=5",
+   "publisher": "coyotegulch.blog",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Colorado Parks and Wildlife and Great Outdoors Colorado award $9.99 million to projects advancing #Colorado’s Outdoors Strategy — Travis Duncan    coyotegulch."
   },
   {
    "title": "Tusked pig arrives at Chester Zoo as species faces wipeout in the wild",
@@ -195,14 +221,6 @@
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " Tusked pig arrives at Chester Zoo as species faces wipeout in the wild    Inside Ecology "
-  },
-  {
-   "title": "Conservation bill withdrawn but concerns persist",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSHZLa1p1Uk5IYnFaRVpOX2lZaFpIMXlIVW8wWTdQWUxYQXJucndCQ2VDRm1jZi1OS192bkVOTUlFaDJKMWZoUGhZWTRDRHY4Y2NlQTFXaFFsRHpsOUNlQVdxMWdyUkVwMHFycjBrZV9ZTVQ1dUpkM2N4YXg1a0ZSSkx4WHU3Y21xdmUwSmJEX09fZkQ3?oc=5",
-   "publisher": "Cayman Compass",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Conservation bill withdrawn but concerns persist    Cayman Compass "
   },
   {
    "title": "Scottish community landowner to embark on landscape scale habitat regeneration with shift to sustainable deer management",
@@ -221,28 +239,36 @@
    "description_excerpt": " Bhupender Yadav chairs 93rd meeting of Standing Committee of National Board for Wildlife    Manorama Yearbook "
   },
   {
+   "title": "How wildlife managers monitor Antelope Island's bison herd",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3JpYXpJdldvVV9QR3NaeGxkcEpDU0lfVnhsS0VDOHBVZ1YtMnJSWDMxVGdfcUd3TGZ0N1VuUm1EaW1OdXNvdER0VW9vbjNmbER4a09HN0VUZUtrQzZBR3dlSkNJSl83dkhTYWZ4M2NGM3dQbXo3WVZFNEw2Nk44VWt3TWExVlp2ZjNubkN3?oc=5",
+   "publisher": "Utah Public Radio",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " How wildlife managers monitor Antelope Island's bison herd    Utah Public Radio "
+  },
+  {
+   "title": "Interior overhauls public land agencies",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFdHMnJ5YURmM3dQbjhjS2Vta1MyNmZSelktUGlaUWRBU3g1Umt3TVprZGdNbFpROFQ4M2RtVWcyNU1tQU5LV19QMHRMOXlwcHYtWVVLUk1lSVdzVllTakxKa3VNd2JDbkhNWFQ3bWVpUGtyV3E4M2IzanAySnd2eFRqMHVxM0RkaEJYUUNqdlhHVVRHQzhDSmF1RE51aXVXelRrWG5VRHVIQWhTeVE?oc=5",
+   "publisher": "High Country News",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Interior overhauls public land agencies    High Country News "
+  },
+  {
+   "title": "Halda Power fined Tk 1.57 million for unauthorised hill cutting",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWJFRVlNdUtBelVhOTN0MDM5NHNWOUZvRTNtMVJiQ2ZyR19yejBmVnQ3WlZ4RGl1VXVQSk9zRzJmNmxHTzdPOFluNWptU09Bdmh1VGFDWGxfaFY2SWdBSjRlX3Ytd25tZ081ZGNmclpYR3hPbTE4VDNlTlNqNGctUllNSlV0N3J0VWhQOElPT3VEQkQxSlBV?oc=5",
+   "publisher": "The Climate Watch",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Halda Power fined Tk 1.57 million for unauthorised hill cutting    The Climate Watch "
+  },
+  {
    "title": "Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUjY0enlYUXJ2S2hNaVg0V0duY2wxamRlaFpOV1dEZFMzV2dJckl5d3RWTWpjNmxOek5BN0p5TElUNEN0VlRZNFdCYVdoV2VLUHpkMi15YUFJbnlzMkFNTFpZUXVtRWpmbjF0WExiU1lDVW9Ld2lYQ2ZCYkhNbVY5dEJWdjhpbmlUbmRwZGRYY0RVNWZqczQ3b1M2Mzh0aklEVlJ6SjBRVDZnRUdPQVZLZmFHclNOQ1gwUVN1RnN6RzPSAcYBQVVfeXFMTUxfM2VvY0NhaWlhZ3c0VF96SHhFWnRreDI1MXU5WXZoa2NodldnbkZvYTNDdWxKT0VXQmdycm0zSUFXd2l2ajJjR1MwSHpFbkx4QVV6YjFUQjVQdEZ2R2ZHejJsX0ZaNS1OdXJhel9JUVhFWTB2RTA5a3EzZVVJZjJ3bDNJOE05blB4OW8xVk1TTUJMcHBpYV9fT3BWZEZIdnpqNjNJTkd5S0I2bTZvaER1TGRxX29uazJmWmZjTUEtMHRDSEhB?oc=5",
    "publisher": "Mongabay",
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy    Mongabay "
-  },
-  {
-   "title": "December 23, 2026",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54NkVOcEhmR1ptcTRyQUQ4YkxScDF5cTQwWTVuQ0J0WDF1WjB6cGtKdUFManY5dkZ2Umwzb0xjNWVQVUZ0NzZFYXlJM1Y?oc=5",
-   "publisher": "coyotegulch.blog",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " December 23, 2026    coyotegulch.blog "
-  },
-  {
-   "title": "Peterborough's young job hunters given new hope in conservation",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15T212TTY0cEtNWFBOdHFUbHpveUlYMGlZQXF3OHVVWGJYRDhDZDFuZGZ6N2p0X1FNaVpBTjIxSFJDTGdzcGJsQjNmdWpTQzBNb0FVVlVjY1liY3M?oc=5",
-   "publisher": "BBC",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Peterborough's young job hunters given new hope in conservation    BBC "
   },
   {
    "title": "Dereck Joubert - Co-founder and CEO, Great Plains Conservation",
@@ -253,12 +279,12 @@
    "description_excerpt": " Dereck Joubert - Co-founder and CEO, Great Plains Conservation    yespress.io "
   },
   {
-   "title": "FRIN disputes Oyo commissioner’s account of fence demolition",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZDM1UlEyS09NSDNOYUplQUVNSkVGQXEzaFRUblFKYlNpMlhmS3ZZMG1qN0s0YWF4aWNQc2FsMkNmZUZDenZ3bXd2MFRMcFN4WVAwcnlDbUtGbmJkbEhZNldkVkZpeVM3dnBEUUZEUTkwVlZzd1hhME5yYW1FLTJ6TjFaVFEydV95VE9ocEZycE01clpW0gGaAUFVX3lxTFBkSHo0UzZVRGRsVXpvU1FHRml5YUFRczRxOU81SDZXb1JweDNTSGNTQWdGam92MnlMVm5VZzdObDJ0ZHptbDFHX0NydVZNbFdGbjRfM1JFdHcwbDBjeW5ia2dSTy05a2dPdkxVblZNVzZfVzR6Z2FJZWFNdlNabTdqckFtY1dTZGhDak00U0c0T0NPeGdrOXZEWlE?oc=5",
-   "publisher": "The Nation Newspaper",
+   "title": "Centre rolls out conservation action plan for clouded leopard, identifies 14 priority landscapes in Northeast",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRlkyVk5aMXJHVWlNMVNsZF9aSU1CS1ZCOWNnMVZTd2xPSEdRZHd1MnRab3E5anNLN1ZSYmo0c08yaHVIRG91dlZHR2tnbjIxX093TnBRaUFQcU1VZU9MSDdscnlCMUxmZDVUYm81OXQzcXhXeEFPdXVCZGhYLVdKbXExRnVTaTItblF6TGpwWDdKc3dJVkN6S19EWEJINjg5dk11VC1Eci1wQ0s1T2daWFhOc2dzLXVaclQ5bFRnX0pYYlgtdmU1bFN6bDhfNmc?oc=5",
+   "publisher": "DD News",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " FRIN disputes Oyo commissioner’s account of fence demolition    The Nation Newspaper "
+   "description_excerpt": " Centre rolls out conservation action plan for clouded leopard, identifies 14 priority landscapes in Northeast    DD News "
   },
   {
    "title": "The Unsung Forest Warriors: Recognising the Sacrifice of Those Who Protect Our Natural Heritage",
@@ -269,20 +295,36 @@
    "description_excerpt": " The Unsung Forest Warriors: Recognising the Sacrifice of Those Who Protect Our Natural Heritage    Sambad English "
   },
   {
-   "title": "Six Climate And Wildlife Gains Of 2026 That Offer Hope For The Planet",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQk16dTZtRmFMWVJjbHJBQlVtLW54R2NtTlRWZjhDako0dUxKWkF0OGtXanVpNF9kMXlZYTJrYmc0c0JkdTdxaVNzOXVtbXlTb0IzTi14LXg5UUUxTXJ5bEtHRTVqSHhZZ1hMNW9Bc29odlJ1amw3djQ2dTV4MXNCbWpWYVNzdkVib21sczl3NW1HZVc4eWFVc3dkWnFQZEZlM05sd3h5TQ?oc=5",
-   "publisher": "News Mobile",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Six Climate And Wildlife Gains Of 2026 That Offer Hope For The Planet    News Mobile "
-  },
-  {
    "title": "Natural disasters, political failures",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TRzlPNkhBWEdMMmZrczVONDVVVXB0aEw4WDhNbnlaR3Z1dG1hZXFMMDh6U1JUQVhuOE8tY3BmYzctbmJZWHRsNV9rcG9yZGpkclhpbkJzRlQxaWpLZ1BBMGUxS3NSanItbi1JX3RzYw?oc=5",
    "publisher": "civicus lens",
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " Natural disasters, political failures    civicus lens "
+  },
+  {
+   "title": "Actress Shin Min-a Donates 260 Million Won for 17th Year",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX0N3eEVUUWhXank3a0w1Um5EclNETFYzRFc2RlVfSXJySkc4cEdISmdUYUxMU0t2bnhRSDNNZnlqeVg4Nk12Szk0MUdfYU5wMFlhZEpuUHo4cTdQSmZ4S3BqOU1NSkZEUE13eTlBVkF0ajlveEl3V0ZYa0J5bWhzcHBZaVpBQW15NkVWVnN3?oc=5",
+   "publisher": "조선일보",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Actress Shin Min-a Donates 260 Million Won for 17th Year    조선일보 "
+  },
+  {
+   "title": "Shin Min-a, Star of Hit Series ‘The Remarried Empress,’ Donates 260 Million Won ... 17th Year of Good Deeds",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQbWk0Mk91bUtKeVdJbms1WDhkaGFBVmxZb2pSVi1UUEI3eWtEeDhQblI5YU1Vc2dxSHM3bmxfN2UwOVJKTG5oQTVFRG95ZE83anc?oc=5",
+   "publisher": "매일경제",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Shin Min-a, Star of Hit Series ‘The Remarried Empress,’ Donates 260 Million Won ... 17th Year of Good Deeds    매일경제 "
+  },
+  {
+   "title": "Shin Mina marks 17 years of giving with 260 million won in donations",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMTh5RlE5enktYmZ6eFNqTUs5ZHZDUFNxNUdwa3VSYWppRWVSLXZJejRzakJ4UnlTWUhKNUxlRllER3g5M2M2WHB2SS1HaFlTRXk2UnhEc0h3VVJBWWVCb21nYXRmc09jeTM0eU1fMWNRYUxvb1Q4b1RCa2RaRmRJNVItWTlaVnl50gGcAUFVX3lxTE92ZU1lWjA3d3VJdjNib2FzSmt3WkhhajE5LS1mUFFKMUtwMVJsX1RLWndnR29LSnZBbzc0SVdnd0IwOE1LaEp2VHI4ZVpwOVhEUWJyUmk0bHpVaFFwSVRtbTdyTWwxeTFuNmNpSFU2YkJoVWlFR2VPWGU5aE9RdVZibTc2SjRXVTltNGJpa3hVT014MEVhQ2FtdlR5Rw?oc=5",
+   "publisher": "Chosunbiz",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Shin Mina marks 17 years of giving with 260 million won in donations    Chosunbiz "
   },
   {
    "title": "NEET row, ICE crackdown, cost-of-living crisis: The protests that shook 2026",
@@ -301,20 +343,36 @@
    "description_excerpt": " NSFAS reporting puts spending under the spotlight    Daily Maverick "
   },
   {
+   "title": "Lewisham Pauses Approval of 45 Homes After Jude Law Protests",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RSU4xMXRSMWxmZDd6cHFZZnNHUFNRd3ZCemRZekJzbU1zcFc0NFV5b3FZdEtXNEROZzB1V0lfQWdKV19zdTg4VjNMcWV5T1pqOEtkZWlhaEhlRU93UWY5X3YtSjVEQms?oc=5",
+   "publisher": "Peradaban.id",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Lewisham Pauses Approval of 45 Homes After Jude Law Protests    Peradaban.id "
+  },
+  {
+   "title": "Lewisham Halts Blackheath Housing Plan After Jude Law Protests",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhMC1qcGNDcE9Ta0hHR3hyLTRxZVlaOVdHVXRISVdwUm92ekNRcjd1YXBHWjkzdS1HczducFpXZmEySGJXWWhBZjFCWVNqSm1UbVNoLWdJblVKY2FaVHZhSnlhbTVSUWUwZTU2aA?oc=5",
+   "publisher": "Demokratis.co.id",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Lewisham Halts Blackheath Housing Plan After Jude Law Protests    Demokratis.co.id "
+  },
+  {
+   "title": "What we know about the new CDC director amid praise from doctors - ABC News",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRHZoVl9jM2xfc2MwRGxKOWlCNTh0Mm1VeUxneGp4T1BtU0VKZjItV1RlNEkwNFVXdFh6XzM4V1dTc3FhbWFneXBCSmp1VmZRWDh3WGtIcmJFSDBac3FKaS14Ukx0S1hQMGFnVElLZlV3MFU3U0tjQkRacFdNdVhBYWdTN1cyTzNrNnfSAY8BQVVfeXFMUFpldUZTWjlhQm5nN2dVT0lMSHp4RVVfbEN5bl9KcEMwSkRTOEJNM1lZbks3c0g2aG5UR19nTGlHaVAxNkZTNi1jeDBkUWNEdURzLXVHbkE0dGxzdDc3WmhyWEtMSC1ydTJxWUZMY0xVYy1oSndvYUl0eUJiem5FVEstX3kybTRxczdNRDg4X0U?oc=5",
+   "publisher": "ABC News - Breaking News, Latest News and Videos",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " What we know about the new CDC director amid praise from doctors    ABC News - Breaking News, Latest News and Videos "
+  },
+  {
    "title": "HonorHealth hospital selected for national infectious disease preparedness program",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX3hMRTh3X1NFU0lEZjJRZWY1RmdyWHlIbGtRRUxWVWVFMFNvTlZKVG1sVDFRSm0xeTdGdVFhNGh1QzcyRlgxNG9KN2FGX3Y0WC1RWWJMOWxuTnJnWTNpR0R3N2s0TEdSSjR3bklhYVpMaU1RbzdzUkM3NlNMM3FuSnh0TEJNN1RDajBGSnEzbDAyWmVIOWtkalprYnV6NWtnX3AzR2pKQ2NUNUl2TWlnY1J6Umc3UGJqUXVV?oc=5",
    "publisher": "Arizona Digital Free Press",
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " HonorHealth hospital selected for national infectious disease preparedness program    Arizona Digital Free Press "
-  },
-  {
-   "title": "Doctors, hospitals are getting a crash course in measles",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY1dROF9rQnN1LXh5UGVhOERrMlZLa1pPakNDMlpKQmNKS1M1NzRuOHgxTnhReS0xZlliY1JBVWQzTWNmTHR0YTdFMDZqeTZqTnNaRDd4UDAzb3VfOEhtSnU3S3dGeXJVcW5ySEpyeml1clNmWVBFdjZGZFFlX1JkY1o4SEpob2o5cW1nYUctYVRSQWVtTURXV2xPMVNTaGVtVlhR?oc=5",
-   "publisher": "Chief Healthcare Executive",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Doctors, hospitals are getting a crash course in measles    Chief Healthcare Executive "
   },
   {
    "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
@@ -325,112 +383,48 @@
    "description_excerpt": " This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%    Science Daily "
   },
   {
+   "title": "Doctors, hospitals are getting a crash course in measles",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY1dROF9rQnN1LXh5UGVhOERrMlZLa1pPakNDMlpKQmNKS1M1NzRuOHgxTnhReS0xZlliY1JBVWQzTWNmTHR0YTdFMDZqeTZqTnNaRDd4UDAzb3VfOEhtSnU3S3dGeXJVcW5ySEpyeml1clNmWVBFdjZGZFFlX1JkY1o4SEpob2o5cW1nYUctYVRSQWVtTURXV2xPMVNTaGVtVlhR?oc=5",
+   "publisher": "Chief Healthcare Executive",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Doctors, hospitals are getting a crash course in measles    Chief Healthcare Executive "
+  },
+  {
    "title": "Flu, COVID-19 may be unwelcome guests at holiday gatherings. Will hospitals feel a Christmas crunch?",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeG5NTU5NSHVibVF3MGxTZzZHNno2MUlHNUd2b18taUljV1gwVldkR05VVWNQa0lNU2Fvdy1hT0wwU1liMFpjOTJzbm5iXzlmWXBsQXNVVmcteHFKVllGM3ZEeGI2YXV1b2lFZHBzOEotTjU1bGkyM3hvTm1kcEpYTF8wTWJTWmdrdW9ZUWVUWEVBSkU?oc=5",
    "publisher": "CBC",
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " Flu, COVID-19 may be unwelcome guests at holiday gatherings. Will hospitals feel a Christmas crunch?    CBC "
-  },
-  {
-   "title": "Frequent X-Ray Exposure Linked to Parkinson's Disease in Alarming Study of Hospital Workers",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFpvd2E3czlTQkpCajVvSjVYQjFHWGZIendPWE93Ml9vNVkzUmFnbFgzdzVBR3FiekY0Qlgxc0IwNEJURGpvazk0ZDRJLU9CTWI1RFpNZjdKTkZlUThiRTZaOGJyTVdFOWozOEdITWpVNlR0Tk9tTFh4Z25UNFlrdkRqVXVyd1J5ZU1PLUNDNUZuUi1JUEdpU0RVZVhSOS1teWl2RWwzdWJhcDZmTDNLa1E0N29FQmNxeGEw?oc=5",
-   "publisher": "Gadget Review",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Frequent X-Ray Exposure Linked to Parkinson's Disease in Alarming Study of Hospital Workers    Gadget Review "
-  },
-  {
-   "title": "Shifting care from hospitals will only improve outcomes if we include prevention and ensure neighbourhoods help design services",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVElpelRKeWI0U2w5OVhjWTd2eXFyVVFqM3JYQ0ZOTXpDSVZtMlhLUlZUT2REMWJPMjVXTW42TEZGczBoSUFGSGFES2R5YnlkNm5tZVRmT0xYcHk2RllKWG0wV2VnUHFRX2FXMmZWNDNGdFBGZXlPbnA5UHhLaHlNdHFORnc3R3RxQ2RTSURWNENxSTktLXR4bmpoZ3lFWlhYcnlqektuMEJ1WXZFMjlOMDRKczdsd19RWkd3VWNkV25WeVhNemw2MVBjdGVRaENoa0VnZl9jLUx3WFYwYUFDUA?oc=5",
-   "publisher": "Politics Home",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Shifting care from hospitals will only improve outcomes if we include prevention and ensure neighbourhoods help design services    Politics Home "
-  },
-  {
-   "title": "Hidden in Plain Sight: why Clinical Nurse Specialists matter in rare disease care",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHREN1lQd183RXl6bzV1aFVySFdjdzkwcXNheExUZ2xOR2dxQ3haaWgwRmVUdmxTSHpDbm1XOF9TQ011WDI0ZnEwVDEydDAyTXltSTdPQTRlQk9fUXF1YjlYWnhoaXpWb3ZxWXhxdE5saGUxNWhKLXJhNXpYSHRSZWFQSm8ya21qeXpRX2pDT0JNcXpLWG1rYU05ZDdjYm1veUxtQ3dIQmZyRTdWNl9xcDZfT1EwQQ?oc=5",
-   "publisher": "Politics Home",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Hidden in Plain Sight: why Clinical Nurse Specialists matter in rare disease care    Politics Home "
-  },
-  {
-   "title": "Health Secretary Edwin Mercado leads the DOH’s annual press conference on health and safety during the holiday season. | via Raphael Bosano, ABS-CBN News",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZTkzMWVUY3VYOUtQUG5WZlpWeTFqcmRfcFh1dktVTENIT3BrQlgyV0NSbEJsNHRhNWJiSktVTUdEQWdkMzdrQUtsN2VBd05uTnJKakN4eGd1QXZ3MVN1UTZ3NVFtVzhCWXhKd0huWUlsR0dvRDJqRGcwN3NwZjA1ck5HbVhJbXA4Y1BHR2NEUVBvSl9FN1htOFZYa25OWnNhaGtlOTFGTWZTMjZBS2xFRkxPY3FMV0FFclpFd09CUlpZX3dycmo1dkdDdUhIUTZPZHJZb0pB?oc=5",
-   "publisher": "Facebook",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Health Secretary Edwin Mercado leads the DOH’s annual press conference on health and safety during the holiday season. | via Raphael Bosano, ABS-CBN News    Fa"
-  },
-  {
-   "title": "Alia Cedes Vandeikya Hospital To FG For Disease Centre, Relocates General Hospital To Ihugh",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa3U0Z1dWNGdpalA5b2llNktkY3BNRmdKY2w3QWpVZWZzdFNKSTdVeDRlV3l5U3Zxblp5a3FCc2R2VHJOUThKTGk3ckt0N2tqdllBaG1tamtGWG9NQmxhb0FYdXBWQWZaYnFYbjB4TDNndnpRTGxCcEdrVmd5NWlGTC1BX1MwVktVZnEtMko1TGNMQm9zdHJoVHhzMExEcHNGMmp4TU5ycmJ6dTZsSVZoZzZqQQ?oc=5",
-   "publisher": "LEADERSHIP Newspapers",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Alia Cedes Vandeikya Hospital To FG For Disease Centre, Relocates General Hospital To Ihugh    LEADERSHIP Newspapers "
-  },
-  {
-   "title": "NACA hands over $1.58m laboratory to boost disease diagnosis in North-East",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOTdVbzFqZVU4dERxTWtkNzJmd092OS0tTi14QjNkYUt1ZENwT2dVaUY3Z2NCeWVCQ1YxQVZ5U3BkU09UbnNQYnlmWXpBUmw1V2hUQnN6NEh1bzY5R092N3d3b2dobXBTRWw4TlZPWkV2WE5wNi1VMkhwOVA4M01HOHotN3BNXzM0VDdtQzFvS1gxdE1LSGlrTERrSFhMQ0QwbmdsTFJQbU0?oc=5",
-   "publisher": "Punch Newspapers",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " NACA hands over $1.58m laboratory to boost disease diagnosis in North-East    Punch Newspapers "
-  },
-  {
-   "title": "‘Camel covid’ could race through hospitals without doctors knowing",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObGsyMnBoVGJTSnprWlItQlZpODFSVkNGR2lreko0V2J4QXVQbnZfaDJYWE1JSk9wdDBBQ0xHTzBaN0pTRjlmMVFsVnRWZDRrRkZvRzl2S0ZPNm5yNklxOUMwZVRMRF9BWkJtOGZhazZsbENGdTRJTHZhNGh5anBPd2paSHRJZjA4M3ZidUQwYXNzd2Vwa0hnWE9lMGkxNWduZHJpZjQzRXVNTDlvdEo5UFJWVFBOa2kwVkdlc3RDdEdPSXZ1TzRTVDV5LTA2LUE?oc=5",
-   "publisher": "The Australian",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " ‘Camel covid’ could race through hospitals without doctors knowing    The Australian "
-  },
-  {
-   "title": "Health ministry's own report shows nothing paid for sickle cell screening in 2024",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYjV1SHg4YksxUFdmaHB3dzFFRHp4YnRJZF9EdklTem5XZUdxYVNlZzRzM0dYZm1yT2ppaG1uNmJiVk9WSktOVENjZmtVMDdqZHJEcTM3UjFaSkNma2pub0k4MmEyR3puSlVvZFk4dTRHWmI5cWVIMEpIczRUVGZDMDVDYw?oc=5",
-   "publisher": "3News",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Health ministry's own report shows nothing paid for sickle cell screening in 2024    3News "
-  },
-  {
-   "title": "Colorado hospitals are packed with flu and COVID patients ahead of Christmas",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONUctaklFTnVCdDk4cGdPUGN3OEUyQUR2QUtjeTBYSjEwVkN4UVdwSDJUYXBXdjBkSFhzSlREUFJoQWw3SXNPU2poMG5XeWtrSGFDN2JIUmtBb3J3cmxOVXJOODlJRmNsbTZRSUlpV1JLWnFOekF0bWJfMXlwN0k0cQ?oc=5",
-   "publisher": "Colorado Public Radio",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Colorado hospitals are packed with flu and COVID patients ahead of Christmas    Colorado Public Radio "
   }
  ],
  "unmapped_review_file": "data/unmatched-review.json",
  "direct_source_breakdown": {
   "configured": 52,
-  "successful": 45,
-  "mapped_pre_dedupe": 280
+  "successful": 50,
+  "mapped_pre_dedupe": 333
  },
  "publisher_by_editorial_region": {
   "africa": {
    "configured": 6,
    "successful": 6,
-   "mapped_pre_dedupe": 114,
+   "mapped_pre_dedupe": 107,
    "feeds": [
     {
      "source": "direct/AllAfrica West Africa",
      "status": "ok",
-     "mapped_pre_dedupe": 28
+     "mapped_pre_dedupe": 29
     },
     {
      "source": "direct/AllAfrica East Africa",
      "status": "ok",
-     "mapped_pre_dedupe": 29
+     "mapped_pre_dedupe": 30
     },
     {
      "source": "direct/AllAfrica Central Africa",
      "status": "ok",
-     "mapped_pre_dedupe": 26
+     "mapped_pre_dedupe": 17
     },
     {
      "source": "direct/AllAfrica Southern Africa",
@@ -452,7 +446,7 @@
   "asia": {
    "configured": 3,
    "successful": 3,
-   "mapped_pre_dedupe": 1,
+   "mapped_pre_dedupe": 0,
    "feeds": [
     {
      "source": "direct/Mongabay Indonesia",
@@ -462,7 +456,7 @@
     {
      "source": "direct/The Conversation Indonesia",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/The Diplomat",
@@ -490,13 +484,13 @@
   },
   "global": {
    "configured": 6,
-   "successful": 5,
-   "mapped_pre_dedupe": 7,
+   "successful": 6,
+   "mapped_pre_dedupe": 4,
    "feeds": [
     {
      "source": "direct/Global Voices English",
      "status": "ok",
-     "mapped_pre_dedupe": 2
+     "mapped_pre_dedupe": 1
     },
     {
      "source": "direct/Global Voices Spanish",
@@ -516,24 +510,24 @@
     {
      "source": "direct/Mongabay Global",
      "status": "ok",
-     "mapped_pre_dedupe": 5
+     "mapped_pre_dedupe": 3
     },
     {
      "source": "direct/Inter Press Service Headlines",
-     "status": "failed",
+     "status": "ok",
      "mapped_pre_dedupe": 0
     }
    ]
   },
   "international": {
    "configured": 11,
-   "successful": 10,
-   "mapped_pre_dedupe": 79,
+   "successful": 11,
+   "mapped_pre_dedupe": 103,
    "feeds": [
     {
      "source": "direct/BBC World",
      "status": "ok",
-     "mapped_pre_dedupe": 14
+     "mapped_pre_dedupe": 15
     },
     {
      "source": "direct/BBC Science",
@@ -548,12 +542,12 @@
     {
      "source": "direct/Al Jazeera",
      "status": "ok",
-     "mapped_pre_dedupe": 18
+     "mapped_pre_dedupe": 20
     },
     {
      "source": "direct/The Guardian World",
      "status": "ok",
-     "mapped_pre_dedupe": 27
+     "mapped_pre_dedupe": 26
     },
     {
      "source": "direct/The Guardian Environment",
@@ -567,8 +561,8 @@
     },
     {
      "source": "direct/France24",
-     "status": "failed",
-     "mapped_pre_dedupe": 0
+     "status": "ok",
+     "mapped_pre_dedupe": 22
     },
     {
      "source": "direct/NPR World",
@@ -613,8 +607,8 @@
   },
   "regional": {
    "configured": 17,
-   "successful": 13,
-   "mapped_pre_dedupe": 62,
+   "successful": 15,
+   "mapped_pre_dedupe": 83,
    "feeds": [
     {
      "source": "direct/ABC Australia",
@@ -624,12 +618,12 @@
     {
      "source": "direct/RNZ World",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/RNZ National",
      "status": "ok",
-     "mapped_pre_dedupe": 20
+     "mapped_pre_dedupe": 17
     },
     {
      "source": "direct/CBC World",
@@ -643,13 +637,13 @@
     },
     {
      "source": "direct/France24 FR",
-     "status": "failed",
-     "mapped_pre_dedupe": 0
+     "status": "ok",
+     "mapped_pre_dedupe": 11
     },
     {
      "source": "direct/France24 ES",
-     "status": "failed",
-     "mapped_pre_dedupe": 0
+     "status": "ok",
+     "mapped_pre_dedupe": 15
     },
     {
      "source": "direct/DW Español",
@@ -664,12 +658,12 @@
     {
      "source": "direct/BBC Africa",
      "status": "ok",
-     "mapped_pre_dedupe": 2
+     "mapped_pre_dedupe": 3
     },
     {
      "source": "direct/BBC Asia",
      "status": "ok",
-     "mapped_pre_dedupe": 4
+     "mapped_pre_dedupe": 5
     },
     {
      "source": "direct/BBC Latin America",
@@ -684,7 +678,7 @@
     {
      "source": "direct/BBC Europe",
      "status": "ok",
-     "mapped_pre_dedupe": 4
+     "mapped_pre_dedupe": 3
     },
     {
      "source": "direct/RNZ Pacific",
@@ -694,24 +688,24 @@
     {
      "source": "direct/Guardian Africa",
      "status": "ok",
-     "mapped_pre_dedupe": 3
+     "mapped_pre_dedupe": 2
     },
     {
      "source": "direct/Guardian Asia",
      "status": "ok",
-     "mapped_pre_dedupe": 6
+     "mapped_pre_dedupe": 5
     }
    ]
   },
   "south-america": {
    "configured": 2,
    "successful": 2,
-   "mapped_pre_dedupe": 1,
+   "mapped_pre_dedupe": 0,
    "feeds": [
     {
      "source": "direct/The Conversation Brasil",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/Mongabay Latam",
@@ -722,13 +716,13 @@
   },
   "specialist": {
    "configured": 3,
-   "successful": 2,
-   "mapped_pre_dedupe": 7,
+   "successful": 3,
+   "mapped_pre_dedupe": 27,
    "feeds": [
     {
      "source": "direct/ReliefWeb Updates",
-     "status": "failed",
-     "mapped_pre_dedupe": 0
+     "status": "ok",
+     "mapped_pre_dedupe": 20
     },
     {
      "source": "direct/UN News",
@@ -744,8 +738,16 @@
   }
  },
  "geographic_mapping_review": {
-  "distinct_unmapped_titles": 881,
+  "distinct_unmapped_titles": 920,
   "high_repeat_unmapped_examples": [
+   {
+    "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbDRHdlBqVDZRY1B2eEd2STlQSzJsWUtPdE5GMW5IcE1pSm4xVGQwYUhZNUVsSm9jOFJHdWRLYm5zU29MeTE5d0o3LTkxWFc0ZDg1ZG1XcDM0ZDRMeGRFeHVqTlRzTkRTeFMzSWdVVXljUHEtMllNSDVHZ3RNaTFZMjZMX2UwekNCUmNsQkd3SzlUdk5fTkFxbjZXZmFiRXFXTHlLODdDSDU3V1h00gGyAUFVX3lxTE5nZGhWbmNyc2VFdkJOR2NQZDdBdDNrdzR2bkFaWmtVeFh0MWQwRUFwV3lCd255YW0wVy1qaEN6S3kxX1RYOVNsS3Z3LUtadFpKcG1UY0ZLVm51S1FLSjhJQjYxclZKUHVsZjRUYVZENmswUDZueWtGZVVXUmp2TVRYMVc3U3MtT2ZnUF9acVdDb0cxZ2RCamZ3aThaU0hmaUxMbzlVc1FNaVdkdW94emxuYmc?oc=5",
+    "publisher": "Al Jazeera",
+    "feed_occurrences": 10,
+    "feed_count": 10,
+    "description_excerpt": " Myanmar to pause offensives over Christmas as air strikes continue    Al Jazeera "
+   },
    {
     "title": "Myanmar Military Declares Christmas Truce as Opposition Rejects Move",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNemVzOEZuWUNWOHhLZjRjRll2VlZxbzIweE1ENmhUWDdoV0VneFNyTk56QVF6cExLc3dlbWZrcnU5TTg5MW5vWGJQRFROTENySGJWMWtTQnNlaEZZZzZNVnJDb1FsWkR2WXBkSHQxWElhbldENFdIbFNPNFg5ZUpxaFpKbEZyaXdRdmhGaWVEeDhiVFBtZWRBNXRZMkdiQ2hmeDVQNFZpZVVKbkxpVjVkb3FxR3ctY05DdFRn?oc=5",
@@ -755,44 +757,52 @@
     "description_excerpt": " Myanmar Military Declares Christmas Truce as Opposition Rejects Move    ClashReport "
    },
    {
-    "title": "Over 5,000 university students set to march against chief justice's impeachment",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbU5nYWJjd0VxeFU4S2NOdE9PemVQQTdydjZsV1V1Y28tcG9sS0VUTWhqcGRUOWFxTWFBS3F2SFhhWWx3dTk3ZXU4UkZwMXhJZURJc1BZWmFaZm1QNHA0SllMLWEwcmR5c2RsdF9YcVdtZnlrQ01ZQVZ5NDVVTUpUazdybzJQVHNod2hPLUluc3l4RE5jSXZpd2pKM0FLTzBjZkZKSFdOUEUzWkdfMzhTUFBOaFZ3YjRGd1d1MlRLUWNJX2ZMX3hOaHhaZFlHU3PSAdQBQVVfeXFMTm9ZV2JjUlA4VXR0TWRid3h6bFF0UmtEamZhclFMQWx4ZG9nWk5qd0ZfckJDRGtsaVk5X1Ezd0JGeGFpTGhPVUdFRzkwSzlNeDNWVmxEQloyY2U3Z2xPNlpDWXNxN2lZTnBEQVdxSVRTNkk5YlUyR3M0SklhU0hESElEQjFwYU40d3ZfOHI4OGlpV253UlhhUk9HbVV1aFVRQkV1X0JaVFlXYldHMDRhdkY5NjZpNVEwWW9IREhyUnBaWlpzbTBWRG41cXIxMnBSYnJHLW0?oc=5",
-    "publisher": "The Korea Times",
-    "feed_occurrences": 8,
-    "feed_count": 8,
-    "description_excerpt": " Over 5,000 university students set to march against chief justice's impeachment    The Korea Times "
-   },
-   {
-    "title": "Myanmar to pause offensives over Christmas as air strikes continue",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbDRHdlBqVDZRY1B2eEd2STlQSzJsWUtPdE5GMW5IcE1pSm4xVGQwYUhZNUVsSm9jOFJHdWRLYm5zU29MeTE5d0o3LTkxWFc0ZDg1ZG1XcDM0ZDRMeGRFeHVqTlRzTkRTeFMzSWdVVXljUHEtMllNSDVHZ3RNaTFZMjZMX2UwekNCUmNsQkd3SzlUdk5fTkFxbjZXZmFiRXFXTHlLODdDSDU3V1h00gGyAUFVX3lxTE5nZGhWbmNyc2VFdkJOR2NQZDdBdDNrdzR2bkFaWmtVeFh0MWQwRUFwV3lCd255YW0wVy1qaEN6S3kxX1RYOVNsS3Z3LUtadFpKcG1UY0ZLVm51S1FLSjhJQjYxclZKUHVsZjRUYVZENmswUDZueWtGZVVXUmp2TVRYMVc3U3MtT2ZnUF9acVdDb0cxZ2RCamZ3aThaU0hmaUxMbzlVc1FNaVdkdW94emxuYmc?oc=5",
-    "publisher": "Al Jazeera",
-    "feed_occurrences": 7,
-    "feed_count": 7,
-    "description_excerpt": " Myanmar to pause offensives over Christmas as air strikes continue    Al Jazeera "
-   },
-   {
-    "title": "Africa Moves to Reduce Medicine Import Dependence With $2.1 Billion Healthcare Investment",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQzJHMVh3SkE1eC04UzRIUXRqdl9DSFlqaWYweng4VjI2ai0zYXNGOFJLdVg0ZmQ1X3NDMF9Dd1BTTUtYNVpGODZzX0pvUVZ1QW5nMG9CN3B1MEdzOHpaNi15Wk9NMjZyb2NSeWE0bmRFdFo4UXpqWDRwUTdIb0dHOVVTX3BfNFc0Sk9ueFFOMHVKTzg1R3o0d2N0SGpIWmUwTFhyZlAyNDFJNU1xeTNBc2tMck9oTGVreVdhblFnaWFsN2RrMEZYMVFKWnhGZUhNUjRQYjRn0gHbAUFVX3lxTFB0eS1hd2tPLXhFM2Y0VGpNcW1JS1h6Vi0wSGRrUXdkal96Zk1ncEZVRGczaDNLZ3NtSkxoRW1BeDNQb3RiejFCWkZ6clJkVzNaTDhhaTc4V0c1UzZtQkE3c2lqNnpLRTJPcDJCa3czY2dQTGo4b1JhV2lkY1NhUHRiUUhIN21Fc09NUlVtRHEtaHczbnRpeVpVTFpzOXdQY2Q2dS1FNkY5Z2Rad181emRRTzlKRUVDRHZScFBBalRMMTBaaGlBTXVOdmswZnZqVExQaWdKV2NrZzY2QQ?oc=5",
-    "publisher": "Devdiscourse",
+    "title": "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ2JHU3J4Rm1YcFczTTFiUDkxajFVZEY2U2VTZ3NQVVZrbm9qYVNtelBnSGNLTkF2TkNqV2VWZDF6Sy1mZDdGR0ZRclFJQzBxVk4zYlo2TEdib3gxODhOTGRCQ0tNZllXMkhTZE1RVU1QODhxek9UNV9jampqa202ZUY1NWlwVlJqOVVSejVzRzNVNjJFTXpoc1NrTTlYVEhfVDc2WTY5dFVkNEJKQ2hvMWVnVldodEpqUUswUWM3Zjg5QQ?oc=5",
+    "publisher": "Mongabay",
     "feed_occurrences": 6,
     "feed_count": 6,
-    "description_excerpt": " Africa Moves to Reduce Medicine Import Dependence With $2.1 Billion Healthcare Investment    Devdiscourse "
+    "description_excerpt": " First ‘state of the Arctic’ report published without NOAA support paints grim picture    Mongabay "
+   },
+   {
+    "title": "WHAT NOW, WEDNESDAY | 2026 Economic Year-Ender: The Year the Numbers Stopped Reassuring Us",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSzJGcnppekt3NjZnZTJJeUdrelF5aEp6SGdaa0ZnS3BQUVJwbjFBTElVRUdZSVNYZmNUOHZsM3c5aE5LeDR4NW9QY0hvWTJzeldCZ3FGdGVTZTB4by1jOVlMS3FvZG1vb2paT0pQRUtIZXMwMnE0UXVQTDNfck9xM19qZWI5WGdKb0dwMDZ2U2xGOXRreGs2Y0p5TFpEZTV1SURLN0M0QkZJajZFUS1yR0V6SzJkaFN0X1lLMWlRRHN2VXVTc19r?oc=5",
+    "publisher": "MindaNews",
+    "feed_occurrences": 6,
+    "feed_count": 6,
+    "description_excerpt": " WHAT NOW, WEDNESDAY | 2026 Economic Year-Ender: The Year the Numbers Stopped Reassuring Us    MindaNews "
    },
    {
     "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
     "publisher": "Reuters",
-    "feed_occurrences": 10,
+    "feed_occurrences": 12,
     "feed_count": 5,
     "description_excerpt": " Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution    Reuters "
    },
    {
-    "title": "\"Cheap\" knowledge accelerated by large models",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TNUMwTXV1aDdKelNfVWNoOTdOY1hQUGRkb3NPRlg4Sm1uaTRpd3ZnX3N6ZzRsaUpsSG9jV290SXNBS2JLbS1QNGRBN1h1eEpxeG5R?oc=5",
-    "publisher": "36Kr",
+    "title": "Argonne in 2026: Turning Powerful Ideas Into National Impact",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYkh1Ni1Pdi1DSy0ySGYxZVZrSXEzb1dqWVRPeWV6clRsSWtuaWoxd1I0MEFtaXEtdlp2ZmdxNXVERGpFSjYxWXYxSnI0Y0VZdHpDdXQ4YmFfOERqa2ExSmpQbVpQcHozMU5LaVNNOHNteV9hd3dHWUdjR3UydnNrZEhteUpMN1lkNmd0bUl1OUxScENzRXo0LUFSVdIBmwFBVV95cUxNYkh1Ni1Pdi1DSy0ySGYxZVZrSXEzb1dqWVRPeWV6clRsSWtuaWoxd1I0MEFtaXEtdlp2ZmdxNXVERGpFSjYxWXYxSnI0Y0VZdHpDdXQ4YmFfOERqa2ExSmpQbVpQcHozMU5LaVNNOHNteV9hd3dHWUdjR3UydnNrZEhteUpMN1lkNmd0bUl1OUxScENzRXo0LUFSVQ?oc=5",
+    "publisher": "Newswise",
     "feed_occurrences": 10,
     "feed_count": 5,
-    "description_excerpt": " \"Cheap\" knowledge accelerated by large models    36Kr "
+    "description_excerpt": " Argonne in 2026: Turning Powerful Ideas Into National Impact    Newswise "
+   },
+   {
+    "title": "US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaldMY1FsMjh2cEF2OE1FbmdJS3lsTEN3SDlNcE9oa3daXzljTkNyYjcweUctSmZ6aEcwUElFZ3pxMDVLUUtfTWtmYVR3SzMyRV90TVlMVDB6Zng4OFJ6Y01Sb2VXWFY4LTlfT21ZazJYY2hZUWItSEp0Y2RUMkFjc0xEbDVhWW8zejJ6NmxCVXotNFY5Z3dUQnZJbVJVS3o2eEZtdkNiUDdDVUNXdl85LVJNTXFYYTJFek1rckpNQlRuTURy?oc=5",
+    "publisher": "VernonReporter",
+    "feed_occurrences": 8,
+    "feed_count": 5,
+    "description_excerpt": " US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent    VernonReporter "
+   },
+   {
+    "title": "Non-Parliamentary Party Coalition Urges Government and Parliament to Quickly Discuss Election Law Bill",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbl8tLVowRFVQYnA2cFBscWRiemhjdUdrZ1pxZ0JmSl9MeWJWNlczcm5CMmhEbndiUDZ6ZHNrcmZwRnVRYlNhSnE2d3FUazVZMThwelUzSmJLaWdPdVNCRVlTTV9HZGw3R3hwS3M3VFhnWXZUOTZwd0x3VWZ0dWR3a2F4WWw3cVAtc191cHJRVHNqc3lmQ0hGaGNudVNEWGs2WWRXXzhnbzhMYUZ0VmY5aVBkX1FubGhESXAxbVR6bGI?oc=5",
+    "publisher": "Kompas.com",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " Non-Parliamentary Party Coalition Urges Government and Parliament to Quickly Discuss Election Law Bill    Kompas.com "
    },
    {
     "title": "Jess Wilson’s government has ‘unfettered power’ in Victoria’s lower house. But in the upper house, it’s a different story",
@@ -803,12 +813,28 @@
     "description_excerpt": " Jess Wilson’s government has ‘unfettered power’ in Victoria’s lower house. But in the upper house, it’s a different story    The Guardian "
    },
    {
-    "title": "Karnataka government cannot reject law cleared by Parliament: BJP",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdHJjamZLMDBEak1QMnBuQmlyb1NzZzNUbUQtTlNYckFGY1loLVN2YmI1dW9aTjRIamg5SFE3T0J6Q2pQTmg5V254LXhkREdXT0RYS0FqcUNVclk2N3p1akYtd0ZsZm9KSEs5cUlVNzI0RVhMRlJmdzItbTFuSWtMd2djWlVQSGtWZmlORGQyTTd3VkkxSTFLSWc1M0JOenZlQnVjblRmMXdTNlRSVUtjemQxRmJWWHhjMDA2ajFSN3RLZHJF0gHSAUFVX3lxTFAxRWZYaklERTRReGFIcExmYkM5Ny1rbjZvaTBxVmdXblM1XzQyX1ltdWFGZUxfSjU5OW5yckFzaWdvSjhkMUl4cUhPUGpZbGtYZ2ZibHJHd2FhY2dQd1lKRVFRQjZoTUxxVFFIMXc5RjA5TzZaT1RHR0VoZUhNN1BVX3Vka3lUenpFVmYwekhObi00LXlLVUZNZzdRNFhUckxxTFdfRGdRbU1yRTRoaUlLU0syWmM5aU9zXzZHb01pSWZHVFo1ekpJWnFuZWk5N2gtZw?oc=5",
-    "publisher": "The New Indian Express",
+    "title": "Joy demands election within 90 days",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tallCNVowRnViaXdpMElqRVdxTzAzTU0zWEFfUmJPSmx3WWNUdm5MTkNienpNNWd4WmhEbTBrQjJUUDMxZENTSlo1SHI1Tzc2TDZ4TDRqc1BfbVVmaldQdzFrblZNUHB0MHF6aE82cXNzUQ?oc=5",
+    "publisher": "New Age BD",
     "feed_occurrences": 5,
     "feed_count": 5,
-    "description_excerpt": " Karnataka government cannot reject law cleared by Parliament: BJP    The New Indian Express "
+    "description_excerpt": " Joy demands election within 90 days    New Age BD "
+   },
+   {
+    "title": "Non-Parliamentary Party Coalition Calls for Involvement in Election Law Revision",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeFBxdjk1dEt3WElMZXdnRkhQTXU0VXFBMEJ4blJndVFFX3Nwc3EzbEpNakFldkdJdXNFZWFBaWFYd1ExT1d0N2VrWWVDR29rZnE4N3lJNFZ0czNjcDBOUWZGQk1EN2UxaHYxX2txaTVsdU02cmFaeEhCMV9rRW40dkhUMDFGVzRKZXd0SmZ0cFN2V01PSVM3VEJHaVNNczN4aFlZU05VLXdZN0pIVEZFMW9lVnoxaHA1LUFtR0tUUGpVNHFwQ0E?oc=5",
+    "publisher": "Kompas.com",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " Non-Parliamentary Party Coalition Calls for Involvement in Election Law Revision    Kompas.com "
+   },
+   {
+    "title": "Colorado Parks and Wildlife and Great Outdoors Colorado award $9.99 million to projects advancing #Colorado’s Outdoors Strategy — Travis Duncan",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNVczc3Bfd0lUV21SSTJXXzktRTBuRERxdC1oUm4tMkVTa1JpMzBwaEtNUXU1cE01RFZOXzI2Qzc1Rm1DMkw3NHZIcXA5TzNqbG5vQU45UVdBSi1iQ2ZNZl92eHVOald0S1A0QXJiRkQ4MzdCUWk0QTRIX3JMMVVUNFQ5NWhVdEVsQ1MzVUxxc2U5c29XdDNYYm1maGdaM0ZZRk5YcVFhazJiNXhlaEJPdzhqTFVOaGtyVUlaYVhPQnNTUC1NSkxmYlZTZjBxZExtNXdhTlJvSDJXM3R4VFZUMXVIZVViNm9PazdPQkxPV0JMQkVEUzZhYWdvVllCQlZHRlVBVE1n?oc=5",
+    "publisher": "coyotegulch.blog",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " Colorado Parks and Wildlife and Great Outdoors Colorado award $9.99 million to projects advancing #Colorado’s Outdoors Strategy — Travis Duncan    coyotegulch."
    },
    {
     "title": "Tusked pig arrives at Chester Zoo as species faces wipeout in the wild",
@@ -817,14 +843,6 @@
     "feed_occurrences": 5,
     "feed_count": 5,
     "description_excerpt": " Tusked pig arrives at Chester Zoo as species faces wipeout in the wild    Inside Ecology "
-   },
-   {
-    "title": "Conservation bill withdrawn but concerns persist",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSHZLa1p1Uk5IYnFaRVpOX2lZaFpIMXlIVW8wWTdQWUxYQXJucndCQ2VDRm1jZi1OS192bkVOTUlFaDJKMWZoUGhZWTRDRHY4Y2NlQTFXaFFsRHpsOUNlQVdxMWdyUkVwMHFycjBrZV9ZTVQ1dUpkM2N4YXg1a0ZSSkx4WHU3Y21xdmUwSmJEX09fZkQ3?oc=5",
-    "publisher": "Cayman Compass",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " Conservation bill withdrawn but concerns persist    Cayman Compass "
    },
    {
     "title": "Scottish community landowner to embark on landscape scale habitat regeneration with shift to sustainable deer management",
@@ -843,6 +861,30 @@
     "description_excerpt": " Bhupender Yadav chairs 93rd meeting of Standing Committee of National Board for Wildlife    Manorama Yearbook "
    },
    {
+    "title": "How wildlife managers monitor Antelope Island's bison herd",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3JpYXpJdldvVV9QR3NaeGxkcEpDU0lfVnhsS0VDOHBVZ1YtMnJSWDMxVGdfcUd3TGZ0N1VuUm1EaW1OdXNvdER0VW9vbjNmbER4a09HN0VUZUtrQzZBR3dlSkNJSl83dkhTYWZ4M2NGM3dQbXo3WVZFNEw2Nk44VWt3TWExVlp2ZjNubkN3?oc=5",
+    "publisher": "Utah Public Radio",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " How wildlife managers monitor Antelope Island's bison herd    Utah Public Radio "
+   },
+   {
+    "title": "Interior overhauls public land agencies",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFdHMnJ5YURmM3dQbjhjS2Vta1MyNmZSelktUGlaUWRBU3g1Umt3TVprZGdNbFpROFQ4M2RtVWcyNU1tQU5LV19QMHRMOXlwcHYtWVVLUk1lSVdzVllTakxKa3VNd2JDbkhNWFQ3bWVpUGtyV3E4M2IzanAySnd2eFRqMHVxM0RkaEJYUUNqdlhHVVRHQzhDSmF1RE51aXVXelRrWG5VRHVIQWhTeVE?oc=5",
+    "publisher": "High Country News",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " Interior overhauls public land agencies    High Country News "
+   },
+   {
+    "title": "Halda Power fined Tk 1.57 million for unauthorised hill cutting",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWJFRVlNdUtBelVhOTN0MDM5NHNWOUZvRTNtMVJiQ2ZyR19yejBmVnQ3WlZ4RGl1VXVQSk9zRzJmNmxHTzdPOFluNWptU09Bdmh1VGFDWGxfaFY2SWdBSjRlX3Ytd25tZ081ZGNmclpYR3hPbTE4VDNlTlNqNGctUllNSlV0N3J0VWhQOElPT3VEQkQxSlBV?oc=5",
+    "publisher": "The Climate Watch",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " Halda Power fined Tk 1.57 million for unauthorised hill cutting    The Climate Watch "
+   },
+   {
     "title": "Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUjY0enlYUXJ2S2hNaVg0V0duY2wxamRlaFpOV1dEZFMzV2dJckl5d3RWTWpjNmxOek5BN0p5TElUNEN0VlRZNFdCYVdoV2VLUHpkMi15YUFJbnlzMkFNTFpZUXVtRWpmbjF0WExiU1lDVW9Ld2lYQ2ZCYkhNbVY5dEJWdjhpbmlUbmRwZGRYY0RVNWZqczQ3b1M2Mzh0aklEVlJ6SjBRVDZnRUdPQVZLZmFHclNOQ1gwUVN1RnN6RzPSAcYBQVVfeXFMTUxfM2VvY0NhaWlhZ3c0VF96SHhFWnRreDI1MXU5WXZoa2NodldnbkZvYTNDdWxKT0VXQmdycm0zSUFXd2l2ajJjR1MwSHpFbkx4QVV6YjFUQjVQdEZ2R2ZHejJsX0ZaNS1OdXJhel9JUVhFWTB2RTA5a3EzZVVJZjJ3bDNJOE05blB4OW8xVk1TTUJMcHBpYV9fT3BWZEZIdnpqNjNJTkd5S0I2bTZvaER1TGRxX29uazJmWmZjTUEtMHRDSEhB?oc=5",
     "publisher": "Mongabay",
@@ -851,150 +893,102 @@
     "description_excerpt": " Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy    Mongabay "
    },
    {
-    "title": "December 23, 2026",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54NkVOcEhmR1ptcTRyQUQ4YkxScDF5cTQwWTVuQ0J0WDF1WjB6cGtKdUFManY5dkZ2Umwzb0xjNWVQVUZ0NzZFYXlJM1Y?oc=5",
-    "publisher": "coyotegulch.blog",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " December 23, 2026    coyotegulch.blog "
-   },
-   {
-    "title": "Peterborough's young job hunters given new hope in conservation",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15T212TTY0cEtNWFBOdHFUbHpveUlYMGlZQXF3OHVVWGJYRDhDZDFuZGZ6N2p0X1FNaVpBTjIxSFJDTGdzcGJsQjNmdWpTQzBNb0FVVlVjY1liY3M?oc=5",
-    "publisher": "BBC",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " Peterborough's young job hunters given new hope in conservation    BBC "
-   },
-   {
     "title": "Dereck Joubert - Co-founder and CEO, Great Plains Conservation",
     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1TWFhPbHBCejFyaW55OVRZcmR3QUxTZ1MwTU1pMmtmYTJ4SGtENDdYYWQyLVFnZVRGa3V5Rld3eURKbnNXeTU3aEtB?oc=5",
     "publisher": "yespress.io",
     "feed_occurrences": 5,
     "feed_count": 5,
     "description_excerpt": " Dereck Joubert - Co-founder and CEO, Great Plains Conservation    yespress.io "
-   },
-   {
-    "title": "FRIN disputes Oyo commissioner’s account of fence demolition",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZDM1UlEyS09NSDNOYUplQUVNSkVGQXEzaFRUblFKYlNpMlhmS3ZZMG1qN0s0YWF4aWNQc2FsMkNmZUZDenZ3bXd2MFRMcFN4WVAwcnlDbUtGbmJkbEhZNldkVkZpeVM3dnBEUUZEUTkwVlZzd1hhME5yYW1FLTJ6TjFaVFEydV95VE9ocEZycE01clpW0gGaAUFVX3lxTFBkSHo0UzZVRGRsVXpvU1FHRml5YUFRczRxOU81SDZXb1JweDNTSGNTQWdGam92MnlMVm5VZzdObDJ0ZHptbDFHX0NydVZNbFdGbjRfM1JFdHcwbDBjeW5ia2dSTy05a2dPdkxVblZNVzZfVzR6Z2FJZWFNdlNabTdqckFtY1dTZGhDak00U0c0T0NPeGdrOXZEWlE?oc=5",
-    "publisher": "The Nation Newspaper",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " FRIN disputes Oyo commissioner’s account of fence demolition    The Nation Newspaper "
-   },
-   {
-    "title": "The Unsung Forest Warriors: Recognising the Sacrifice of Those Who Protect Our Natural Heritage",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZUhIWDFBeEVIOXN0ck4zU1lxcVYzS1hNbU4yYUI4Tmx2U0llOVZDZ2diTUZOQ0Zhei03alBHZnJPVXZBSGUzcURPSGZsUWpaekNLQlZFRUN5b3Z0Z2hVZjBJb1U4TWljQWZxRjdXV1ZwQnUtcXRjclBlczdFU2ZhSF9VMko5SHp2djl5Q0hVVGtjVW0takhsRzhReHRROHhDaTlIdEV0U0VSWTJXbmxJU1NRTjlWSk9wQV9lak50ZHhCNEhqWjd2UkNIRnBkR3hqXy0wczJUTkxfdk5YWklxVUdCUV_SAeoBQVVfeXFMTXVtdE1PYnBUZERYTWJHdXZuV0RQS1B1NzZfbWVvTlcyaGs1OERtMUFwc1RYdnRoeWo4ZEc5Y1l2bTBBT29qR2I1aXlpYW5fNjZvZEdpUXJkd2JpTE9NNFV2WDNRSkhqQnBLNDhfWk95cE5neDJnRnBoY1B3aFNkY2Ytb1h3SmlhdV9UTlEyVWc0OWpnWjlWdlZQNTdLU0ZjSW1oRnpMQU5yWnNlcjU5VWU3WHpnWmFXQTFDMXBrcFBiR3R5Uk1FQXVoQVgyaTctUmdLNVhxaGpMci1LdWRPQTM4RTliZ3lfS2N3?oc=5",
-    "publisher": "Sambad English",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " The Unsung Forest Warriors: Recognising the Sacrifice of Those Who Protect Our Natural Heritage    Sambad English "
-   },
-   {
-    "title": "Six Climate And Wildlife Gains Of 2026 That Offer Hope For The Planet",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQk16dTZtRmFMWVJjbHJBQlVtLW54R2NtTlRWZjhDako0dUxKWkF0OGtXanVpNF9kMXlZYTJrYmc0c0JkdTdxaVNzOXVtbXlTb0IzTi14LXg5UUUxTXJ5bEtHRTVqSHhZZ1hMNW9Bc29odlJ1amw3djQ2dTV4MXNCbWpWYVNzdkVib21sczl3NW1HZVc4eWFVc3dkWnFQZEZlM05sd3h5TQ?oc=5",
-    "publisher": "News Mobile",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " Six Climate And Wildlife Gains Of 2026 That Offer Hope For The Planet    News Mobile "
-   },
-   {
-    "title": "Natural disasters, political failures",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TRzlPNkhBWEdMMmZrczVONDVVVXB0aEw4WDhNbnlaR3Z1dG1hZXFMMDh6U1JUQVhuOE8tY3BmYzctbmJZWHRsNV9rcG9yZGpkclhpbkJzRlQxaWpLZ1BBMGUxS3NSanItbi1JX3RzYw?oc=5",
-    "publisher": "civicus lens",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " Natural disasters, political failures    civicus lens "
    }
   ],
   "country_label_concentration": {
    "largest_label": "Vietnam",
-   "largest_label_articles": 76,
-   "share_of_country_labelled_articles": 0.148
+   "largest_label_articles": 99,
+   "share_of_country_labelled_articles": 0.17
   },
   "note": "High concentration or unmapped examples require manual inspection; no automatic suppression, no inferred geolocation."
  },
  "publisher_network_contributions": {
-  "unique_direct_urls_not_in_google_sample": 244,
-  "unique_google_urls_not_in_direct_sample": 641,
+  "unique_direct_urls_not_in_google_sample": 295,
+  "unique_google_urls_not_in_direct_sample": 671,
   "urls_found_in_both_channels": 0,
   "warning": "URL comparisons underestimate syndication and Google News links often differ from publisher URLs; counts are not verified distinct real-world events",
   "direct_feed_unique_url_contributions": {
-   "AllAfrica East Africa": 29,
-   "AllAfrica West Africa": 28,
+   "AllAfrica East Africa": 30,
+   "AllAfrica West Africa": 29,
    "AllAfrica Southern Africa": 28,
-   "The Guardian World": 27,
-   "AllAfrica Central Africa": 26,
-   "RNZ National": 20,
-   "Al Jazeera": 18,
-   "BBC World": 14,
+   "The Guardian World": 26,
+   "France24": 21,
+   "Al Jazeera": 20,
+   "ReliefWeb Updates": 20,
+   "AllAfrica Central Africa": 17,
+   "RNZ National": 17,
+   "BBC World": 15,
+   "France24 ES": 14,
+   "France24 FR": 10,
    "ABC Australia": 9,
-   "Guardian Asia": 6,
    "The Guardian Environment": 6,
+   "Guardian Asia": 5,
    "UN News": 5,
-   "Mongabay Global": 5,
    "RNZ Pacific": 5,
-   "The Conversation France": 4,
-   "BBC Middle East": 4,
+   "BBC Asia": 5,
    "DW World": 4,
+   "BBC Middle East": 4,
    "The Conversation Canada": 4,
-   "BBC Europe": 4,
-   "BBC Asia": 4,
-   "BBC Science": 3,
-   "BBC Business": 3,
-   "Guardian Africa": 3,
+   "The Conversation France": 4,
    "NPR World": 3,
+   "BBC Business": 3,
+   "BBC Africa": 3,
    "Africa Arguments": 3,
-   "BBC Africa": 2,
-   "NASA News": 2,
-   "BBC Brasil": 2,
-   "BBC Latin America": 2,
-   "Global Voices English": 2
+   "BBC Science": 3,
+   "Mongabay Global": 3,
+   "BBC Europe": 3,
+   "BBC Brasil": 2
   }
  },
  "coverage_overview": {
-  "country_labelled_articles": 515,
-  "country_labels_count": 87,
+  "country_labelled_articles": 582,
+  "country_labels_count": 92,
   "top_country_subjects": {
-   "Vietnam": 76,
-   "Ukraine": 38,
-   "Nigeria": 33,
-   "China": 30,
-   "South Africa": 16,
-   "Rwanda": 16,
-   "India": 16,
-   "Afghanistan": 14,
-   "Chile": 13,
-   "Cuba": 13,
-   "Uganda": 11,
-   "Mexico": 10,
-   "Kenya": 9,
-   "Iran": 9,
-   "United States": 9,
-   "Pakistan": 9,
-   "Colombia": 8,
-   "Israel": 8,
-   "Japan": 7,
-   "Peru": 7,
-   "Canada": 7,
-   "Ghana": 7,
-   "Malawi": 6,
-   "Spain": 6,
-   "France": 6,
-   "Tanzania": 6,
-   "Bangladesh": 6,
-   "Brazil": 6,
-   "Serbia": 5,
-   "Singapore": 5
+   "Vietnam": 99,
+   "Ukraine": 43,
+   "China": 26,
+   "Nigeria": 26,
+   "India": 20,
+   "South Africa": 19,
+   "Chile": 15,
+   "Cuba": 14,
+   "Rwanda": 13,
+   "Afghanistan": 12,
+   "Peru": 11,
+   "Pakistan": 11,
+   "Kenya": 10,
+   "Iran": 10,
+   "Colombia": 9,
+   "Mexico": 9,
+   "Uganda": 9,
+   "Japan": 8,
+   "France": 8,
+   "Canada": 8,
+   "Liberia": 7,
+   "Mozambique": 7,
+   "United States": 7,
+   "Spain": 7,
+   "Australia": 7,
+   "Israel": 7,
+   "Brazil": 7,
+   "Serbia": 6,
+   "Paraguay": 6,
+   "Bangladesh": 6
   },
-  "distinct_geographic_signal_centers": 288,
+  "distinct_geographic_signal_centers": 297,
   "warning": "Articles matched to cities/regions are not included in country-labelled counts; lack of mapped articles does not mean no news occurred"
  },
  "source_editions": {
   "US": {
    "requests": 11,
-   "successful": 10,
-   "mapped_pre_dedupe": 123
+   "successful": 11,
+   "mapped_pre_dedupe": 154
   },
   "GB": {
    "requests": 11,
@@ -1004,58 +998,58 @@
   "IN": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 153
+   "mapped_pre_dedupe": 157
   },
   "AU": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 104
+   "mapped_pre_dedupe": 103
   },
   "ZA": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 137
+   "mapped_pre_dedupe": 159
   },
   "NG": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 112
+   "mapped_pre_dedupe": 107
   },
   "PH": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 139
+   "mapped_pre_dedupe": 152
   },
   "CA": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 102
+   "mapped_pre_dedupe": 101
   },
   "BR": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 83
+   "mapped_pre_dedupe": 99
   },
   "MX": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 244
+   "mapped_pre_dedupe": 255
   },
   "KE": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 140
+   "mapped_pre_dedupe": 160
   }
  },
- "duplicates_removed": 853,
+ "duplicates_removed": 931,
  "gazetteer_entries": 1204,
  "contextual_alias_groups": 16,
  "global_gazetteer": {
   "available": true,
   "reason": "GeoNames cities15000 loaded",
   "cities_loaded": 37253,
-  "candidate_names": 12678,
-  "ambiguous_names": 1427,
+  "candidate_names": 12672,
+  "ambiguous_names": 1428,
   "downloaded": true
  },
  "warning": "Unmapped count includes repeated feed entries. RSS geo-matching reflects place mentions, not necessarily where events occurred.",
@@ -1065,35 +1059,35 @@
   "retention_days": 90,
   "observations": [
    {
-    "at": "2026-12-24T01:58:16+00:00",
-    "mapped_articles": 866,
-    "geographic_signals": 461,
-    "feeds_ok": 165,
+    "at": "2026-12-24T08:54:52+00:00",
+    "mapped_articles": 951,
+    "geographic_signals": 479,
+    "feeds_ok": 171,
     "feeds_attempted": 173,
-    "rejected_matching_occurrences": 12,
+    "rejected_matching_occurrences": 15,
     "ambiguous_mapped_signal_count": 1
    }
   ],
   "latest": {
-   "at": "2026-12-24T01:58:16+00:00",
-   "mapped_articles": 866,
-   "geographic_signals": 461,
-   "feeds_ok": 165,
+   "at": "2026-12-24T08:54:52+00:00",
+   "mapped_articles": 951,
+   "geographic_signals": 479,
+   "feeds_ok": 171,
    "feeds_attempted": 173,
-   "rejected_matching_occurrences": 12,
+   "rejected_matching_occurrences": 15,
    "ambiguous_mapped_signal_count": 1
   },
   "recent_change": {
-   "baseline_at": "2026-12-24T01:58:16+00:00",
+   "baseline_at": "2026-12-24T08:54:52+00:00",
    "geographic_signals_delta": 0,
    "rejected_occurrences_delta": 0,
    "feed_successes_delta": 0
   },
   "rejected_place_labels_in_examples": {
-   "Forest": 6,
+   "Forest": 7,
    "Hassan": 4,
-   "Split": 1,
-   "Union": 1
+   "Split": 3,
+   "David": 1
   },
   "ambiguous_mapped_review": [
    {
