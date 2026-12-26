@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "release": "v2.4D.19.2",
- "updated_at": "2026-12-26T15:19:53.996680+00:00",
+ "updated_at": "2026-12-26T19:44:29.628765+00:00",
  "mode": "observation_and_offline_drills",
  "feed_outcomes": {
   "aggregator": {
    "total": 121,
-   "successful_nonempty": 107,
-   "successful_empty": 14,
+   "successful_nonempty": 112,
+   "successful_empty": 9,
    "transport_failure": 0,
    "unknown_item_count": 0,
    "unknown_status": 0,
@@ -20,26 +20,41 @@
     "google/environment/AU",
     "google/environment/NG",
     "google/environment/CA",
-    "google/environment/BR",
-    "google/hazards/BR",
-    "google/society/IN",
-    "google/society/PH",
-    "google/society/BR",
-    "google/society/KE"
+    "google/environment/BR"
    ],
    "failure_samples": []
   },
   "publisher": {
    "total": 52,
-   "successful_nonempty": 49,
+   "successful_nonempty": 39,
    "successful_empty": 0,
-   "transport_failure": 3,
+   "transport_failure": 13,
    "unknown_item_count": 0,
    "unknown_status": 0,
    "empty_samples": [],
    "failure_samples": [
     {
+     "source": "direct/France24",
+     "error": ""
+    },
+    {
      "source": "direct/CBC World",
+     "error": ""
+    },
+    {
+     "source": "direct/ReliefWeb Updates",
+     "error": ""
+    },
+    {
+     "source": "direct/UN News",
+     "error": ""
+    },
+    {
+     "source": "direct/France24 FR",
+     "error": ""
+    },
+    {
+     "source": "direct/France24 ES",
      "error": ""
     },
     {
@@ -47,7 +62,27 @@
      "error": ""
     },
     {
+     "source": "direct/AllAfrica West Africa",
+     "error": ""
+    },
+    {
+     "source": "direct/AllAfrica East Africa",
+     "error": ""
+    },
+    {
+     "source": "direct/AllAfrica Central Africa",
+     "error": ""
+    },
+    {
+     "source": "direct/AllAfrica Southern Africa",
+     "error": ""
+    },
+    {
      "source": "direct/Mongabay Indonesia",
+     "error": ""
+    },
+    {
+     "source": "direct/Inter Press Service Headlines",
      "error": ""
     }
    ]
@@ -107,7 +142,7 @@
     "google_successful_empty": 0
    }
   ],
-  "frozen_snapshot_fingerprint": "c66f2f758d16698162199c57e5e4e4fdae8175d4b84827edcd67be7551c9b187",
+  "frozen_snapshot_fingerprint": "6baa6fa78b33ff28f6bf5b5ffd49901781bf6d6709035e70aa5c0c17504b3f4b",
   "note": "Synthetic in-memory scenarios confirm gate decisions and snapshot immutability; they do not simulate network fetches, GitHub commits, or guarantee future source availability."
  },
  "limits": [
