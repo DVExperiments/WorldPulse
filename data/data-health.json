@@ -1,22 +1,23 @@
 {
  "schema": 1,
- "updated_at": "2026-12-27T09:29:21.882967+00:00",
+ "updated_at": "2026-12-27T16:39:49.285427+00:00",
  "feeds_total": 173,
- "feeds_ok": 171,
+ "feeds_ok": 170,
  "feeds_failed": [
   "direct/CBC World",
+  "direct/UN News",
   "direct/DW Español"
  ],
  "google_feeds_by_region": {
   "US": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 125
+   "mapped_pre_dedupe": 123
   },
   "GB": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 123
+   "mapped_pre_dedupe": 117
   },
   "IN": {
    "total": 11,
@@ -26,106 +27,98 @@
   "AU": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 120
+   "mapped_pre_dedupe": 123
   },
   "ZA": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 130
+   "mapped_pre_dedupe": 124
   },
   "NG": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 122
+   "mapped_pre_dedupe": 120
   },
   "PH": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 132
+   "mapped_pre_dedupe": 124
   },
   "CA": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 121
+   "mapped_pre_dedupe": 120
   },
   "BR": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 69
+   "mapped_pre_dedupe": 61
   },
   "MX": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 199
+   "mapped_pre_dedupe": 175
   },
   "KE": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 132
+   "mapped_pre_dedupe": 124
   }
  },
  "mapped_articles_by_category": {
-  "education": 86,
-  "conflict": 101,
-  "politics": 67,
-  "science": 44,
-  "health": 81,
-  "community": 141,
-  "economy": 81,
-  "environment": 28,
-  "hazards": 18,
-  "society": 30,
-  "rights": 4
+  "education": 69,
+  "conflict": 94,
+  "health": 75,
+  "science": 43,
+  "politics": 65,
+  "economy": 85,
+  "community": 146,
+  "hazards": 11,
+  "society": 26,
+  "environment": 25,
+  "rights": 5
  },
  "mapped_articles_by_location_precision": {
-  "country": 397,
-  "place": 278,
-  "region": 6
+  "country": 373,
+  "place": 262,
+  "region": 9
  },
  "location_evidence_counts": {
-  "description": 166,
-  "headline": 515
+  "description": 113,
+  "headline": 531
  },
  "geographic_quadrants": {
-  "NE": 414,
+  "NE": 392,
   "NW": 147,
-  "SW": 81,
-  "SE": 39
+  "SW": 69,
+  "SE": 36
  },
- "geo_signal_count": 368,
- "mapped_total": 681,
+ "geo_signal_count": 347,
+ "mapped_total": 644,
  "geo_match_rate_note": "Do not divide mapped records by total fetched: repeat entries, missing timestamps and expired items distort the rate.",
- "unmapped_sample_count": 1409,
- "unmapped_distinct_titles": 653,
+ "unmapped_sample_count": 1308,
+ "unmapped_distinct_titles": 621,
  "unmapped_by_feed": {
-  "Google News MX": 223,
-  "Google News PH": 133,
-  "Google News ZA": 129,
-  "Google News KE": 126,
-  "Google News US": 123,
-  "Google News IN": 122,
-  "Google News BR": 108,
-  "Google News CA": 91,
-  "Google News GB": 89,
-  "Google News NG": 89,
-  "Google News AU": 84,
-  "RNZ National": 16,
-  "ABC Australia": 14,
-  "France24 FR": 12,
+  "Google News MX": 215,
+  "Google News BR": 120,
+  "Google News PH": 119,
+  "Google News US": 116,
+  "Google News KE": 115,
+  "Google News ZA": 111,
+  "Google News IN": 108,
+  "Google News CA": 83,
+  "Google News NG": 81,
+  "Google News AU": 79,
+  "Google News GB": 78,
+  "RNZ National": 17,
+  "ABC Australia": 13,
+  "France24 FR": 11,
+  "The Guardian World": 7,
   "BBC Brasil": 7,
-  "BBC World": 6,
-  "BBC Science": 6,
-  "Al Jazeera": 6
+  "BBC World": 5,
+  "BBC Science": 5
  },
  "unmapped_examples": [
-  {
-   "title": "Hezbollah’s top military commander killed in Israeli air strike",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeGFWakpiRzlTdnp6bGxFaGlfSkhrWWc4WUJuQmJFeHRkd2pJWkxtbFlrZUc3YVdMZExXcVlRcURJMzNZZWR3WjhlRnNlT1I0Rm50cktuSGJHaEtvS0dZOWVTeURqT0dodGRXQjc4UDd3Mmlmd2FMZmhvZUd1OVNGNWNNYk9KN25MTk5Ec0h3?oc=5",
-   "publisher": "KBC Digital",
-   "feed_occurrences": 11,
-   "feed_count": 11,
-   "description_excerpt": " Hezbollah’s top military commander killed in Israeli air strike    KBC Digital "
-  },
   {
    "title": "INTERVIEW: Future-ready students are flexible, adaptable, and enthusiastic learners",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQkY4N2VIVFRMTk1pZHBDUDVzM0p6cVBkaDdVN3hGTEE5MGVYS2c4U05rQmp2TmJOOHBxTlFMUXRQZDh5WHZZOHIyaHRhY0Q4R0F5Q1pIWEpZMlc4V2NGaGptRElvdnlqa1lZQ2pFUVBqamUzWnRjYTZVRXFGeWplZU5MUl92NHRPVlZkVDVnQjJEQkgxYjVNT21EQU53ZndfZDQ3ZF9udnB3WHhNV1dvQmpTa3BDVHhOOVNKbk9ITF9HcFZVX1dLdGlpN1loM0t5cDNoTFFZaGl0WkV0MlpNNkZLdDDSAeoBQVVfeXFMTWFWZFR6S2liSHZsMHJMOFlET2lEaFp4cDBOcFEwZHNDNlBYVGdtX3F0N1UyWVl1MjRPNjNHcTlTNk15WDVKZ25rQXlvUzJtdHBiaDh3RnV5cmRoYm1pWURrWVNSRF96a2FUM3J4Mkl6YjRuTmN6bUlGVk5mZXEzc2xpOHRVbjRHYnNtUE1Mclo5YWh1ekVWY3lLOXViUVR1RUZ4WGlhZ00wZkdnZUc1aThMVFZubkVla3VkMTA5RkNESFdDbEFlMzdiWEtGVnJkOExVaFl5akIwQ2o3aUx5ZE9uaHJleldoS3RR?oc=5",
@@ -146,25 +139,9 @@
    "title": "US Third-Quarter GDP Growth Confirmed at 4.3% as Consumer Spending Is Revised Down - immigration-analytics.com",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYnhOSWsxbDN1Y1RHMW1jVktGQ3NnbW9vTko2MjMxbl9TWWJmUmZ4NEVWZkZsRmE1cUJjdTRqMmpZal9HT3g2UThJLThURlNOdFhOTmdBM2NFcHM3WEZSdjFvWUFTdlZaTmtCRnpuN3lGNjdoWFhwLTNOcWQ1UVE4X2d0WjZWUHhvME1sWVoxV0RCZjMwa2tNVEtZcw?oc=5",
    "publisher": "immigration-analytics.com",
-   "feed_occurrences": 9,
-   "feed_count": 9,
-   "description_excerpt": " US Third-Quarter GDP Growth Confirmed at 4.3% as Consumer Spending Is Revised Down    immigration-analytics.com "
-  },
-  {
-   "title": "Andhra Pradesh’s New Health App Aims to Bring Hospital Services to Every Smartphone",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVU1MYmtvdjgtWE9OUG45RVdsWmVUeFVTUEt5S1pLMXJQSW9tN2p4bGRhTDNXV1o2S0w1TFRXQkhWUEV4WE1Wd2RsdVlQQVI2NXU4aTNDbUM3WlBMS0duanhXZzJVbERLTC1keG5mRVFRLWJJcjdiQVVIcmFNMU85Rm5tNDRvY2NRVUVqVnpHbWJVZ1RfVnRlRXE5QU9vaDRGT3JvelNWcV9tYUQ4N2EwLVpWa0x4QU5odGRZTtIBwgFBVV95cUxQSkx0NFVQdTRVdTB2YmxtMUhEQl9XZUluYUpqcFZ4OFAzbllxMFFJOHkzVVBxbFg3Zzc2Xzdhd1RRMHU1cWEwdUYwcGlKUnlEQzBlZ09rOW5YMXQ5eGN0VXFYZzB6WGxMWkI3VkJaTGU4SE45M0pwS0VReG5jVS1Pd0JTX0JPa1FYZ3lYcmZoSGgtUlRvdDZMSWZLbjg5VmdvT2lBakpESUpMZWtOc0pZVHZNVTYyWUJpS1Q4cEkyS1hXUQ?oc=5",
-   "publisher": "TeluguBulletin.com",
    "feed_occurrences": 8,
    "feed_count": 8,
-   "description_excerpt": " Andhra Pradesh’s New Health App Aims to Bring Hospital Services to Every Smartphone    TeluguBulletin.com "
-  },
-  {
-   "title": "Move from exploitation of migrant labour to recognition of migrants’ rights",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZlZvSGY1TnctQzVkblBjc201VGdTc1RSTi1xWVFVWlN3Qkx0RlkxV0plZTBDenNKQnBsZ2x4NkFhd1pZRU5CVEotX3JWMnJDVnZaQm84SW5aVzY4REhmd0EyWTlwaDdRUVV0bXcyNGdzT3dfTHBobURfQlpqR2ladjZ2eHZGemZ4VjRKRUxvUkFTTXhoX0ZsNkphS3N1bVk1VVNiUHN5SGpMVmYweTk0T1AtdnM?oc=5",
-   "publisher": "Aliran",
-   "feed_occurrences": 7,
-   "feed_count": 7,
-   "description_excerpt": " Move from exploitation of migrant labour to recognition of migrants’ rights    Aliran "
+   "description_excerpt": " US Third-Quarter GDP Growth Confirmed at 4.3% as Consumer Spending Is Revised Down    immigration-analytics.com "
   },
   {
    "title": "New Manx scheme could pay landowners to help nature",
@@ -175,20 +152,44 @@
    "description_excerpt": " New Manx scheme could pay landowners to help nature    BBC "
   },
   {
-   "title": "Upgraded but underutilised: Why Nigerian men shun primary healthcare centres",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZFV5TXQyVXFWaVEtcjlTQ0gtYXlOb2UxbGltMmItSEwxQXBrWmFONC1kNWN4MWVkTWUtY3NlS2drZ2dPWjZTUHdzN1NHZEVMOTRsbV9MMFk4X0hWdFdfQnhuQlVIZ0FPT0VaRzN1UlVwOGVnUm5BRmVHXzJjZFMtend4dXJ0WjN4LTJGV1JJT3F4MDlKeXlRWS1PVmdDeFNvMnpnQTFHOXdlVlU?oc=5",
-   "publisher": "Punch Newspapers",
+   "title": "Andhra Pradesh to Roll Out Sanjeevani Health Programme Across State From January 23",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd05GVEt0eVVhSTVBNFJ0RG1YT25uM1VkTkk1SC1qcExqZDFGbVRVY1QwZXJiWEl5VjJZV19tck84dUlIX1NzNWFzOXhPY2xQR1MzZVV3QzEzME1RVjc1a1JsSmRmSl9FeTQyTEtkamxRbFJ5aHhHa2YyZHItT3NWSVlieGVXYm9lUnBTcC1LcVFjQnVZcmlBcnlPZjVXUlBLUzA1ZzVleGM2RG53bDJWRw?oc=5",
+   "publisher": "Bold News",
    "feed_occurrences": 6,
    "feed_count": 6,
-   "description_excerpt": " Upgraded but underutilised: Why Nigerian men shun primary healthcare centres    Punch Newspapers "
+   "description_excerpt": " Andhra Pradesh to Roll Out Sanjeevani Health Programme Across State From January 23    Bold News "
   },
   {
-   "title": "Two more children die with measles symptoms",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSmE1YTYtV3llTGVKcGEzLXBUcDlXRTZtTDhQYW5OSXdTUV9wQ1pzNXViLUdiSVlGM2hHZ0tKMUlOSUQ2TXViMWFFNjFiTlZTcGUtMVowV1JKNWlCemkyZE5ISWI5aDh3UGlqaENMZDFmX1owQnZjMDY5b0ZnX29KS0M2SnFrUHQ1eFZFbjFXd291dThCcWtIMkpaN0dsdw?oc=5",
-   "publisher": "New Age BD",
-   "feed_occurrences": 9,
+   "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5",
+   "publisher": "BBC",
+   "feed_occurrences": 6,
+   "feed_count": 6,
+   "description_excerpt": " Funeral taking place for Hezbollah commander killed in Israeli strike    BBC "
+  },
+  {
+   "title": "Parliamentary Standing Committee Highlights How Election Commission Ignored Six of its Recommendations",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQVF4akotUFgyNnlWSEtpUEV2V2RESFJqOFFoZkF4ZW1sTUdpLWRQaDB4V0RzbWl3RnJ0LXgwNzYzOHY3RVNhQ004Q2J6aUFGY0E2UEZvRGVzOXk4YmNyX1FLb2Zkdi0zbThKRXMxeUlXdDI0YUhQcUlqaWtSTGVPdVdvN21UYXhETWt2NDA2cXk5X0ZFRTdQVE5Ca191Y0RGbHFWUi1hemJMZ1FxXzk5UkdsbFRXUjRwLUV2aVJndWZqWkpNUDJCRUljVjZrRFV1NDVRRzBBNDFEd9IB3wFBVV95cUxPTVdKVUhCZVlJc1ZxRXZVclNoOXQ1ZDFhTHFoekFtYjBDREdNd1I4TjZNY3dNNDZMaEJoZkE0V3poSVVvclRRd21UaXhyYTF0ZXpMNEI1TzJsS0VmQWkzN016Ti1QZWt1OWRaaVg5NThYWk1oOU1FNTFZYnZjamJVVUtlcDVhd1kxbVkzaTBlcU9MQkhlMVpoQlJpekZlT0ZvRTZPdHdMZW5DYzVQYmdaU1Y1ZVRreE5XRUx3dHZMalloUk05c20zY1ViemFVcTFRbnhwNU1IaDhmUm42UlZZ?oc=5",
+   "publisher": "TheWire.in",
+   "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Two more children die with measles symptoms    New Age BD "
+   "description_excerpt": " Parliamentary Standing Committee Highlights How Election Commission Ignored Six of its Recommendations    TheWire.in "
+  },
+  {
+   "title": "AGC: PM's prerogative to advice Parliament’s dissolution, set general election date",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNFFRN3o3R2N1RGFETXhHNXc4MkJWTnZTMGRrYmh2QWJ2dFN0TVZaeW9tSWNIVXdxaE41cWp3MzdPZ1FIdjFFZS1MY2pNdEdSOUtGLXU5OWJyTF9WU1RkR1E1b2tDZjhNN3FkajUyX1h4dXl3U3ZraE5NakpveXdDV09hdGVvSWdLQV8wRTZnSVIwanB0cVRhREZvMTRraE5saUR1eWdnU2lEVXBOM0wzX0g1VzhLeVE?oc=5",
+   "publisher": "Newswav",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " AGC: PM's prerogative to advice Parliament’s dissolution, set general election date    Newswav "
+  },
+  {
+   "title": "PM has prerogative to advise Parliament’s dissolution, set general election date: AGC",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQclgzemFvaFo3eU0zckFXNE1ZVThBdW1EeFcxT1ItMnRDZUIwRGN6NUozRTBDak5vVG9aRDViUldnN3huZ2E3QWpXZ3lTRXlCZV84Mkw4THhOQlByemJZRmd2X2EzUms0XzE1YlE3WlNtcDd3TGpydi0xc3pOZ3ctQ1AzWFR4bEh1U3V6TFpBQnJZSGowN2Q0VHZ1dFUxWm1fbTlPeEdTMms2Q2ZBUW9YelBLeElJeWM?oc=5",
+   "publisher": "scoop.my",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " PM has prerogative to advise Parliament’s dissolution, set general election date: AGC    scoop.my "
   },
   {
    "title": "Israeli parliament to vote on new government, pushing Netanyahu from office",
@@ -199,6 +200,22 @@
    "description_excerpt": " Israeli parliament to vote on new government, pushing Netanyahu from office    DD News "
   },
   {
+   "title": "Bill proposes bar on proportional representation MPs from contesting under same system after two terms",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS01MeHhzLWRtb3BIbjJ0bEdQc1BreVNTa3c1WUtYUFBtUnlaLXdTQThra09WLVhCNFNpaTZFc2FvRkFuNkxHcFNQM21YUGVBVVJYRGs3bnlfQm5Bd0FWTTZ3OGhRWWduZnJlM0pTaVEweE04cVB5cC1ObHFiTzVvUg?oc=5",
+   "publisher": "OnlineKhabar English News",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Bill proposes bar on proportional representation MPs from contesting under same system after two terms    OnlineKhabar English News "
+  },
+  {
+   "title": "PAS's 2025 state growth figures questioned amid push for early general election",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ3VBOXNJWFJoZk90ZVFsX1Z5eXJESVpPWFJabkRUNmV5bkE5alloendPcmtTOGJ2M2RkWk5oWlNhUE1PMXJlVEI5YzJCZ2xVSmFraDJ4X1hRRXRkRnJDbjdLNklYZmNjS2R1VFp1cy05dk5TdGtLd0Z2OHNxcjZlVmVjcTVkRUM5c2F6MklOR21Fd1M0cUl2Q1E2V1A0bDRveGZVOFZLUkNqX24wRDV5dnBkS1N5Q0U?oc=5",
+   "publisher": "Newswav",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " PAS's 2025 state growth figures questioned amid push for early general election    Newswav "
+  },
+  {
    "title": "King Has Final Say On Dissolving Parliament, Says Wong Chun Wai",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeGhZeGFIbG91cmVBTWVGdEJCeG5jU2hFeUFIZjBCNUQyQzRqRkR5TGZzdk1OZWI5ZnVTRXplUkd6YlJrR3I4YnBvTzNmdFRHSlNKTEwxbTAzRU1pa2ltX0xZMkM5Y193T2Q2UHc3NW1Vcnd3WjNna2txSUVlN1d2TGZzSWJrbWhRN1N5aHBMdG14V0Z6dW5oNWFSRE9yZw?oc=5",
    "publisher": "PenangToday",
@@ -207,36 +224,12 @@
    "description_excerpt": " King Has Final Say On Dissolving Parliament, Says Wong Chun Wai    PenangToday "
   },
   {
-   "title": "Is the government backtracking on judicial independence?",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUjRqbmN2RXJhaktfWVc3XzdKeURrdlBXNjVONFEzQ2tneEtzWHoxaHVjc2dkd1pIbTVMMEJFbVRld1lLVmpQTjFjUmdCT2pKcU9RVzVveTRrWHhFbVNZelRGNkJpd3RYN19lRFNVbEhMYUg3eFVDSWtzQ00tWVFIQ1h2WTBlUUo0bmZoVWhmVnNxaTl1UEd0N1doeWNIZHFQSW9HaTRSaU0?oc=5",
-   "publisher": "The Daily Star",
+   "title": "What Ghanaians would decide in the 2027 referendum, and why it needs 7.5 million voters",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORlBBN0hCQjJQWXlIblIzTkxreldDYkdGUFE3Z2RwNUxhVDVLM3gxNUptbVN6aWtWRmFYTnRnZnI0RDQ3YkhmaGlUb3R0bDR2NFROcVhTMWFpMWtwSER1XzNGQ1l1RDQ2elBRWWRnMzM2clZqT0tPdU1WLUItazBvYUlEazg?oc=5",
+   "publisher": "3News",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Is the government backtracking on judicial independence?    The Daily Star "
-  },
-  {
-   "title": "PAS's 2025 state growth figures questioned amid push for early general election",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMXlLQndNV0U1R0tZR05sZUdmakRoSTdQWXEzbmQ0cTNIXzlwTDBhQmcyN3hvd25uOGVaQktZcXc3UU9ZR0NMVThJakZQSmNBc3RGMHA2aFdWZU5PUmUzQk5ZMExpREdtZ2g2MHVTNGRFMG5VcWZVQ1FHaXBPMWJnOWZtNDZBdXZuT3J4cGRIREd1YUhLSXVJRVdwYThBbEktcEJiZm1Ea0l1RUJCN0c4VlVuSE1xLWlBMVhWMGpINF9hQQ?oc=5",
-   "publisher": "The Vibes",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " PAS's 2025 state growth figures questioned amid push for early general election    The Vibes "
-  },
-  {
-   "title": "Jailed MP Amritpal Singh gets three-day parole to attend Parliament for first time",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY3FSdlFraXRsVU1IZHdCWTNycC1vc1lXdUVyamsyLVVUQXhLUWJfbDBZWWIyd1I4LU5WMW1ub1RzQjdJem5qdUxOV0JHUWJYd0FtWG5IMHgxa2h3alFieExRdXV5ZkFYZlB5TDh4UE90NVoyVkpLbERYTU5lS1QtcWtzWFcxT3h5NDMwNFpvY1B5dnlMZ0RfdnJqNkx4ZXJKd0UxWEVVdndIdFhnODhyQlBNYW1vdTc0X2pVekdkNGxrNktKMERvTVJKVTNEYS1VN0lqeHVsQWzSAeYBQVVfeXFMTmpNY1pzZUVsNUJ2NVBpdHE1bmxyWjdMYTgxQnlsWG1fdWRFU09uSWhSQThnSUVNQkc1ZlF0emtHZ0lTbWpFVDJnVVpma09EalBwWUJ1Qk9OZGRMQm1TWUt2V3hIMEM0c3AxTHlQVGVFakJaRU13OVZmYl83TlNXaE1lc2RZT3dibFlTWTdXQnlFNml3b1FTZU9zQy1VVHF3aXd1aHNaY0duN05ySldpOUlDbjNrMUZQS3huRVdHWXNHVENtcFJ3N2JfLWdjZ1VyR1dBdHBkTTVZeUY5bVh6T2F0YXhjMHc?oc=5",
-   "publisher": "The New Indian Express",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Jailed MP Amritpal Singh gets three-day parole to attend Parliament for first time    The New Indian Express "
-  },
-  {
-   "title": "UMNO Respects King’s Decree For GE16 To Be Held No Later Than June 2027 – Zahid",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPakU4LXhEOUJWZ0duZW1DN3I3bklxWUtTUVZoQmNjRVVNTGRNVUsyTGxEQ1FZQ1JqZUN1NFBXbzRQYWNSZ1FJU1NLTTZBV0ZBcXlMVHh5VjF6Z2dFaDBWdXRPVG0yVElvNl9KRnhrVWYyWEVubFlNSWFVcFRnSjNORHo2eV9MS0loVXJkZl9VVG5La1RnUVRTd0JIclluZl9UeGo1eG1WRUZqaXdr?oc=5",
-   "publisher": "Sarawak Tribune",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " UMNO Respects King’s Decree For GE16 To Be Held No Later Than June 2027 – Zahid    Sarawak Tribune "
+   "description_excerpt": " What Ghanaians would decide in the 2027 referendum, and why it needs 7.5 million voters    3News "
   },
   {
    "title": "What are our politicians agreeing to in secret?",
@@ -245,22 +238,6 @@
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " What are our politicians agreeing to in secret?    NZ Herald "
-  },
-  {
-   "title": "Bukhungu III: Five resolutions adopted in support of Ruto's re-election bid",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8yVnZBY2d6bEpNTlJFRXVVQ0RjLWpfbUhlVWZyNm1Gb3dMSk9DZm1mX2s1NG9hS0k4MnFN?oc=5",
-   "publisher": "Howl.link",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Bukhungu III: Five resolutions adopted in support of Ruto's re-election bid    Howl.link "
-  },
-  {
-   "title": "Amritpal Singh gets 3-day custody parole to attend Parliament's Winter Session from December 28",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxORzlXY3JvdUhOdmhXTDloWW9Bc256RVpOMjA0aHNGUW1vLVc4LXh3ak1QRFhHU0YyR19USDZhVWtuM284STEzRUdHVG1lMERXQ1JqTlluOHNicm1mUWFUaVcxeWpxUGtQbjg0clNkQ1JYRlZWNUtscWVMOGF1azNWTzNOMDlmUFJVZ3RXMmxjR3YtUTNJZ2NVNXVvU1hGQ0o0aDY4c215cEJoR0JTODQ5WkRFbldZR3k3bTFENjBFMG8yR1VjRnRYMXBOa0VETm9PQ2V2aHRTODh4UHhtdThiWkFwbnJCQ3EyenM4WGFtWFNQVjZ1WEwwRHY2am1teVBoVU1DeU1tTE_SAYgCQVVfeXFMTkc5V2Nyb3VITnZoV0w5aFlvQXNuekVaTjIwNGhzRlFtby1XOC14d2pNUERYR1NGMkdfVEg2YVVrbjNvOEkxM0VHR1RtZTBEV0NSak5ZbjhzYnJtZlFhVGlXMXlqcVBrUG44NHJTZENSWEZWVjVLbHFlTDhhdWszVk8zTjA5ZlBSVWd0VzJsY0d2LVEzSWdjVTV1b1NYRkNKNGg2OHNteXBCaEdCUzg0OVpERW5XWUd5N20xRDYwRTBvMkdVY0Z0WDFwTmtFRE5vT0Nldmh0Uzg4eFB4bXU4YlpBcG5yQkNxMnpzOFhhbVhTUFY2dVhMMER2NmptbXlQaFVNQ3lNbUxP?oc=5",
-   "publisher": "The Economic Times",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Amritpal Singh gets 3-day custody parole to attend Parliament's Winter Session from December 28    The Economic Times "
   },
   {
    "title": "Right-wing autocrats had a terrible, no good, very bad year",
@@ -287,28 +264,12 @@
    "description_excerpt": " Billionaires Climate Club: Enough $$$ to Save Us?    The Good Men Project "
   },
   {
-   "title": "The World’s Oldest Wild Bird Just Came Back at 75 to Her Pacific Island Home and Is Still Laying Eggs",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aWjJhTHB2dmk5NGwxSWVkcWI1NXBaNEFpTjhOM1JFRU5hN0g1OGx1TzVfVWtnOU1lSlA1Q05kcUhKcFI3Z2hrWThSdTRIeWxjbE9CWlFuZ1RFSS1hWFRGU190bkpmcWhTRGd1SnZybHdNN1FL?oc=5",
-   "publisher": "ZME Science",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " The World’s Oldest Wild Bird Just Came Back at 75 to Her Pacific Island Home and Is Still Laying Eggs    ZME Science "
-  },
-  {
    "title": "Human-Wildlife Coexistence Explored Through Polar Bear Jail and Seabird Hotels",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTGl0WDBhUTZORkNkRzZsbkhZX1BVUnFwY3IzRllwTk9PZFNQdUM2dDhHNGNsTkhTVzVHdkRQdHNJQUxsZS1hUk5YLUZiZmJmVmNXblFKU3o1Z0ZOUVBralJwdFFlU3RqeXhUVDZGOHVLbXU1cXZtWW0tbGxXVXJrVHQ5X0hSS1BFbkR1UHpoTk9fMC1F?oc=5",
    "publisher": "Ratopati",
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " Human-Wildlife Coexistence Explored Through Polar Bear Jail and Seabird Hotels    Ratopati "
-  },
-  {
-   "title": "U.S. Congress approves agricultural reform for biodiversity; E15 biofuels threaten grasslands and water quality",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNXzFad3RaQ1d0VUdoZ3NucGlySlRHS3pYaVkwdVJBc1R6NE1CNDFTVFUyWmJ6M05meEVmdWI1OF9QaVFVYVdaOWRUcGxXUC0tMTc3TElHWjRTYjZKWk1yMUJmOUo4amlVSWxvSWJtRjhKcEQwc1J3aDQtRFlRa2s3U2hwOE5xTEpRZ3E5VWExREplc3NCXzdtY0FLV1JqbThhV0tFRVQ4V0hNeFVaMExyNWttSTVTeS1raFM1TFM1bS1RMkJJQUVNUklrQkk3cjlZNHRxRjlQczVTc2Q3WUNrZ3dGWDdMTk9FbG5DODBn0gHzAUFVX3lxTFBPa0ZuSmpSajNSS3N0REdQaUdaN0U4amZrTk5pSGIzeVNYeDZ2b1lneEptU1pvdkE1MWxtclQ1Y0c3SnMwNDJJWFQ2MHlOWUUtTVpPMExRNXAwNUFJbklDUDhNRGxlaGJTQTl0ZVZBVTV4TGlGREZJd3dGOFdZXzRXam5OQ2xlVjRCcjhLU2JCWE5kVzdKR0lxQTZrS3k5RmkxTmlwb2p3Nm9rdFJxeEdjaVlnZ2FIRzZIWFVUZ3dydDdKeURKTF85WVhNQkxIMUJoYVVtdkdoaVFEY0xYaWs4azlHeG9tRmc0dEJDRUZhN2xoQQ?oc=5",
-   "publisher": "Noticias Ambientales",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " U.S. Congress approves agricultural reform for biodiversity; E15 biofuels threaten grasslands and water quality    Noticias Ambientales "
   },
   {
    "title": "Bhupender Yadav chairs 93rd meeting of National Board for Wildlife’s Standing Committee",
@@ -327,12 +288,12 @@
    "description_excerpt": " Who Is Dr. Sanjay Kumar Shukla? Former IFS Officer Gets Key Role in Central Empowered Committee    Indian Masterminds "
   },
   {
-   "title": "Around 200 Dugongs Were Spotted Off The Coast Of Al Zubarah",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JbTM4ZTNYeDFEUk1PM1Y2bWU3RHdsOW9YMlNnaTJIUG9nZHluZGNzbGVWN2UxTndhMm5pNGxSVUNjQVY1T2QyQW5EU1hYSmpQa3MyODNndl9Ydml2YXloUk9keS1GTHhxb3NWdmRmZXphOHFtN1E?oc=5",
-   "publisher": "lovin.co",
+   "title": "Gold Mines Ran Through It: Restoring Montana’s Ninemile Creek",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVGZQa3hYam9ObFdMaHF2RjJ4NDR2MnIyTk5fMFRITnZtOWtiZDVwcWRJdnBfMUZYVU9UMjR3b1A5MS1uQmJhRDJzSnp6TmJpRGJZLUl6TXJpY2VQQXhYQ0pwYXhmTWNlZ1BnNDhYbzVLcFVxMkpVMkpMb09xbDExMkk4WU5GQQ?oc=5",
+   "publisher": "Inside Climate News",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Around 200 Dugongs Were Spotted Off The Coast Of Al Zubarah    lovin.co "
+   "description_excerpt": " Gold Mines Ran Through It: Restoring Montana’s Ninemile Creek    Inside Climate News "
   },
   {
    "title": "Common dolphin sightings soar 80-fold off Hebrides as seas warm",
@@ -351,12 +312,44 @@
    "description_excerpt": " The Disappearing Night: Is Darkness Becoming A Casualty Of Progress?    BW Businessworld "
   },
   {
-   "title": "Viola Mercurio: the many reasons behind a gentle yet radical protest",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaUZhYmFMT203eVdGck5wOUVaTmg3OEw0WTNaczNnWHdFVGphc012YlVGUFdEaktCOUdJYm1xcmIyRVpQTTJnREh1X01xeEw4Sy1fd1g2MU1uaWxfdWxxdVdXaUFwTEdlTklfUHY0aEc5bnI4TTFpTVo5czlNNWtoWll2WjdhTERDbGs2QWtRcUE1T290N3RiNXRsbXlHd3gyWVh6aXZjcXkyNFVwblgxUnhSbFRRM3JBeXIzVkNRN2lpaDlqOFJuOUxBZXJTeGxELWJJR0kzUzRXSUthaWtweHRGcWFMUlk?oc=5",
-   "publisher": "la Repubblica",
+   "title": "Latest News",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtRmplRjJBV0w1MF9xTEtxLTEyYUl2N1pfWlQ5YWZzd0xlamk1QWhJWWtYVnpXazVyZzRLWGpZVmstQy1nUVpxSzRSYUhGcFhZc3c?oc=5",
+   "publisher": "The Valley Chronicle",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Viola Mercurio: the many reasons behind a gentle yet radical protest    la Repubblica "
+   "description_excerpt": " Latest News    The Valley Chronicle "
+  },
+  {
+   "title": "Health Beyond the Hospital: Architecture for Care and Well-Being in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN0E1Tk1YU3k0dXo3NUF3bHJJSUNYNXZVVDJLTVp2a3AzZTVRdWxBTl9aSzBMRTZYQUNjZHg4QmtTVjdNWE1JcGo2VW1yVzgxN2lKQlBHX2FKbHRocXJrLS1TblUyWlNXMU5pYVJRQ0ExQnVQSTNnczl0V21Gc0R1ZzZpV0x6bG5xRTBvM3lZMEd2S2s3akM2R3lweWl2anFxUjgxbVJvWmQ?oc=5",
+   "publisher": "ArchDaily",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Health Beyond the Hospital: Architecture for Care and Well-Being in 2026    ArchDaily "
+  },
+  {
+   "title": "Indian healthcare in 2026: Smarter diagnosis, precision medicine and the challenge of affordable care",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcjUyWEU1cldUSjFFUzdJQ0lselZGTnlpT1BGbGo0UUlpclR3cDNXZk91MmQwaDNrSTFPYUZOcjVsYlFKbkF0Z2RUUGZPUHJFbTYydHIybDctU2hwLW5hS1FFY0hTZGpPNjhReC1Bbm5SaFJKNC1LN0FiMjdVY1hyMjN4Rnc4M240TllNNmJyZTl6ZHY3dWgzVEs1OEJiWHplQ3p5a0dMTVdTWkZ0Y19uT3Q4dkRTbW9CMEJubWNyZHpPWHpaMTNka2JtdjFCYy1JT2gxRTJHUk5SMnhfS296eXlKb09fUzcwZVHSAe8BQVVfeXFMTWJRTFJ5MGdDWWE3UjNvUkR1UnBXY2htRk0yNERCejNoNUJsUTBOeEpET0pzQW93dmtWSFdoQ1VzcEFqRFFCQWd1dldFcmgzQlFFTWk1Z0hRRWRPT0RJZ0F4VFNzcXVMWnJhOVJTUHhBYXBzekczd195XzRUdGQ1YzQ5SzNWN0YzaFMzbXl4M0NmcElGa25nMVloVTVjcG1Mekw2eGtPdy1jNnpoa010RWxlY21DVjdQVEVCTVFxenZmNENKZ18zTGxrUzI2UHNmVHJlUGZIQUM2WEl0Y2YtckItUEVDRmdkTDZBYmZBeXc?oc=5",
+   "publisher": "Firstpost",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Indian healthcare in 2026: Smarter diagnosis, precision medicine and the challenge of affordable care    Firstpost "
+  },
+  {
+   "title": "Rising cold-related illnesses put children's hospitals under pressure",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWVRnN093VkpBZVF3OUJaNEFXQ0t3b0pGbHV3MFN4TFQzRGJfcVVLc2lPNEdIZDFxYkZvQS1sa013Tm83SFZyVHEyNExwcGdyQnloOUg2QlIyNGN2QUN6a21rOW9iM0JzTjlNb0J3eDVsSk1YdHZCY2NHOE1fdHFtSjJhZ0MxRF8zTHBSUDNjMm03YURFbFp6b3NvYW9jRVlvMWRzc3czLXd5YzdZcHdNd0lsSE9CbGdYVWc?oc=5",
+   "publisher": "The Business Standard",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Rising cold-related illnesses put children's hospitals under pressure    The Business Standard "
+  },
+  {
+   "title": "Parkinson’s warning as common hospital role linked to deadly disease",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGdsMnlVbk1vd3ozVGhjeUdUQVBkRjV2bGlqTHVROEx2R3FEQWxqcnRBWThKSm82b0N6QXJQRVRQTDQ4YVdCZVhqdFV0NUg0dVp6dXdIRGlRYndibVl3XzlVcEpMUHZGMktweTlVVmVTTDZHZUZ4YmhqODRuQmhoWXFCNENxbHNSbFRweTJQdDJXYXFMNk5OanFSQ3hlVHdENmJ4dVJNazQ2UdIBrwFBVV95cUxOOWhTdWVQQkUzZkdVTzJ3MVN1VDhSNzF0RzYxb0NSWk00QmwwR2JZQ0NUWENpcDFYdVR2NGs4cDYwQ3Vld2dRbWJjMVBrRExJN29SZTN2U3pNQk90NExac2s1SjlZNGwwbFVyYmNSRThiQzRpN1psNGFqZVc2M2t1cGtuRF9UTzc2ZE1OY01LdTN3NlI1RVNsOTdkV0NtV2FCbEpzWlB5VEdSSGsyZHRV?oc=5",
+   "publisher": "Daily Express",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Parkinson’s warning as common hospital role linked to deadly disease    Daily Express "
   },
   {
    "title": "Seasonal ailments strain hospitals",
@@ -367,12 +360,12 @@
    "description_excerpt": " Seasonal ailments strain hospitals    The Express Tribune "
   },
   {
-   "title": "Minnesota hospital implements visitor restrictions amid rise in respiratory illnesses",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNEk1eHZ1NE9iUXJQWkxBc290RS03ZVFaODRQT1FVNS1jczctcTNxRDRuQTNkdGlJcG9kMkE3MUVfaHh3VlY5ZFBZYllfSDFSSG1aN2VCeGJzdEpIdmM5Q3JvejlSb0xfSWhXZXRkVkJqenI3aGthc19wanc2OF9QTFZVWGFzYjVoRURGYjdPelRMdm9nV3ZsZnNMSS14MGJzbDJSclVjWk82N01fRElsTkFNelE3d2xUekdNcFB5M1RHZy1VWFV4WG1NdXJPeUg4ekhLY1VvQkRZSDQwdlpoOThHVkM?oc=5",
-   "publisher": "NewsBreak: Local News & Alerts",
+   "title": "Alia Cedes Vandeikya Hospital To FG For Disease Centre, Relocates General Hospital To Ihugh",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa3U0Z1dWNGdpalA5b2llNktkY3BNRmdKY2w3QWpVZWZzdFNKSTdVeDRlV3l5U3Zxblp5a3FCc2R2VHJOUThKTGk3ckt0N2tqdllBaG1tamtGWG9NQmxhb0FYdXBWQWZaYnFYbjB4TDNndnpRTGxCcEdrVmd5NWlGTC1BX1MwVktVZnEtMko1TGNMQm9zdHJoVHhzMExEcHNGMmp4TU5ycmJ6dTZsSVZoZzZqQQ?oc=5",
+   "publisher": "LEADERSHIP Newspapers",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Minnesota hospital implements visitor restrictions amid rise in respiratory illnesses    NewsBreak: Local News & Alerts "
+   "description_excerpt": " Alia Cedes Vandeikya Hospital To FG For Disease Centre, Relocates General Hospital To Ihugh    LEADERSHIP Newspapers "
   },
   {
    "title": "Govt hospital doctors defy ban on nearby private clinic practice",
@@ -383,27 +376,35 @@
    "description_excerpt": " Govt hospital doctors defy ban on nearby private clinic practice    New Age BD "
   },
   {
-   "title": "The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027 for public health professionals (Fully Funded)",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTkZTNXJjVE9Hdjl2VHJCWEdmNmliekdjS1JLdmVYRWlFVnRFV1JsRmR6SDZvWl8ycExNRW9ETV9OTDdwa1lQQko2aDRVMVlBNTUtQ0pvZlZndXVURDNuQ1hQODVkZVIzWlBNSGJwS2ROdGVOQ1Frb28tYTFWU3R5MDE0R1V4SUt4LXlrRGFTc3A5blhkc1RzMXdqajROTVFfSmttU1BQaWNmc3c2ckI2MUs4N1hsVGNFMkZ0VFVlZDlMTTAxNmZ5OGowZzIza2xl?oc=5",
-   "publisher": "Opportunities For Africans",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027 for public health professionals (Fully Funded)    Opportunitie"
-  },
-  {
    "title": "Windsor hospitals prepare for another respiratory illness surge after Christmas",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTTdYUFBmUXVQSERvQTJXRUU0RWJKT1Z6dGxkNGdERDZsOGxNQS16NVZqX0RwM2NlTHRFa0MxZU9PWEluZ0dGR2F5QVBnaWhDRWtZSHZocjJUY29aQXdRcUFaTEhQY0tsSFNtVmNOWUpvWmtCU2JCRHJmR0pVNmw4U2k4QVlQWDVzSG5PalBMVHloUzg4VG0yUTlWajg3T0xram9LeUxla3VsMVVxdk8yeHJSRHBUU1RwM2NR?oc=5",
    "publisher": "CTV News",
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " Windsor hospitals prepare for another respiratory illness surge after Christmas    CTV News "
+  },
+  {
+   "title": "Yuletide Rush: Hypertensive, Diabetic Patients Flood Hospitals, Doctors Grapple With Rising Workload",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVW1ZNXdQN19TbUVyUDBSS045enpUazlPUGVvTlh0eHlEVG5WUTdFVzN0TkJOaGdMamJfVjdLcEZIQW9qU2dWNVlWd0JfWmIwVHBwZTJsM19sYzhTOWJBUkpVSm9CdFRJdU9xdTFzbHZoTVQtYjlBUG5ZaUJ4eVVNeTQ5SVR6MGhaUHNsS1dyVWdxUTJqbFlTaFJ3NFNEYnRpWlhIZXhpN21XOVc4OEpELXpwYXNRTjJjcHlUcg?oc=5",
+   "publisher": "LEADERSHIP Newspapers",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Yuletide Rush: Hypertensive, Diabetic Patients Flood Hospitals, Doctors Grapple With Rising Workload    LEADERSHIP Newspapers "
+  },
+  {
+   "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWEVCSTZBZjlTTi1QVTJVSjRicWQyU1RNQWJiTWhMRzNpSXVPd3JzNHk2RFhiTmtPTXA1WF9nY2ZRSWZTcF9JbGM3anBfWDBFSmFWaU5GMFVXcktJMTNhRkVLVzBrdnAxN05xdHd3QzdDZ3ZTWEZmcGxHeVVUUWUzYWR1SUhWTEVlcnJKMkRlQ1FadWI3NmNOWi1CTkNVc2pU?oc=5",
+   "publisher": "WBUR",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared    WBUR "
   }
  ],
  "unmapped_review_file": "data/unmatched-review.json",
  "direct_source_breakdown": {
   "configured": 52,
-  "successful": 50,
-  "mapped_pre_dedupe": 163
+  "successful": 49,
+  "mapped_pre_dedupe": 169
  },
  "publisher_by_editorial_region": {
   "africa": {
@@ -446,7 +447,7 @@
   "asia": {
    "configured": 3,
    "successful": 3,
-   "mapped_pre_dedupe": 1,
+   "mapped_pre_dedupe": 2,
    "feeds": [
     {
      "source": "direct/Mongabay Indonesia",
@@ -456,7 +457,7 @@
     {
      "source": "direct/The Conversation Indonesia",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 2
     },
     {
      "source": "direct/The Diplomat",
@@ -468,12 +469,12 @@
   "europe": {
    "configured": 2,
    "successful": 2,
-   "mapped_pre_dedupe": 1,
+   "mapped_pre_dedupe": 2,
    "feeds": [
     {
      "source": "direct/The Conversation France",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 2
     },
     {
      "source": "direct/The Conversation España",
@@ -522,32 +523,32 @@
   "international": {
    "configured": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 85,
+   "mapped_pre_dedupe": 92,
    "feeds": [
     {
      "source": "direct/BBC World",
      "status": "ok",
-     "mapped_pre_dedupe": 12
+     "mapped_pre_dedupe": 14
     },
     {
      "source": "direct/BBC Science",
      "status": "ok",
-     "mapped_pre_dedupe": 0
+     "mapped_pre_dedupe": 1
     },
     {
      "source": "direct/BBC Business",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 2
     },
     {
      "source": "direct/Al Jazeera",
      "status": "ok",
-     "mapped_pre_dedupe": 19
+     "mapped_pre_dedupe": 24
     },
     {
      "source": "direct/The Guardian World",
      "status": "ok",
-     "mapped_pre_dedupe": 21
+     "mapped_pre_dedupe": 17
     },
     {
      "source": "direct/The Guardian Environment",
@@ -557,17 +558,17 @@
     {
      "source": "direct/DW World",
      "status": "ok",
-     "mapped_pre_dedupe": 7
+     "mapped_pre_dedupe": 4
     },
     {
      "source": "direct/France24",
      "status": "ok",
-     "mapped_pre_dedupe": 18
+     "mapped_pre_dedupe": 24
     },
     {
      "source": "direct/NPR World",
      "status": "ok",
-     "mapped_pre_dedupe": 5
+     "mapped_pre_dedupe": 4
     },
     {
      "source": "direct/NPR Science",
@@ -608,12 +609,12 @@
   "regional": {
    "configured": 17,
    "successful": 15,
-   "mapped_pre_dedupe": 70,
+   "mapped_pre_dedupe": 65,
    "feeds": [
     {
      "source": "direct/ABC Australia",
      "status": "ok",
-     "mapped_pre_dedupe": 11
+     "mapped_pre_dedupe": 12
     },
     {
      "source": "direct/RNZ World",
@@ -638,12 +639,12 @@
     {
      "source": "direct/France24 FR",
      "status": "ok",
-     "mapped_pre_dedupe": 12
+     "mapped_pre_dedupe": 13
     },
     {
      "source": "direct/France24 ES",
      "status": "ok",
-     "mapped_pre_dedupe": 21
+     "mapped_pre_dedupe": 19
     },
     {
      "source": "direct/DW Español",
@@ -653,7 +654,7 @@
     {
      "source": "direct/BBC Brasil",
      "status": "ok",
-     "mapped_pre_dedupe": 4
+     "mapped_pre_dedupe": 3
     },
     {
      "source": "direct/BBC Africa",
@@ -663,22 +664,22 @@
     {
      "source": "direct/BBC Asia",
      "status": "ok",
-     "mapped_pre_dedupe": 2
+     "mapped_pre_dedupe": 1
     },
     {
      "source": "direct/BBC Latin America",
      "status": "ok",
-     "mapped_pre_dedupe": 2
+     "mapped_pre_dedupe": 1
     },
     {
      "source": "direct/BBC Middle East",
      "status": "ok",
-     "mapped_pre_dedupe": 2
+     "mapped_pre_dedupe": 3
     },
     {
      "source": "direct/BBC Europe",
      "status": "ok",
-     "mapped_pre_dedupe": 2
+     "mapped_pre_dedupe": 1
     },
     {
      "source": "direct/RNZ Pacific",
@@ -693,7 +694,7 @@
     {
      "source": "direct/Guardian Asia",
      "status": "ok",
-     "mapped_pre_dedupe": 4
+     "mapped_pre_dedupe": 2
     }
    ]
   },
@@ -716,18 +717,18 @@
   },
   "specialist": {
    "configured": 3,
-   "successful": 3,
-   "mapped_pre_dedupe": 3,
+   "successful": 2,
+   "mapped_pre_dedupe": 5,
    "feeds": [
     {
      "source": "direct/ReliefWeb Updates",
      "status": "ok",
-     "mapped_pre_dedupe": 2
+     "mapped_pre_dedupe": 5
     },
     {
      "source": "direct/UN News",
-     "status": "ok",
-     "mapped_pre_dedupe": 1
+     "status": "failed",
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/NASA News",
@@ -738,16 +739,8 @@
   }
  },
  "geographic_mapping_review": {
-  "distinct_unmapped_titles": 653,
+  "distinct_unmapped_titles": 620,
   "high_repeat_unmapped_examples": [
-   {
-    "title": "Hezbollah’s top military commander killed in Israeli air strike",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeGFWakpiRzlTdnp6bGxFaGlfSkhrWWc4WUJuQmJFeHRkd2pJWkxtbFlrZUc3YVdMZExXcVlRcURJMzNZZWR3WjhlRnNlT1I0Rm50cktuSGJHaEtvS0dZOWVTeURqT0dodGRXQjc4UDd3Mmlmd2FMZmhvZUd1OVNGNWNNYk9KN25MTk5Ec0h3?oc=5",
-    "publisher": "KBC Digital",
-    "feed_occurrences": 11,
-    "feed_count": 11,
-    "description_excerpt": " Hezbollah’s top military commander killed in Israeli air strike    KBC Digital "
-   },
    {
     "title": "INTERVIEW: Future-ready students are flexible, adaptable, and enthusiastic learners",
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQkY4N2VIVFRMTk1pZHBDUDVzM0p6cVBkaDdVN3hGTEE5MGVYS2c4U05rQmp2TmJOOHBxTlFMUXRQZDh5WHZZOHIyaHRhY0Q4R0F5Q1pIWEpZMlc4V2NGaGptRElvdnlqa1lZQ2pFUVBqamUzWnRjYTZVRXFGeWplZU5MUl92NHRPVlZkVDVnQjJEQkgxYjVNT21EQU53ZndfZDQ3ZF9udnB3WHhNV1dvQmpTa3BDVHhOOVNKbk9ITF9HcFZVX1dLdGlpN1loM0t5cDNoTFFZaGl0WkV0MlpNNkZLdDDSAeoBQVVfeXFMTWFWZFR6S2liSHZsMHJMOFlET2lEaFp4cDBOcFEwZHNDNlBYVGdtX3F0N1UyWVl1MjRPNjNHcTlTNk15WDVKZ25rQXlvUzJtdHBiaDh3RnV5cmRoYm1pWURrWVNSRF96a2FUM3J4Mkl6YjRuTmN6bUlGVk5mZXEzc2xpOHRVbjRHYnNtUE1Mclo5YWh1ekVWY3lLOXViUVR1RUZ4WGlhZ00wZkdnZUc1aThMVFZubkVla3VkMTA5RkNESFdDbEFlMzdiWEtGVnJkOExVaFl5akIwQ2o3aUx5ZE9uaHJleldoS3RR?oc=5",
@@ -768,25 +761,9 @@
     "title": "US Third-Quarter GDP Growth Confirmed at 4.3% as Consumer Spending Is Revised Down - immigration-analytics.com",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYnhOSWsxbDN1Y1RHMW1jVktGQ3NnbW9vTko2MjMxbl9TWWJmUmZ4NEVWZkZsRmE1cUJjdTRqMmpZal9HT3g2UThJLThURlNOdFhOTmdBM2NFcHM3WEZSdjFvWUFTdlZaTmtCRnpuN3lGNjdoWFhwLTNOcWQ1UVE4X2d0WjZWUHhvME1sWVoxV0RCZjMwa2tNVEtZcw?oc=5",
     "publisher": "immigration-analytics.com",
-    "feed_occurrences": 9,
-    "feed_count": 9,
-    "description_excerpt": " US Third-Quarter GDP Growth Confirmed at 4.3% as Consumer Spending Is Revised Down    immigration-analytics.com "
-   },
-   {
-    "title": "Andhra Pradesh’s New Health App Aims to Bring Hospital Services to Every Smartphone",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVU1MYmtvdjgtWE9OUG45RVdsWmVUeFVTUEt5S1pLMXJQSW9tN2p4bGRhTDNXV1o2S0w1TFRXQkhWUEV4WE1Wd2RsdVlQQVI2NXU4aTNDbUM3WlBMS0duanhXZzJVbERLTC1keG5mRVFRLWJJcjdiQVVIcmFNMU85Rm5tNDRvY2NRVUVqVnpHbWJVZ1RfVnRlRXE5QU9vaDRGT3JvelNWcV9tYUQ4N2EwLVpWa0x4QU5odGRZTtIBwgFBVV95cUxQSkx0NFVQdTRVdTB2YmxtMUhEQl9XZUluYUpqcFZ4OFAzbllxMFFJOHkzVVBxbFg3Zzc2Xzdhd1RRMHU1cWEwdUYwcGlKUnlEQzBlZ09rOW5YMXQ5eGN0VXFYZzB6WGxMWkI3VkJaTGU4SE45M0pwS0VReG5jVS1Pd0JTX0JPa1FYZ3lYcmZoSGgtUlRvdDZMSWZLbjg5VmdvT2lBakpESUpMZWtOc0pZVHZNVTYyWUJpS1Q4cEkyS1hXUQ?oc=5",
-    "publisher": "TeluguBulletin.com",
     "feed_occurrences": 8,
     "feed_count": 8,
-    "description_excerpt": " Andhra Pradesh’s New Health App Aims to Bring Hospital Services to Every Smartphone    TeluguBulletin.com "
-   },
-   {
-    "title": "Move from exploitation of migrant labour to recognition of migrants’ rights",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZlZvSGY1TnctQzVkblBjc201VGdTc1RSTi1xWVFVWlN3Qkx0RlkxV0plZTBDenNKQnBsZ2x4NkFhd1pZRU5CVEotX3JWMnJDVnZaQm84SW5aVzY4REhmd0EyWTlwaDdRUVV0bXcyNGdzT3dfTHBobURfQlpqR2ladjZ2eHZGemZ4VjRKRUxvUkFTTXhoX0ZsNkphS3N1bVk1VVNiUHN5SGpMVmYweTk0T1AtdnM?oc=5",
-    "publisher": "Aliran",
-    "feed_occurrences": 7,
-    "feed_count": 7,
-    "description_excerpt": " Move from exploitation of migrant labour to recognition of migrants’ rights    Aliran "
+    "description_excerpt": " US Third-Quarter GDP Growth Confirmed at 4.3% as Consumer Spending Is Revised Down    immigration-analytics.com "
    },
    {
     "title": "New Manx scheme could pay landowners to help nature",
@@ -797,20 +774,44 @@
     "description_excerpt": " New Manx scheme could pay landowners to help nature    BBC "
    },
    {
-    "title": "Upgraded but underutilised: Why Nigerian men shun primary healthcare centres",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZFV5TXQyVXFWaVEtcjlTQ0gtYXlOb2UxbGltMmItSEwxQXBrWmFONC1kNWN4MWVkTWUtY3NlS2drZ2dPWjZTUHdzN1NHZEVMOTRsbV9MMFk4X0hWdFdfQnhuQlVIZ0FPT0VaRzN1UlVwOGVnUm5BRmVHXzJjZFMtend4dXJ0WjN4LTJGV1JJT3F4MDlKeXlRWS1PVmdDeFNvMnpnQTFHOXdlVlU?oc=5",
-    "publisher": "Punch Newspapers",
+    "title": "Andhra Pradesh to Roll Out Sanjeevani Health Programme Across State From January 23",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd05GVEt0eVVhSTVBNFJ0RG1YT25uM1VkTkk1SC1qcExqZDFGbVRVY1QwZXJiWEl5VjJZV19tck84dUlIX1NzNWFzOXhPY2xQR1MzZVV3QzEzME1RVjc1a1JsSmRmSl9FeTQyTEtkamxRbFJ5aHhHa2YyZHItT3NWSVlieGVXYm9lUnBTcC1LcVFjQnVZcmlBcnlPZjVXUlBLUzA1ZzVleGM2RG53bDJWRw?oc=5",
+    "publisher": "Bold News",
     "feed_occurrences": 6,
     "feed_count": 6,
-    "description_excerpt": " Upgraded but underutilised: Why Nigerian men shun primary healthcare centres    Punch Newspapers "
+    "description_excerpt": " Andhra Pradesh to Roll Out Sanjeevani Health Programme Across State From January 23    Bold News "
    },
    {
-    "title": "Two more children die with measles symptoms",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSmE1YTYtV3llTGVKcGEzLXBUcDlXRTZtTDhQYW5OSXdTUV9wQ1pzNXViLUdiSVlGM2hHZ0tKMUlOSUQ2TXViMWFFNjFiTlZTcGUtMVowV1JKNWlCemkyZE5ISWI5aDh3UGlqaENMZDFmX1owQnZjMDY5b0ZnX29KS0M2SnFrUHQ1eFZFbjFXd291dThCcWtIMkpaN0dsdw?oc=5",
-    "publisher": "New Age BD",
-    "feed_occurrences": 9,
+    "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5",
+    "publisher": "BBC",
+    "feed_occurrences": 6,
+    "feed_count": 6,
+    "description_excerpt": " Funeral taking place for Hezbollah commander killed in Israeli strike    BBC "
+   },
+   {
+    "title": "Parliamentary Standing Committee Highlights How Election Commission Ignored Six of its Recommendations",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQVF4akotUFgyNnlWSEtpUEV2V2RESFJqOFFoZkF4ZW1sTUdpLWRQaDB4V0RzbWl3RnJ0LXgwNzYzOHY3RVNhQ004Q2J6aUFGY0E2UEZvRGVzOXk4YmNyX1FLb2Zkdi0zbThKRXMxeUlXdDI0YUhQcUlqaWtSTGVPdVdvN21UYXhETWt2NDA2cXk5X0ZFRTdQVE5Ca191Y0RGbHFWUi1hemJMZ1FxXzk5UkdsbFRXUjRwLUV2aVJndWZqWkpNUDJCRUljVjZrRFV1NDVRRzBBNDFEd9IB3wFBVV95cUxPTVdKVUhCZVlJc1ZxRXZVclNoOXQ1ZDFhTHFoekFtYjBDREdNd1I4TjZNY3dNNDZMaEJoZkE0V3poSVVvclRRd21UaXhyYTF0ZXpMNEI1TzJsS0VmQWkzN016Ti1QZWt1OWRaaVg5NThYWk1oOU1FNTFZYnZjamJVVUtlcDVhd1kxbVkzaTBlcU9MQkhlMVpoQlJpekZlT0ZvRTZPdHdMZW5DYzVQYmdaU1Y1ZVRreE5XRUx3dHZMalloUk05c20zY1ViemFVcTFRbnhwNU1IaDhmUm42UlZZ?oc=5",
+    "publisher": "TheWire.in",
+    "feed_occurrences": 5,
     "feed_count": 5,
-    "description_excerpt": " Two more children die with measles symptoms    New Age BD "
+    "description_excerpt": " Parliamentary Standing Committee Highlights How Election Commission Ignored Six of its Recommendations    TheWire.in "
+   },
+   {
+    "title": "AGC: PM's prerogative to advice Parliament’s dissolution, set general election date",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNFFRN3o3R2N1RGFETXhHNXc4MkJWTnZTMGRrYmh2QWJ2dFN0TVZaeW9tSWNIVXdxaE41cWp3MzdPZ1FIdjFFZS1MY2pNdEdSOUtGLXU5OWJyTF9WU1RkR1E1b2tDZjhNN3FkajUyX1h4dXl3U3ZraE5NakpveXdDV09hdGVvSWdLQV8wRTZnSVIwanB0cVRhREZvMTRraE5saUR1eWdnU2lEVXBOM0wzX0g1VzhLeVE?oc=5",
+    "publisher": "Newswav",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " AGC: PM's prerogative to advice Parliament’s dissolution, set general election date    Newswav "
+   },
+   {
+    "title": "PM has prerogative to advise Parliament’s dissolution, set general election date: AGC",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQclgzemFvaFo3eU0zckFXNE1ZVThBdW1EeFcxT1ItMnRDZUIwRGN6NUozRTBDak5vVG9aRDViUldnN3huZ2E3QWpXZ3lTRXlCZV84Mkw4THhOQlByemJZRmd2X2EzUms0XzE1YlE3WlNtcDd3TGpydi0xc3pOZ3ctQ1AzWFR4bEh1U3V6TFpBQnJZSGowN2Q0VHZ1dFUxWm1fbTlPeEdTMms2Q2ZBUW9YelBLeElJeWM?oc=5",
+    "publisher": "scoop.my",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " PM has prerogative to advise Parliament’s dissolution, set general election date: AGC    scoop.my "
    },
    {
     "title": "Israeli parliament to vote on new government, pushing Netanyahu from office",
@@ -821,6 +822,22 @@
     "description_excerpt": " Israeli parliament to vote on new government, pushing Netanyahu from office    DD News "
    },
    {
+    "title": "Bill proposes bar on proportional representation MPs from contesting under same system after two terms",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS01MeHhzLWRtb3BIbjJ0bEdQc1BreVNTa3c1WUtYUFBtUnlaLXdTQThra09WLVhCNFNpaTZFc2FvRkFuNkxHcFNQM21YUGVBVVJYRGs3bnlfQm5Bd0FWTTZ3OGhRWWduZnJlM0pTaVEweE04cVB5cC1ObHFiTzVvUg?oc=5",
+    "publisher": "OnlineKhabar English News",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " Bill proposes bar on proportional representation MPs from contesting under same system after two terms    OnlineKhabar English News "
+   },
+   {
+    "title": "PAS's 2025 state growth figures questioned amid push for early general election",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ3VBOXNJWFJoZk90ZVFsX1Z5eXJESVpPWFJabkRUNmV5bkE5alloendPcmtTOGJ2M2RkWk5oWlNhUE1PMXJlVEI5YzJCZ2xVSmFraDJ4X1hRRXRkRnJDbjdLNklYZmNjS2R1VFp1cy05dk5TdGtLd0Z2OHNxcjZlVmVjcTVkRUM5c2F6MklOR21Fd1M0cUl2Q1E2V1A0bDRveGZVOFZLUkNqX24wRDV5dnBkS1N5Q0U?oc=5",
+    "publisher": "Newswav",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " PAS's 2025 state growth figures questioned amid push for early general election    Newswav "
+   },
+   {
     "title": "King Has Final Say On Dissolving Parliament, Says Wong Chun Wai",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeGhZeGFIbG91cmVBTWVGdEJCeG5jU2hFeUFIZjBCNUQyQzRqRkR5TGZzdk1OZWI5ZnVTRXplUkd6YlJrR3I4YnBvTzNmdFRHSlNKTEwxbTAzRU1pa2ltX0xZMkM5Y193T2Q2UHc3NW1Vcnd3WjNna2txSUVlN1d2TGZzSWJrbWhRN1N5aHBMdG14V0Z6dW5oNWFSRE9yZw?oc=5",
     "publisher": "PenangToday",
@@ -829,36 +846,12 @@
     "description_excerpt": " King Has Final Say On Dissolving Parliament, Says Wong Chun Wai    PenangToday "
    },
    {
-    "title": "Is the government backtracking on judicial independence?",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUjRqbmN2RXJhaktfWVc3XzdKeURrdlBXNjVONFEzQ2tneEtzWHoxaHVjc2dkd1pIbTVMMEJFbVRld1lLVmpQTjFjUmdCT2pKcU9RVzVveTRrWHhFbVNZelRGNkJpd3RYN19lRFNVbEhMYUg3eFVDSWtzQ00tWVFIQ1h2WTBlUUo0bmZoVWhmVnNxaTl1UEd0N1doeWNIZHFQSW9HaTRSaU0?oc=5",
-    "publisher": "The Daily Star",
+    "title": "What Ghanaians would decide in the 2027 referendum, and why it needs 7.5 million voters",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORlBBN0hCQjJQWXlIblIzTkxreldDYkdGUFE3Z2RwNUxhVDVLM3gxNUptbVN6aWtWRmFYTnRnZnI0RDQ3YkhmaGlUb3R0bDR2NFROcVhTMWFpMWtwSER1XzNGQ1l1RDQ2elBRWWRnMzM2clZqT0tPdU1WLUItazBvYUlEazg?oc=5",
+    "publisher": "3News",
     "feed_occurrences": 5,
     "feed_count": 5,
-    "description_excerpt": " Is the government backtracking on judicial independence?    The Daily Star "
-   },
-   {
-    "title": "PAS's 2025 state growth figures questioned amid push for early general election",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMXlLQndNV0U1R0tZR05sZUdmakRoSTdQWXEzbmQ0cTNIXzlwTDBhQmcyN3hvd25uOGVaQktZcXc3UU9ZR0NMVThJakZQSmNBc3RGMHA2aFdWZU5PUmUzQk5ZMExpREdtZ2g2MHVTNGRFMG5VcWZVQ1FHaXBPMWJnOWZtNDZBdXZuT3J4cGRIREd1YUhLSXVJRVdwYThBbEktcEJiZm1Ea0l1RUJCN0c4VlVuSE1xLWlBMVhWMGpINF9hQQ?oc=5",
-    "publisher": "The Vibes",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " PAS's 2025 state growth figures questioned amid push for early general election    The Vibes "
-   },
-   {
-    "title": "Jailed MP Amritpal Singh gets three-day parole to attend Parliament for first time",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY3FSdlFraXRsVU1IZHdCWTNycC1vc1lXdUVyamsyLVVUQXhLUWJfbDBZWWIyd1I4LU5WMW1ub1RzQjdJem5qdUxOV0JHUWJYd0FtWG5IMHgxa2h3alFieExRdXV5ZkFYZlB5TDh4UE90NVoyVkpLbERYTU5lS1QtcWtzWFcxT3h5NDMwNFpvY1B5dnlMZ0RfdnJqNkx4ZXJKd0UxWEVVdndIdFhnODhyQlBNYW1vdTc0X2pVekdkNGxrNktKMERvTVJKVTNEYS1VN0lqeHVsQWzSAeYBQVVfeXFMTmpNY1pzZUVsNUJ2NVBpdHE1bmxyWjdMYTgxQnlsWG1fdWRFU09uSWhSQThnSUVNQkc1ZlF0emtHZ0lTbWpFVDJnVVpma09EalBwWUJ1Qk9OZGRMQm1TWUt2V3hIMEM0c3AxTHlQVGVFakJaRU13OVZmYl83TlNXaE1lc2RZT3dibFlTWTdXQnlFNml3b1FTZU9zQy1VVHF3aXd1aHNaY0duN05ySldpOUlDbjNrMUZQS3huRVdHWXNHVENtcFJ3N2JfLWdjZ1VyR1dBdHBkTTVZeUY5bVh6T2F0YXhjMHc?oc=5",
-    "publisher": "The New Indian Express",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " Jailed MP Amritpal Singh gets three-day parole to attend Parliament for first time    The New Indian Express "
-   },
-   {
-    "title": "UMNO Respects King’s Decree For GE16 To Be Held No Later Than June 2027 – Zahid",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPakU4LXhEOUJWZ0duZW1DN3I3bklxWUtTUVZoQmNjRVVNTGRNVUsyTGxEQ1FZQ1JqZUN1NFBXbzRQYWNSZ1FJU1NLTTZBV0ZBcXlMVHh5VjF6Z2dFaDBWdXRPVG0yVElvNl9KRnhrVWYyWEVubFlNSWFVcFRnSjNORHo2eV9MS0loVXJkZl9VVG5La1RnUVRTd0JIclluZl9UeGo1eG1WRUZqaXdr?oc=5",
-    "publisher": "Sarawak Tribune",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " UMNO Respects King’s Decree For GE16 To Be Held No Later Than June 2027 – Zahid    Sarawak Tribune "
+    "description_excerpt": " What Ghanaians would decide in the 2027 referendum, and why it needs 7.5 million voters    3News "
    },
    {
     "title": "What are our politicians agreeing to in secret?",
@@ -867,22 +860,6 @@
     "feed_occurrences": 5,
     "feed_count": 5,
     "description_excerpt": " What are our politicians agreeing to in secret?    NZ Herald "
-   },
-   {
-    "title": "Bukhungu III: Five resolutions adopted in support of Ruto's re-election bid",
-    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8yVnZBY2d6bEpNTlJFRXVVQ0RjLWpfbUhlVWZyNm1Gb3dMSk9DZm1mX2s1NG9hS0k4MnFN?oc=5",
-    "publisher": "Howl.link",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " Bukhungu III: Five resolutions adopted in support of Ruto's re-election bid    Howl.link "
-   },
-   {
-    "title": "Amritpal Singh gets 3-day custody parole to attend Parliament's Winter Session from December 28",
-    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxORzlXY3JvdUhOdmhXTDloWW9Bc256RVpOMjA0aHNGUW1vLVc4LXh3ak1QRFhHU0YyR19USDZhVWtuM284STEzRUdHVG1lMERXQ1JqTlluOHNicm1mUWFUaVcxeWpxUGtQbjg0clNkQ1JYRlZWNUtscWVMOGF1azNWTzNOMDlmUFJVZ3RXMmxjR3YtUTNJZ2NVNXVvU1hGQ0o0aDY4c215cEJoR0JTODQ5WkRFbldZR3k3bTFENjBFMG8yR1VjRnRYMXBOa0VETm9PQ2V2aHRTODh4UHhtdThiWkFwbnJCQ3EyenM4WGFtWFNQVjZ1WEwwRHY2am1teVBoVU1DeU1tTE_SAYgCQVVfeXFMTkc5V2Nyb3VITnZoV0w5aFlvQXNuekVaTjIwNGhzRlFtby1XOC14d2pNUERYR1NGMkdfVEg2YVVrbjNvOEkxM0VHR1RtZTBEV0NSak5ZbjhzYnJtZlFhVGlXMXlqcVBrUG44NHJTZENSWEZWVjVLbHFlTDhhdWszVk8zTjA5ZlBSVWd0VzJsY0d2LVEzSWdjVTV1b1NYRkNKNGg2OHNteXBCaEdCUzg0OVpERW5XWUd5N20xRDYwRTBvMkdVY0Z0WDFwTmtFRE5vT0Nldmh0Uzg4eFB4bXU4YlpBcG5yQkNxMnpzOFhhbVhTUFY2dVhMMER2NmptbXlQaFVNQ3lNbUxP?oc=5",
-    "publisher": "The Economic Times",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " Amritpal Singh gets 3-day custody parole to attend Parliament's Winter Session from December 28    The Economic Times "
    },
    {
     "title": "Right-wing autocrats had a terrible, no good, very bad year",
@@ -899,97 +876,121 @@
     "feed_occurrences": 5,
     "feed_count": 5,
     "description_excerpt": " Anwar rejects calls to dissolve Malaysian parliament, says government holds 128 MPs after coalition partner walks out    Social News XYZ "
+   },
+   {
+    "title": "Billionaires Climate Club: Enough $$$ to Save Us?",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObUdTcFQxc1J2UXJmdWJtZHY3NElCNXRHa2V0RmJvVFJENHB2MmVLbXNMd1pYVlpwWUJ6TWhDLTc4SHhLNE9VeDVFX01SY2tMM2x2X2ZXVllOTkhWek02MVRETXZfYTdOcHZicGlLY1pMTE1oR3FLSTQxem1ydkx6SS1UY2dURTUxeVZKTkFmSTNZQQ?oc=5",
+    "publisher": "The Good Men Project",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " Billionaires Climate Club: Enough $$$ to Save Us?    The Good Men Project "
+   },
+   {
+    "title": "Human-Wildlife Coexistence Explored Through Polar Bear Jail and Seabird Hotels",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTGl0WDBhUTZORkNkRzZsbkhZX1BVUnFwY3IzRllwTk9PZFNQdUM2dDhHNGNsTkhTVzVHdkRQdHNJQUxsZS1hUk5YLUZiZmJmVmNXblFKU3o1Z0ZOUVBralJwdFFlU3RqeXhUVDZGOHVLbXU1cXZtWW0tbGxXVXJrVHQ5X0hSS1BFbkR1UHpoTk9fMC1F?oc=5",
+    "publisher": "Ratopati",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " Human-Wildlife Coexistence Explored Through Polar Bear Jail and Seabird Hotels    Ratopati "
+   },
+   {
+    "title": "Bhupender Yadav chairs 93rd meeting of National Board for Wildlife’s Standing Committee",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbXdPSHFJN09FY0xDd0szZFNYM2ZyS3IyZ3UtakU2WEpISHNuYndHYzlMWGRob1ZqOUtabTNwSV92SG9PdnBGSmxnS3NtV083RTNvdG5LdmpfdFFXSHNHeS1jLVlJSnVKM19CTk12LW9QNDN3V3pycU5aYkNtUEpJRFl1c2VCY0MybFdDZnpOUUNBR1lYLVlzdTBiQ1FIYWVoUVFwT2hNay1rd3BwRmpPckVn?oc=5",
+    "publisher": "DD News",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " Bhupender Yadav chairs 93rd meeting of National Board for Wildlife’s Standing Committee    DD News "
    }
   ],
   "country_label_concentration": {
    "largest_label": "Vietnam",
-   "largest_label_articles": 104,
-   "share_of_country_labelled_articles": 0.262
+   "largest_label_articles": 83,
+   "share_of_country_labelled_articles": 0.223
   },
   "note": "High concentration or unmapped examples require manual inspection; no automatic suppression, no inferred geolocation."
  },
  "publisher_network_contributions": {
-  "unique_direct_urls_not_in_google_sample": 145,
-  "unique_google_urls_not_in_direct_sample": 549,
+  "unique_direct_urls_not_in_google_sample": 154,
+  "unique_google_urls_not_in_direct_sample": 501,
   "urls_found_in_both_channels": 0,
   "warning": "URL comparisons underestimate syndication and Google News links often differ from publisher URLs; counts are not verified distinct real-world events",
   "direct_feed_unique_url_contributions": {
-   "The Guardian World": 21,
-   "Al Jazeera": 19,
-   "France24 ES": 18,
-   "France24": 18,
-   "France24 FR": 12,
-   "BBC World": 12,
-   "ABC Australia": 11,
-   "DW World": 7,
+   "Al Jazeera": 24,
+   "France24": 23,
+   "The Guardian World": 17,
+   "France24 ES": 17,
+   "BBC World": 14,
+   "France24 FR": 13,
+   "ABC Australia": 12,
    "RNZ National": 7,
-   "NPR World": 5,
-   "Guardian Asia": 4,
-   "BBC Brasil": 4,
-   "ReliefWeb Updates": 2,
-   "BBC Middle East": 2,
-   "BBC Asia": 2,
-   "Global Voices Spanish": 2,
-   "BBC Europe": 2,
-   "BBC Africa": 2,
-   "BBC Latin America": 2,
+   "ReliefWeb Updates": 5,
+   "DW World": 4,
+   "NPR World": 4,
+   "BBC Middle East": 3,
+   "BBC Brasil": 3,
+   "The Conversation Indonesia": 2,
    "The Guardian Environment": 2,
-   "Guardian Africa": 1,
-   "BBC Business": 1,
-   "The Conversation France": 1,
-   "UN News": 1,
+   "The Conversation France": 2,
+   "Global Voices Spanish": 2,
+   "BBC Business": 2,
+   "BBC Africa": 2,
+   "Guardian Asia": 2,
+   "BBC Latin America": 1,
    "Global Voices English": 1,
-   "The Conversation Indonesia": 1
+   "BBC Asia": 1,
+   "Guardian Africa": 1,
+   "BBC Science": 1,
+   "BBC Europe": 1
   }
  },
  "coverage_overview": {
-  "country_labelled_articles": 397,
-  "country_labels_count": 78,
+  "country_labelled_articles": 373,
+  "country_labels_count": 70,
   "top_country_subjects": {
-   "Vietnam": 104,
-   "Cuba": 23,
-   "Israel": 17,
-   "Nigeria": 17,
-   "Serbia": 16,
-   "Ukraine": 16,
-   "China": 15,
-   "Chile": 15,
-   "India": 15,
-   "Bangladesh": 13,
-   "Ecuador": 8,
-   "Pakistan": 7,
-   "Kenya": 5,
-   "Egypt": 5,
-   "Brazil": 5,
+   "Vietnam": 83,
+   "Cuba": 24,
+   "Israel": 20,
+   "Serbia": 17,
+   "India": 16,
+   "Bangladesh": 14,
+   "Ukraine": 13,
+   "Nigeria": 12,
+   "Lebanon": 10,
+   "China": 10,
+   "Ecuador": 9,
+   "Mexico": 9,
+   "Chile": 8,
+   "Pakistan": 6,
+   "Malaysia": 5,
+   "Indonesia": 5,
+   "Yemen": 5,
+   "Australia": 5,
+   "Iran": 5,
+   "Thailand": 5,
+   "Cameroon": 4,
+   "Paraguay": 4,
    "Ethiopia": 4,
-   "Ghana": 4,
-   "Argentina": 4,
-   "Australia": 4,
-   "Indonesia": 4,
-   "Peru": 4,
-   "Mexico": 4,
+   "Brazil": 4,
+   "Colombia": 4,
    "Russia": 3,
-   "Uzbekistan": 3,
-   "Lebanon": 3,
-   "South Korea": 3,
-   "Sudan": 3,
-   "Colombia": 3,
-   "Thailand": 3,
-   "Nepal": 3
+   "France": 3,
+   "Ghana": 3,
+   "Spain": 3,
+   "Egypt": 3
   },
-  "distinct_geographic_signal_centers": 234,
+  "distinct_geographic_signal_centers": 231,
   "warning": "Articles matched to cities/regions are not included in country-labelled counts; lack of mapped articles does not mean no news occurred"
  },
  "source_editions": {
   "US": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 125
+   "mapped_pre_dedupe": 123
   },
   "GB": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 123
+   "mapped_pre_dedupe": 117
   },
   "IN": {
    "requests": 11,
@@ -999,45 +1000,45 @@
   "AU": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 120
+   "mapped_pre_dedupe": 123
   },
   "ZA": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 130
+   "mapped_pre_dedupe": 124
   },
   "NG": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 122
+   "mapped_pre_dedupe": 120
   },
   "PH": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 132
+   "mapped_pre_dedupe": 124
   },
   "CA": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 121
+   "mapped_pre_dedupe": 120
   },
   "BR": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 69
+   "mapped_pre_dedupe": 61
   },
   "MX": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 199
+   "mapped_pre_dedupe": 175
   },
   "KE": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 132
+   "mapped_pre_dedupe": 124
   }
  },
- "duplicates_removed": 879,
+ "duplicates_removed": 860,
  "gazetteer_entries": 1204,
  "contextual_alias_groups": 16,
  "global_gazetteer": {
@@ -1055,33 +1056,33 @@
   "retention_days": 90,
   "observations": [
    {
-    "at": "2026-12-27T09:29:21+00:00",
-    "mapped_articles": 681,
-    "geographic_signals": 368,
-    "feeds_ok": 171,
+    "at": "2026-12-27T16:39:49+00:00",
+    "mapped_articles": 644,
+    "geographic_signals": 347,
+    "feeds_ok": 170,
     "feeds_attempted": 173,
-    "rejected_matching_occurrences": 4,
+    "rejected_matching_occurrences": 3,
     "ambiguous_mapped_signal_count": 0
    }
   ],
   "latest": {
-   "at": "2026-12-27T09:29:21+00:00",
-   "mapped_articles": 681,
-   "geographic_signals": 368,
-   "feeds_ok": 171,
+   "at": "2026-12-27T16:39:49+00:00",
+   "mapped_articles": 644,
+   "geographic_signals": 347,
+   "feeds_ok": 170,
    "feeds_attempted": 173,
-   "rejected_matching_occurrences": 4,
+   "rejected_matching_occurrences": 3,
    "ambiguous_mapped_signal_count": 0
   },
   "recent_change": {
-   "baseline_at": "2026-12-27T09:29:21+00:00",
+   "baseline_at": "2026-12-27T16:39:49+00:00",
    "geographic_signals_delta": 0,
    "rejected_occurrences_delta": 0,
    "feed_successes_delta": 0
   },
   "rejected_place_labels_in_examples": {
-   "Forest": 3,
-   "David": 1
+   "David": 2,
+   "Union": 1
   },
   "ambiguous_mapped_review": [],
   "limitations": [
