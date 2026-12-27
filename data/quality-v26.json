@@ -1,49 +1,51 @@
 {
  "schema": 1,
  "release": "v2.6.0",
- "updated_at": "2026-12-27T16:39:49.285427+00:00",
+ "updated_at": "2026-12-27T21:04:56.165766+00:00",
  "mode": "conservative_live_lexical_withholding_plus_observation",
- "lexical_suppressed_total": 0,
- "lexical_suppressed_by_reason": {},
- "lexical_suppressed_examples": [],
+ "lexical_suppressed_total": 1,
+ "lexical_suppressed_by_reason": {
+  "spanish_chilean_lakes_not_lagos_nigeria": 1
+ },
+ "lexical_suppressed_examples": [
+  {
+   "title": "Dos jóvenes de la Región de Los Lagos obtuvieron puestos en el podio nacional del concurso \"Historias de Nuestra Tierra 2026\", organizado por la Fundación de Comunicaciones, Capacitación y Cultura del",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FZ3lxMXg2Y3d5N3o0S0FUem5wQlJ3anlZTTVwdkpFNlRNam9ZQVJfbUpNb2RLNW1aQnNkTnNhb3h2ZlcxR1lHcTR2TFFyREJiWlE?oc=5",
+   "place": "Lagos",
+   "reason": "spanish_chilean_lakes_not_lagos_nigeria",
+   "publisher": "Instagram"
+  }
+ ],
  "deduplication_review": {
-  "canonical_same_place_repeats": 849,
+  "canonical_same_place_repeats": 820,
   "cross_place_url_occurrences": 0,
   "cross_place_examples": [],
   "note": "Cross-location reuse is not automatically incorrect; preserve separate evidence-backed assignments."
  },
- "top_publisher_share_pct": 13.5,
+ "top_publisher_share_pct": 14.0,
  "top_publishers": [
   {
    "publisher": "Vietnam.vn",
-   "mapped_rows": 203
-  },
-  {
-   "publisher": "Al Jazeera",
-   "mapped_rows": 34
-  },
-  {
-   "publisher": "DD News",
-   "mapped_rows": 31
+   "mapped_rows": 208
   },
   {
    "publisher": "France24",
    "mapped_rows": 24
   },
   {
-   "publisher": "The Times of India",
-   "mapped_rows": 20
-  },
-  {
-   "publisher": "LEADERSHIP Newspapers",
-   "mapped_rows": 19
-  },
-  {
-   "publisher": "France24 ES",
-   "mapped_rows": 19
+   "publisher": "Al Jazeera",
+   "mapped_rows": 22
   },
   {
    "publisher": "The Guardian World",
+   "mapped_rows": 22
+  },
+  {
+   "publisher": "Facebook",
+   "mapped_rows": 18
+  },
+  {
+   "publisher": "LEADERSHIP Newspapers",
    "mapped_rows": 17
   },
   {
@@ -59,11 +61,19 @@
    "mapped_rows": 15
   },
   {
-   "publisher": "Facebook",
-   "mapped_rows": 14
+   "publisher": "Business Upturn",
+   "mapped_rows": 15
   },
   {
-   "publisher": "Business Upturn",
+   "publisher": "The Times of India",
+   "mapped_rows": 15
+  },
+  {
+   "publisher": "France24 ES",
+   "mapped_rows": 15
+  },
+  {
+   "publisher": "Ahram Online",
    "mapped_rows": 14
   },
   {
@@ -71,13 +81,13 @@
    "mapped_rows": 14
   },
   {
-   "publisher": "BBC World",
-   "mapped_rows": 14
+   "publisher": "Bangladesh Sangbad Sangstha (BSS)",
+   "mapped_rows": 12
   }
  ],
- "unmapped_rows": 1308,
- "mapped_raw_rows": 1504,
- "mapped_signal_groups": 347,
+ "unmapped_rows": 1243,
+ "mapped_raw_rows": 1485,
+ "mapped_signal_groups": 325,
  "history_samples": 96,
  "geographic_attribution": "Geographic subject, not verified incident site",
  "limitations": [
