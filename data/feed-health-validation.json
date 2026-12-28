@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "release": "v2.4D.19.2",
- "updated_at": "2026-12-27T21:04:56.165766+00:00",
+ "updated_at": "2026-12-28T01:12:40.180921+00:00",
  "mode": "observation_and_offline_drills",
  "feed_outcomes": {
   "aggregator": {
    "total": 121,
-   "successful_nonempty": 108,
-   "successful_empty": 13,
+   "successful_nonempty": 100,
+   "successful_empty": 21,
    "transport_failure": 0,
    "unknown_item_count": 0,
    "unknown_status": 0,
@@ -20,19 +20,21 @@
     "google/environment/AU",
     "google/environment/NG",
     "google/environment/CA",
-    "google/hazards/BR",
-    "google/rights/GB",
-    "google/rights/AU",
-    "google/rights/NG",
-    "google/rights/CA"
+    "google/hazards/US",
+    "google/hazards/GB",
+    "google/hazards/IN",
+    "google/hazards/AU",
+    "google/hazards/ZA",
+    "google/hazards/NG",
+    "google/hazards/PH"
    ],
    "failure_samples": []
   },
   "publisher": {
    "total": 52,
-   "successful_nonempty": 50,
+   "successful_nonempty": 44,
    "successful_empty": 0,
-   "transport_failure": 2,
+   "transport_failure": 8,
    "unknown_item_count": 0,
    "unknown_status": 0,
    "empty_samples": [],
@@ -42,7 +44,31 @@
      "error": ""
     },
     {
+     "source": "direct/ReliefWeb Updates",
+     "error": ""
+    },
+    {
      "source": "direct/DW Español",
+     "error": ""
+    },
+    {
+     "source": "direct/AllAfrica West Africa",
+     "error": ""
+    },
+    {
+     "source": "direct/AllAfrica East Africa",
+     "error": ""
+    },
+    {
+     "source": "direct/AllAfrica Central Africa",
+     "error": ""
+    },
+    {
+     "source": "direct/AllAfrica Southern Africa",
+     "error": ""
+    },
+    {
+     "source": "direct/Inter Press Service Headlines",
      "error": ""
     }
    ]
@@ -102,7 +128,7 @@
     "google_successful_empty": 0
    }
   ],
-  "frozen_snapshot_fingerprint": "b7c1586e356532cc2d7ce9f29eaa8aa914dd4978e3fb7a7396a59dfab7f0f493",
+  "frozen_snapshot_fingerprint": "17c8c832280468a6e4af0a3d45b1a7b7454e820907bc0f98e3e28cedd3cda1ec",
   "note": "Synthetic in-memory scenarios confirm gate decisions and snapshot immutability; they do not simulate network fetches, GitHub commits, or guarantee future source availability."
  },
  "limits": [
