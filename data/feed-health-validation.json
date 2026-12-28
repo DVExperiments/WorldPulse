@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "release": "v2.4D.19.2",
- "updated_at": "2026-12-28T01:12:40.180921+00:00",
+ "updated_at": "2026-12-28T08:14:03.011429+00:00",
  "mode": "observation_and_offline_drills",
  "feed_outcomes": {
   "aggregator": {
    "total": 121,
-   "successful_nonempty": 100,
-   "successful_empty": 21,
+   "successful_nonempty": 95,
+   "successful_empty": 26,
    "transport_failure": 0,
    "unknown_item_count": 0,
    "unknown_status": 0,
@@ -32,43 +32,23 @@
   },
   "publisher": {
    "total": 52,
-   "successful_nonempty": 44,
+   "successful_nonempty": 49,
    "successful_empty": 0,
-   "transport_failure": 8,
+   "transport_failure": 3,
    "unknown_item_count": 0,
    "unknown_status": 0,
    "empty_samples": [],
    "failure_samples": [
     {
+     "source": "direct/RNZ World",
+     "error": ""
+    },
+    {
      "source": "direct/CBC World",
      "error": ""
     },
     {
-     "source": "direct/ReliefWeb Updates",
-     "error": ""
-    },
-    {
      "source": "direct/DW Español",
-     "error": ""
-    },
-    {
-     "source": "direct/AllAfrica West Africa",
-     "error": ""
-    },
-    {
-     "source": "direct/AllAfrica East Africa",
-     "error": ""
-    },
-    {
-     "source": "direct/AllAfrica Central Africa",
-     "error": ""
-    },
-    {
-     "source": "direct/AllAfrica Southern Africa",
-     "error": ""
-    },
-    {
-     "source": "direct/Inter Press Service Headlines",
      "error": ""
     }
    ]
@@ -128,7 +108,7 @@
     "google_successful_empty": 0
    }
   ],
-  "frozen_snapshot_fingerprint": "17c8c832280468a6e4af0a3d45b1a7b7454e820907bc0f98e3e28cedd3cda1ec",
+  "frozen_snapshot_fingerprint": "1f042d909a2a9f42913c37cb855bf31bb19810951a3e136aaa4c1ca5d9472c73",
   "note": "Synthetic in-memory scenarios confirm gate decisions and snapshot immutability; they do not simulate network fetches, GitHub commits, or guarantee future source availability."
  },
  "limits": [
