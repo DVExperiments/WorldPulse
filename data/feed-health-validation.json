@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "release": "v2.4D.19.2",
- "updated_at": "2026-12-29T10:04:15.793105+00:00",
+ "updated_at": "2026-12-29T18:05:26.560284+00:00",
  "mode": "observation_and_offline_drills",
  "feed_outcomes": {
   "aggregator": {
    "total": 121,
-   "successful_nonempty": 115,
-   "successful_empty": 6,
+   "successful_nonempty": 111,
+   "successful_empty": 10,
    "transport_failure": 0,
    "unknown_item_count": 0,
    "unknown_status": 0,
@@ -17,15 +17,19 @@
     "google/politics/NG",
     "google/politics/CA",
     "google/hazards/BR",
-    "google/society/BR"
+    "google/rights/US",
+    "google/rights/IN",
+    "google/rights/ZA",
+    "google/rights/PH",
+    "google/rights/KE"
    ],
    "failure_samples": []
   },
   "publisher": {
    "total": 52,
-   "successful_nonempty": 47,
+   "successful_nonempty": 50,
    "successful_empty": 0,
-   "transport_failure": 5,
+   "transport_failure": 2,
    "unknown_item_count": 0,
    "unknown_status": 0,
    "empty_samples": [],
@@ -36,18 +40,6 @@
     },
     {
      "source": "direct/DW Español",
-     "error": ""
-    },
-    {
-     "source": "direct/Global Voices English",
-     "error": ""
-    },
-    {
-     "source": "direct/Global Voices Spanish",
-     "error": ""
-    },
-    {
-     "source": "direct/Global Voices Portuguese",
      "error": ""
     }
    ]
@@ -107,7 +99,7 @@
     "google_successful_empty": 0
    }
   ],
-  "frozen_snapshot_fingerprint": "ace2e0d90755257e873e93ff7d34c11788d2a4f09776fe28a573aea332dc61de",
+  "frozen_snapshot_fingerprint": "037b9506602e61f96af90dedd031a76da5ea6257a403a8ab55a23e7e380179c3",
   "note": "Synthetic in-memory scenarios confirm gate decisions and snapshot immutability; they do not simulate network fetches, GitHub commits, or guarantee future source availability."
  },
  "limits": [
