@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "release": "v2.4D.19.2",
- "updated_at": "2026-12-28T19:11:25.173305+00:00",
+ "updated_at": "2026-12-29T02:27:25.649888+00:00",
  "mode": "observation_and_offline_drills",
  "feed_outcomes": {
   "aggregator": {
    "total": 121,
-   "successful_nonempty": 107,
-   "successful_empty": 14,
+   "successful_nonempty": 115,
+   "successful_empty": 6,
    "transport_failure": 0,
    "unknown_item_count": 0,
    "unknown_status": 0,
@@ -16,46 +16,26 @@
     "google/politics/AU",
     "google/politics/NG",
     "google/politics/CA",
-    "google/environment/GB",
-    "google/environment/AU",
-    "google/environment/NG",
-    "google/environment/CA",
-    "google/hazards/US",
-    "google/hazards/IN",
-    "google/hazards/ZA",
-    "google/hazards/PH",
     "google/hazards/BR",
-    "google/hazards/KE"
+    "google/society/BR"
    ],
    "failure_samples": []
   },
   "publisher": {
    "total": 52,
-   "successful_nonempty": 47,
+   "successful_nonempty": 50,
    "successful_empty": 0,
-   "transport_failure": 5,
+   "transport_failure": 2,
    "unknown_item_count": 0,
    "unknown_status": 0,
    "empty_samples": [],
    "failure_samples": [
-    {
-     "source": "direct/RNZ World",
-     "error": ""
-    },
     {
      "source": "direct/CBC World",
      "error": ""
     },
     {
      "source": "direct/DW Español",
-     "error": ""
-    },
-    {
-     "source": "direct/Global Voices English",
-     "error": ""
-    },
-    {
-     "source": "direct/Global Voices Spanish",
      "error": ""
     }
    ]
@@ -115,7 +95,7 @@
     "google_successful_empty": 0
    }
   ],
-  "frozen_snapshot_fingerprint": "9a3298dbcf680f467eec37dc8d5b44fc8a65116a35ed97561e78510655c2d986",
+  "frozen_snapshot_fingerprint": "7cd930703ef8eaf86c721c404d31aaf391bc073070a10174b8de260905a7fc04",
   "note": "Synthetic in-memory scenarios confirm gate decisions and snapshot immutability; they do not simulate network fetches, GitHub commits, or guarantee future source availability."
  },
  "limits": [
