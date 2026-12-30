@@ -1,122 +1,128 @@
 {
  "schema": 1,
- "updated_at": "2026-12-29T23:42:38.253739+00:00",
+ "updated_at": "2026-12-30T03:46:19.974290+00:00",
  "feeds_total": 173,
- "feeds_ok": 170,
+ "feeds_ok": 164,
  "feeds_failed": [
   "direct/CBC World",
   "direct/ReliefWeb Updates",
-  "direct/DW Español"
+  "direct/UN News",
+  "direct/DW Español",
+  "direct/AllAfrica West Africa",
+  "direct/AllAfrica East Africa",
+  "direct/AllAfrica Central Africa",
+  "direct/AllAfrica Southern Africa",
+  "direct/Inter Press Service Headlines"
  ],
  "google_feeds_by_region": {
   "US": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 135
+   "mapped_pre_dedupe": 142
   },
   "GB": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 122
+   "mapped_pre_dedupe": 123
   },
   "IN": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 128
+   "mapped_pre_dedupe": 134
   },
   "AU": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 125
+   "mapped_pre_dedupe": 127
   },
   "ZA": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 135
+   "mapped_pre_dedupe": 134
   },
   "NG": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 123
+   "mapped_pre_dedupe": 125
   },
   "PH": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 136
+   "mapped_pre_dedupe": 139
   },
   "CA": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 129
+   "mapped_pre_dedupe": 126
   },
   "BR": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 102
+   "mapped_pre_dedupe": 96
   },
   "MX": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 246
+   "mapped_pre_dedupe": 226
   },
   "KE": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 132
+   "mapped_pre_dedupe": 138
   }
  },
  "mapped_articles_by_category": {
-  "conflict": 135,
-  "community": 276,
-  "education": 100,
-  "politics": 80,
-  "science": 51,
-  "economy": 99,
-  "health": 84,
-  "environment": 44,
-  "society": 46,
-  "rights": 12,
-  "hazards": 11
+  "conflict": 136,
+  "community": 205,
+  "education": 93,
+  "politics": 75,
+  "science": 50,
+  "economy": 96,
+  "environment": 45,
+  "health": 80,
+  "hazards": 11,
+  "society": 34,
+  "rights": 12
  },
  "mapped_articles_by_location_precision": {
-  "country": 635,
-  "place": 292,
-  "region": 11
+  "country": 535,
+  "place": 295,
+  "region": 7
  },
  "location_evidence_counts": {
-  "headline": 761,
-  "description": 177
+  "headline": 671,
+  "description": 166
  },
  "geographic_quadrants": {
-  "NW": 349,
-  "NE": 403,
-  "SE": 92,
-  "SW": 94
+  "NW": 348,
+  "NE": 363,
+  "SW": 83,
+  "SE": 43
  },
- "geo_signal_count": 438,
- "mapped_total": 938,
+ "geo_signal_count": 417,
+ "mapped_total": 837,
  "geo_match_rate_note": "Do not divide mapped records by total fetched: repeat entries, missing timestamps and expired items distort the rate.",
- "unmapped_sample_count": 1779,
- "unmapped_distinct_titles": 798,
+ "unmapped_sample_count": 1834,
+ "unmapped_distinct_titles": 827,
  "unmapped_by_feed": {
-  "Google News MX": 229,
-  "Google News PH": 166,
-  "Google News US": 160,
-  "Google News KE": 160,
-  "Google News IN": 155,
-  "Google News ZA": 155,
-  "Google News BR": 148,
-  "Google News CA": 127,
-  "Google News NG": 124,
-  "Google News AU": 121,
-  "Google News GB": 117,
-  "RNZ National": 18,
-  "ABC Australia": 14,
+  "Google News MX": 230,
+  "Google News US": 171,
+  "Google News IN": 167,
+  "Google News KE": 165,
+  "Google News ZA": 164,
+  "Google News PH": 164,
+  "Google News BR": 147,
+  "Google News CA": 131,
+  "Google News AU": 126,
+  "Google News NG": 125,
+  "Google News GB": 124,
+  "RNZ National": 21,
+  "ABC Australia": 13,
   "The Conversation France": 10,
+  "BBC World": 7,
   "BBC Science": 7,
   "The Conversation España": 7,
-  "France24 FR": 5,
-  "BBC World": 4
+  "RNZ Pacific": 5
  },
  "unmapped_examples": [
   {
@@ -144,28 +150,12 @@
    "description_excerpt": " Grade 10 transition faces capacity test as 1.2 million learners join Senior school    Education News "
   },
   {
-   "title": "One in three students has an IEP at some Alabama public schools. Are teachers supported?",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRndXb1Vqc2loT292NTVFTm5qczdVLWNTOUNGRFBLUmszUXJDVnVDX255Y0hiWWFicjNWZW5HQ1A3alBDSGZDUTl6VVFkdl9kaVZ0NHQ1T0xwUG1QdXdEM3dqVTA2bmQyX3BTUWd6bDA2enc0UFVKNmtXLWZJMDNVR1ppX2huU0xwa19rTkw1RXR3ZFhqdUdoSFI1cEQxSk1oVkpTbWlWbzN3bExGRXc3aQ?oc=5",
-   "publisher": "Alabama Daily News",
-   "feed_occurrences": 7,
-   "feed_count": 7,
-   "description_excerpt": " One in three students has an IEP at some Alabama public schools. Are teachers supported?    Alabama Daily News "
-  },
-  {
    "title": "Climate change amplified most extreme weather events studied in 2026",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbEtOTEpldEMyS29TTkd1VzR1cXNlNWU5U2doVnVYMG5DSXNjNUpRb2VGZlZhQ0VhcG81SGtyZUlrTVVwS0k4ZWlacl9NWklJNVhHLXZDUnQ0VHZtYjFqbGVsal9hTF96eDNjcWpYc3BwU19LZ1ZsQWxxZEExU1hrcGhuSkRCMkthSUFFejYyV3BxanpjV2NGWlFTY2ZMU0ZBQVNNZDRSelhZMWtUeXc?oc=5",
    "publisher": "Mongabay",
    "feed_occurrences": 6,
    "feed_count": 6,
    "description_excerpt": " Climate change amplified most extreme weather events studied in 2026    Mongabay "
-  },
-  {
-   "title": "2027 Unpacked: American Entrepreneurship in an Era of Rapid Transformation",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWlNyNk9kYXJMdVlRMXg4Vk9nV0IyV0VZNDlxWUtzSmJzbklnX1M5QnA4bVhCSldnSHQ2QjNnajFKLUlfaXZUalAxdUNNbk9pRjVzcGJfX0xXSE1iX2NCdDBWbkY2eEk2R1hrVjdLSGc4Wl9JaUxfTVVjNjl1LVVmb09YSlhSZzAxNUFvTTZnQ25uTzR6Z2ZzdEFIUElUODY0YkFHb1pBUmVPb3NU?oc=5",
-   "publisher": "Small Business & Entrepreneurship Council",
-   "feed_occurrences": 6,
-   "feed_count": 6,
-   "description_excerpt": " 2027 Unpacked: American Entrepreneurship in an Era of Rapid Transformation    Small Business & Entrepreneurship Council "
   },
   {
    "title": "Ebola: Africa CDC registers 14,032 cases, 3,972 recoveries across affected countries",
@@ -176,20 +166,20 @@
    "description_excerpt": " Ebola: Africa CDC registers 14,032 cases, 3,972 recoveries across affected countries    The Nation Newspaper "
   },
   {
-   "title": "Spanish king nominates conservative Feijoo for premiership bid",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHNGZWtmZTlBNDlLSmwxclIyZ2xva3pYWlJ6cjlBRzhjdUZqQWJTLXhYNDd4cnU5c3NoSWgzMW4xSFZuZVg0YWlYUDdCWGxFY3MyY2F1VHhIMlU0LS1iSXlsTktyZWlHclB0OEhiTjZsUmpXNUxtMEJFNmdvYS1zbHZlYzVIVW5TZ2laU2dUc1BXdXFVWHZNMFZlb1RsY0lvc2lTUXY1cw?oc=5",
-   "publisher": "The Straits Times",
+   "title": "Global push to stop deadly diseases at the border",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3psLXY2MzZtY05md1F5NjNWRHVLYXVBakhTWnIwZGtJeFBaVFFzWTFDVldJN2pvMldHMGRvVkxqbWF2ekFTcWtaR25CWm1uRVVRT3VVT29PZklyUzJyMmczb1Y4UmdpRmVZRUpRZkRGeTd4bnV5VmxLUTh2MnFHSw?oc=5",
+   "publisher": "inkl",
    "feed_occurrences": 6,
    "feed_count": 5,
-   "description_excerpt": " Spanish king nominates conservative Feijoo for premiership bid    The Straits Times "
+   "description_excerpt": " Global push to stop deadly diseases at the border    inkl "
   },
   {
-   "title": "Netanyahu won’t vacate state-owned apartment after losing Israeli election",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGtqMWxWb011amU4STVGRlRZMHVidnVmb0V5ZXhxRE11eVVIRHNodTZHejM1RHRZajFUMkNCSFIyODFPZjh2UjF0ajRaTE0tV0NHMFAyb2RvSmxRTzlrMURRZVFSdjMyRHJ3UjRHdEtQTkpDcjhSY3FSelVjWEsxeVoySTI1YUpVdFlDOG81bXV2Tzg2a2NGSVF3dXFBb21xUjdKRExBZU1qNXRoRnNKUTl0Zk9UVUZUNlBMYi1jSQ?oc=5",
-   "publisher": "The Washington Post",
+   "title": "Spanish king nominates conservative Feijoo for premiership bid",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaG9FZlhkY2ZWQU8wZ3R3RHRyZ3RmMnpJa3cwd1hDaWVNQ2lRUkZRc2Uwc085TE5ZYXBQQ0J5a3h2TWxSVmdydDFKSnhMMWZKOGdnczAtZi04TzVzWUZybkJPZ0FWLUdkNFlGLVNzazh5WHZaSkNnYWFERmFCdHphWXdSNlBWQVV6aGl5cDlPRl85TEtfSFhKSA?oc=5",
+   "publisher": "The Mighty 790 KFGO",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Netanyahu won’t vacate state-owned apartment after losing Israeli election    The Washington Post "
+   "description_excerpt": " Spanish king nominates conservative Feijoo for premiership bid    The Mighty 790 KFGO "
   },
   {
    "title": "New Latvian government approved by parliament / Article",
@@ -216,20 +206,20 @@
    "description_excerpt": " The new cabinet was read out in Parliament: The vote of confidence process begins.    Bugün Kıbrıs "
   },
   {
+   "title": "Feijóo backs coalition with Vox – Confidence vote in Spanish Parliament on January 13",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUkZEc2ttWnMzMHB0SGZOV3FwZzFIMUxJLXY0Qk5obmpqYmZRUFlLdFFrRm9VZnJHT0l4UE5FejVvR0IzekJEWVdqWmJTbDlRalNoYjl4emZKUHdJVGo5RmU1SnY1aXlYZDl5UThyMUwzSUh5d3RjREp5NlhjNHBVUnJ1TDRpWWtfWFFQenRFdWgyekN4bkk2dTRDTzBPUUEwUXVhcG1ETVc2Wkk?oc=5",
+   "publisher": "Ink.com",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Feijóo backs coalition with Vox – Confidence vote in Spanish Parliament on January 13    Ink.com "
+  },
+  {
    "title": "Victoria’s Treaty: Do election pledges replace democratic deliberation? - ABC Religion & Ethics - ABC News & Headlines",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUnJxVlBlUEhUbW1nNl90czZ1NVUxdk9xQWViRWQ0cVNYanlQVWlFZmMtbkFFcHdycFRaN3VhRmRGdW5IdVNjOFJaUWFRd3Nkb2lEN3B2R180Zy1Wc1paZHBRUTNCVVhobHhXQXd4MHBqakJWQ0hpcHc3YWhMSm5yVWpNRkp1TDFqcjV3R1FUR0RTZDBSTlNpVUNramNfVFVfWDdPWF9QVWdRdw?oc=5",
    "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " Victoria’s Treaty: Do election pledges replace democratic deliberation? - ABC Religion & Ethics    ABC News & Headlines – Australian Broadcasting Corporation "
-  },
-  {
-   "title": "A Flagbearer of Democratic Tolerance",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UVGJRcExSYWs3T2l2R1B2S1RGaXpJcVFZVzZBQWEtT2w0emg2SzgxZ1h3Rm9jWC1MOW95NEsteEFtYldSWFhzRm9Lbk1nc3UyWWc?oc=5",
-   "publisher": "Daily Sun",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " A Flagbearer of Democratic Tolerance    Daily Sun "
   },
   {
    "title": "German Social Democrats seek end to secret ballots in chancellor elections",
@@ -240,20 +230,20 @@
    "description_excerpt": " German Social Democrats seek end to secret ballots in chancellor elections    EU Today "
   },
   {
+   "title": "A Flagbearer of Democratic Tolerance",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UVGJRcExSYWs3T2l2R1B2S1RGaXpJcVFZVzZBQWEtT2w0emg2SzgxZ1h3Rm9jWC1MOW95NEsteEFtYldSWFhzRm9Lbk1nc3UyWWc?oc=5",
+   "publisher": "Daily Sun",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " A Flagbearer of Democratic Tolerance    Daily Sun "
+  },
+  {
    "title": "2026 at the ballot box: 6 key elections",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVV8yX2Q1Skh3UkNydXE1YmdSUlZlYzdCZUNqLUt5azFqLVktSzdxZnozNE9ZR0ZvSkpUaTRMZVBTa1lYS1JPSU1FTHNUbnZaOWNBVWloS2JNcHBrTFl2dklGRVBrZ2ZRSU1JdVVvSHY3aEx3VzFuWjNZcXlHM0RRTw?oc=5",
    "publisher": "Roya News English",
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " 2026 at the ballot box: 6 key elections    Roya News English "
-  },
-  {
-   "title": "From homemaker to PM, from PM to history: Begum Khaleda Zia’s eventful political life",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1TaXlCaDBfRFZ0QXlZYjdOVVgyaW80ejFvQVBVU1hKckFfaHdnRlliSXdMNm80eGJnbUIyOUR6dXlxd3p5Z05MY3RB?oc=5",
-   "publisher": "Daily Observer",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " From homemaker to PM, from PM to history: Begum Khaleda Zia’s eventful political life    Daily Observer "
   },
   {
    "title": "Cabinet to remain in office",
@@ -264,12 +254,28 @@
    "description_excerpt": " Cabinet to remain in office    FBC News "
   },
   {
-   "title": "Spanish king asks conservative leader to form govt",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeVZKSE5rTHhDOWlqS3NrckNMLWdrcnYxeVNoVGExb0hoT2ZCTVB4ZG1oWGF5LVAtRVB5UmlQSkUzWS1Gc0JwcEJERG9YUGxFMk5HMDBGajVLelZGYjAxeEJkYU05MWRxcVR5R0NULVI0T0lKUHp0bWtxTW4zSlpwQTI0Tll4QW8?oc=5",
-   "publisher": "香港電台新聞網",
+   "title": "From homemaker to PM, from PM to history: Begum Khaleda Zia’s eventful political life",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1TaXlCaDBfRFZ0QXlZYjdOVVgyaW80ejFvQVBVU1hKckFfaHdnRlliSXdMNm80eGJnbUIyOUR6dXlxd3p5Z05MY3RB?oc=5",
+   "publisher": "Daily Observer",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Spanish king asks conservative leader to form govt    香港電台新聞網 "
+   "description_excerpt": " From homemaker to PM, from PM to history: Begum Khaleda Zia’s eventful political life    Daily Observer "
+  },
+  {
+   "title": "Strong institutions key to post-election stability",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUdaaUVaMXB3dzNRdXFSVjc2ME40Rjgwak5uVjl2R2ZJZHZoSnZJNlUzUExMbnRxTXpBajdfUGtUSThtS0Utd184dnRlMkR2OUFtNlpIQUUzTGNSMmZfTlljWnVLV3VjaFJlSEZqMld2TVlNZVNwVXpSYldrU1pLM2pCZktVV0x2c05j?oc=5",
+   "publisher": "FBC News",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Strong institutions key to post-election stability    FBC News "
+  },
+  {
+   "title": "No budget, no deal? Four scenarios for the EU budget as Europe heads into election season",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4aWJmVGFnOUtBMTFLUkFPTE9RQzhsaTl4UDAxN2c4OTNXSHE2a1ZnUFhtVV9oa09MS1RuN2FHa2RuYURySEp0ZExkWTBLMWJqRTg0SmFhRVVlOGpFUzdYNUZvOFZDSjBfblh3bzRCblBCRlU?oc=5",
+   "publisher": "AOL.ca",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " No budget, no deal? Four scenarios for the EU budget as Europe heads into election season    AOL.ca "
   },
   {
    "title": "Anwar ends GE16 uncertainty, gives government a year to deliver",
@@ -294,14 +300,6 @@
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " Opinion: Constitutional prerogative powers of PM to advise King cannot be eroded    KLSE Screener "
-  },
-  {
-   "title": "Two serious, substantiated claims in L.Oyun-Erdene's social media statement about Erdenet's 49 percent...",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91SWphS2JzRThuRVBIOE9PYWpIVmRySkh0ZFRTUWtvSEpBSzdEd00ybk9JYUQ1UTlORHcySE1TYTBVN21mRHhJUzNObnNsZnNKd1NmQ3AzWHJuY0ltOTk0?oc=5",
-   "publisher": "DNN.mn",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Two serious, substantiated claims in L.Oyun-Erdene's social media statement about Erdenet's 49 percent...    DNN.mn "
   },
   {
    "title": "Beyond Westminster: Towards Comprehensive Electoral Reforms for Bharat",
@@ -344,14 +342,6 @@
    "description_excerpt": " Shillingstone wildlife shelter to honour conservation-minded farmer    BBC "
   },
   {
-   "title": "Captive elephants in law: the 2024 Rules on transfer and transport",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUndkT05yVGNHWldEbnc3cnFtanRoMUV0TGVZd2QxUFlIYmtDX2tPNmJlRGNhNHQxYnhzZ3JuNVFjZTMzbWVLQXpsdzhVN3JQUWVRM0VGajZ5cUpuM01NbG95UnluZ1JfVTNGVHZDV0d1M3p1VUxBaGpPck44T0t3NTdPSDRFb1lUZ3pFRllsVE5tLTFNN3dUdTZ1Y1I4MDRndXI3bXpJSVFYVjRJZWZ0T1czTEJHaEhsZzVyZ0UtVVctX2VzMC1WNmo3RnBURVJ5RzZSb2xhV21tamRKd1BOeFJSQTE5amR4aUtJNlJtMA?oc=5",
-   "publisher": "Decode Civils",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Captive elephants in law: the 2024 Rules on transfer and transport    Decode Civils "
-  },
-  {
    "title": "Environmental Conservation Grants for South African NGOs: Funding Sources for Biodiversity, Wildlife and Marine Conservation",
    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNU294N0JhdnB1R29XR2E5LXVSU2d6T0x4TDlyZlNnbFkzbzk1eV9nQ2U0UGhzdGtGMjFjQUpabGt0djNrLWpINzJTVnNLdXpJNEJrVmhSR0dxRWZSRXhqS21YUnJPMnZQdXpOOXZELTJiaEc0Q1V4R1J0VmxQS3o1eklLejJMcF9VMXZmdGpjMkR6MmUydHNjRmNxajVNRUtDUFZDY0MzNDhJQS1oeDhPOEkwUVNkbmRFLTdpdEFZUFg1NzBxcjZVeTZYeEdiNFAtRDVuQ1pRVWJkY0w1Mmp3aWczWDhKQmN6QmU3a2RaaFI1MGt3WU0yQnd3bGxMaWJzTjhUeGJJbXJRRXhXenhtQ0QyZ1hTWGhKY3fSAZ8CQVVfeXFMTnlnVlhLQ0JJbFpZTXpwanBBaVl1R1FRTUI4STkzaDFlV21xaGVUTW9lVGpGZkp5VC1nSGd1OXBvZ0pqU25MYU5FZDFmT3hTVEsxd0VxcGlkS3NDSG1HajM0T3cwQXJPNEI3dVFMVGJGWmdHVW5CRm9pN0YxWGhyVjBHYnc5WHNmUFdMckZnY1JBUFdfcjNObldyQUxRd01xcms4NURYSGtpV2s1MkFfV29iTkdnVkhfRmVfa0xoLWxCQ2xkeE9HQlNJdUJDWVA1Szg4YmJiQkJQRUxFUkFTRE5qUjBtbGo3dHRIRnBsYnB3YkM4SkpnX20zSDNBckd3U2VjdnpqRlNCUVNNMW8xWUdvZ3B6UmRtbTJJQzlmTXM?oc=5",
    "publisher": "fundsforNGOs",
@@ -368,20 +358,20 @@
    "description_excerpt": " Central Zoo to become a national benchmark: Minister Chaudhary    Khabarhub "
   },
   {
-   "title": "Environmental Conservation Grants for Kenyan NGOs: Funding Opportunities for Wildlife Protection, Habitat Restoration and Community Conservation",
-   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPRVAtOExWY3lhR1QwNG82bGZuMElQRTJwY1FNRHNOS3dnQW1VYVk5MzFvdmRCa25pRlRudHNHVEQ0Zjd4VmItYURvMlFmclg4c2RJOERjNFc2cV82a2tIaUhxRVZBU3FCRnExRE1IUjFLNURrZ1N5Y1Z1X3JpRE9SSVVyUTBMVDRwLU14MF9vRW40VzVZWFZSamxsb0I3ejRpdEtUS1M2elZpWXRpdXFkMkFtNm9Cbi1IaWtMOE9nUmJXT1lBUHVfNE5VRnJNTEdhbFRrbmR2Q3FSZWt6TXpvbEpJdlNlRHRTbFRqY1QzdlFHT25PMjNIVXpJbGZheUg5ZmtfZ2c0eU5SdGJJRWdQcWR0VE9BZl9tSEsyTHYxaUl4NUJaTWU5X2Fncm0zc1U0Q2FYRtIBugJBVV95cUxQUHIwbDVyN1JpeWNZNFNtRHAwTjR3dmRMZmZ6ZDZVam1ZdWhnMXZmSy1UU0hwZ05sd0RmVzVyQ2NSSmR4ZDZOQjhReThtMDBWSnp6SWpvRkJ2RXVrU1l2eVNVYm5oNnpBZGhRV09oYXZJODBFS09ianp4bnlyenJlalZhTnVQdWlMenRaQ1cyNWs4bUlYdHQxcXZESEtFTnRFak9hcHJ5bkRJZjBReUdjNnk3YVFma1dlR0xsbkRLRW0ydTFFWnhsX0MzN29EeHY0TUdKRnNkanFIbXlVM3hDREhvdHlHeWdKajRjc0FFaEFXanlnY0lHbDVtUDZ5WkV1OGdfTFh2ZkxVY19CckdPUEJRSW9ZZUFaeFEwclVhQktSUEJpY0FFUW0wTjVvX3pWTDVuQjNtTFBxUQ?oc=5",
-   "publisher": "fundsforNGOs",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Environmental Conservation Grants for Kenyan NGOs: Funding Opportunities for Wildlife Protection, Habitat Restoration and Community Conservation    fundsforNGO"
-  },
-  {
    "title": "Ancient oak trees at historic estate under threat after year of extreme weather",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb2FkMzFZSTZ3QV9YbnBKRzdTZ1g0U01BQXJLYUlGQW83LWkxWWN6dExsMjh1bTM0UEJ1bUdVSlpfVXVsNnMtQlJ6UHl0RmNFVjJuNDdRZVVRcTRGbm1kUWg5UUNpUWlOTjBFa0hiRDRUeDdJcWR6V3dOd2Nadm5SLWpVWHVvc0Jnb2V0RHRjVzE?oc=5",
    "publisher": "EDP24",
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " Ancient oak trees at historic estate under threat after year of extreme weather    EDP24 "
+  },
+  {
+   "title": "Environmental Conservation Grants for Kenyan NGOs: Funding Opportunities for Wildlife Protection, Habitat Restoration and Community Conservation",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPRVAtOExWY3lhR1QwNG82bGZuMElQRTJwY1FNRHNOS3dnQW1VYVk5MzFvdmRCa25pRlRudHNHVEQ0Zjd4VmItYURvMlFmclg4c2RJOERjNFc2cV82a2tIaUhxRVZBU3FCRnExRE1IUjFLNURrZ1N5Y1Z1X3JpRE9SSVVyUTBMVDRwLU14MF9vRW40VzVZWFZSamxsb0I3ejRpdEtUS1M2elZpWXRpdXFkMkFtNm9Cbi1IaWtMOE9nUmJXT1lBUHVfNE5VRnJNTEdhbFRrbmR2Q3FSZWt6TXpvbEpJdlNlRHRTbFRqY1QzdlFHT25PMjNIVXpJbGZheUg5ZmtfZ2c0eU5SdGJJRWdQcWR0VE9BZl9tSEsyTHYxaUl4NUJaTWU5X2Fncm0zc1U0Q2FYRtIBugJBVV95cUxQUHIwbDVyN1JpeWNZNFNtRHAwTjR3dmRMZmZ6ZDZVam1ZdWhnMXZmSy1UU0hwZ05sd0RmVzVyQ2NSSmR4ZDZOQjhReThtMDBWSnp6SWpvRkJ2RXVrU1l2eVNVYm5oNnpBZGhRV09oYXZJODBFS09ianp4bnlyenJlalZhTnVQdWlMenRaQ1cyNWs4bUlYdHQxcXZESEtFTnRFak9hcHJ5bkRJZjBReUdjNnk3YVFma1dlR0xsbkRLRW0ydTFFWnhsX0MzN29EeHY0TUdKRnNkanFIbXlVM3hDREhvdHlHeWdKajRjc0FFaEFXanlnY0lHbDVtUDZ5WkV1OGdfTFh2ZkxVY19CckdPUEJRSW9ZZUFaeFEwclVhQktSUEJpY0FFUW0wTjVvX3pWTDVuQjNtTFBxUQ?oc=5",
+   "publisher": "fundsforNGOs",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Environmental Conservation Grants for Kenyan NGOs: Funding Opportunities for Wildlife Protection, Habitat Restoration and Community Conservation    fundsforNGO"
   },
   {
    "title": "Watch Mongabay’s top videos of 2026",
@@ -398,39 +388,55 @@
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " Sylvia Earle, Fabien Cousteau, and Victor Vescovo to Headline Earthx2027 Oceans Conference    eco magazine "
+  },
+  {
+   "title": "Mongabay’s most-read Southeast Asia stories of 2026",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1AzNnJ5YmVBUUd1UnVLVVhLZzJLN184eklFWTlRUmFENTBqaUlsX0xfR05vcGtVN1RxRV9ZNzVXRnExcExZcm1UYkxhRE9ENmhzV2NRdW5zN1VXVnpOSVFRbmlZOVRKX2tQY05qdEhuYU1laGo1cWNwWmlXeThsQlFUN0lZSzE4RlVhc0NR0gGTAUFVX3lxTE1yQ25vbFktVHlQdkNNeDlXcjhZU3BkSWJuVGtJRUxkLXR3UEREMk94UTY4dm1UV0ktUmZOWTJiakMzUkstNmRTZUVzdjZzamkwU2JFbkkxSzJnOUZLUU1hWnR5MFlYT3dpUG9KbFJMXzVYbFkxSmFpS1ZFX09uZUZWZ29YcXgtMjRlRjBQWDkwVlNvYw?oc=5",
+   "publisher": "Mongabay",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Mongabay’s most-read Southeast Asia stories of 2026    Mongabay "
+  },
+  {
+   "title": "Spectacular wildlife encounters in changing seas",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mV2d2STh3SGxxVk96aVFZMzVWbV9kZW5uRExNMktTM250bVpFbnVOVXVjQUZ2aUtzMkYzeG02NjJkNW00SnA5bTc3VllKNzlWaDhYcjBiNTkyelE?oc=5",
+   "publisher": "BBC",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Spectacular wildlife encounters in changing seas    BBC "
   }
  ],
  "unmapped_review_file": "data/unmatched-review.json",
  "direct_source_breakdown": {
   "configured": 52,
-  "successful": 49,
-  "mapped_pre_dedupe": 331
+  "successful": 43,
+  "mapped_pre_dedupe": 222
  },
  "publisher_by_editorial_region": {
   "africa": {
    "configured": 6,
-   "successful": 6,
-   "mapped_pre_dedupe": 101,
+   "successful": 2,
+   "mapped_pre_dedupe": 0,
    "feeds": [
     {
      "source": "direct/AllAfrica West Africa",
-     "status": "ok",
-     "mapped_pre_dedupe": 30
+     "status": "failed",
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/AllAfrica East Africa",
-     "status": "ok",
-     "mapped_pre_dedupe": 28
+     "status": "failed",
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/AllAfrica Central Africa",
-     "status": "ok",
-     "mapped_pre_dedupe": 16
+     "status": "failed",
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/AllAfrica Southern Africa",
-     "status": "ok",
-     "mapped_pre_dedupe": 27
+     "status": "failed",
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/Africa Arguments",
@@ -447,7 +453,7 @@
   "asia": {
    "configured": 3,
    "successful": 3,
-   "mapped_pre_dedupe": 10,
+   "mapped_pre_dedupe": 14,
    "feeds": [
     {
      "source": "direct/Mongabay Indonesia",
@@ -457,12 +463,12 @@
     {
      "source": "direct/The Conversation Indonesia",
      "status": "ok",
-     "mapped_pre_dedupe": 0
+     "mapped_pre_dedupe": 1
     },
     {
      "source": "direct/The Diplomat",
      "status": "ok",
-     "mapped_pre_dedupe": 10
+     "mapped_pre_dedupe": 13
     }
    ]
   },
@@ -485,8 +491,8 @@
   },
   "global": {
    "configured": 6,
-   "successful": 6,
-   "mapped_pre_dedupe": 15,
+   "successful": 5,
+   "mapped_pre_dedupe": 13,
    "feeds": [
     {
      "source": "direct/Global Voices English",
@@ -496,7 +502,7 @@
     {
      "source": "direct/Global Voices Spanish",
      "status": "ok",
-     "mapped_pre_dedupe": 0
+     "mapped_pre_dedupe": 1
     },
     {
      "source": "direct/Global Voices Portuguese",
@@ -511,24 +517,24 @@
     {
      "source": "direct/Mongabay Global",
      "status": "ok",
-     "mapped_pre_dedupe": 13
+     "mapped_pre_dedupe": 11
     },
     {
      "source": "direct/Inter Press Service Headlines",
-     "status": "ok",
-     "mapped_pre_dedupe": 1
+     "status": "failed",
+     "mapped_pre_dedupe": 0
     }
    ]
   },
   "international": {
    "configured": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 101,
+   "mapped_pre_dedupe": 97,
    "feeds": [
     {
      "source": "direct/BBC World",
      "status": "ok",
-     "mapped_pre_dedupe": 13
+     "mapped_pre_dedupe": 11
     },
     {
      "source": "direct/BBC Science",
@@ -538,12 +544,12 @@
     {
      "source": "direct/BBC Business",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 2
     },
     {
      "source": "direct/Al Jazeera",
      "status": "ok",
-     "mapped_pre_dedupe": 23
+     "mapped_pre_dedupe": 21
     },
     {
      "source": "direct/The Guardian World",
@@ -563,7 +569,7 @@
     {
      "source": "direct/France24",
      "status": "ok",
-     "mapped_pre_dedupe": 22
+     "mapped_pre_dedupe": 21
     },
     {
      "source": "direct/NPR World",
@@ -609,22 +615,22 @@
   "regional": {
    "configured": 17,
    "successful": 15,
-   "mapped_pre_dedupe": 90,
+   "mapped_pre_dedupe": 87,
    "feeds": [
     {
      "source": "direct/ABC Australia",
      "status": "ok",
-     "mapped_pre_dedupe": 11
+     "mapped_pre_dedupe": 12
     },
     {
      "source": "direct/RNZ World",
      "status": "ok",
-     "mapped_pre_dedupe": 3
+     "mapped_pre_dedupe": 2
     },
     {
      "source": "direct/RNZ National",
      "status": "ok",
-     "mapped_pre_dedupe": 10
+     "mapped_pre_dedupe": 9
     },
     {
      "source": "direct/CBC World",
@@ -639,7 +645,7 @@
     {
      "source": "direct/France24 FR",
      "status": "ok",
-     "mapped_pre_dedupe": 19
+     "mapped_pre_dedupe": 21
     },
     {
      "source": "direct/France24 ES",
@@ -669,7 +675,7 @@
     {
      "source": "direct/BBC Latin America",
      "status": "ok",
-     "mapped_pre_dedupe": 10
+     "mapped_pre_dedupe": 7
     },
     {
      "source": "direct/BBC Middle East",
@@ -684,7 +690,7 @@
     {
      "source": "direct/RNZ Pacific",
      "status": "ok",
-     "mapped_pre_dedupe": 2
+     "mapped_pre_dedupe": 1
     },
     {
      "source": "direct/Guardian Africa",
@@ -717,8 +723,8 @@
   },
   "specialist": {
    "configured": 3,
-   "successful": 2,
-   "mapped_pre_dedupe": 5,
+   "successful": 1,
+   "mapped_pre_dedupe": 2,
    "feeds": [
     {
      "source": "direct/ReliefWeb Updates",
@@ -727,8 +733,8 @@
     },
     {
      "source": "direct/UN News",
-     "status": "ok",
-     "mapped_pre_dedupe": 3
+     "status": "failed",
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/NASA News",
@@ -739,7 +745,7 @@
   }
  },
  "geographic_mapping_review": {
-  "distinct_unmapped_titles": 798,
+  "distinct_unmapped_titles": 827,
   "high_repeat_unmapped_examples": [
    {
     "title": "Healthcare Transformation for Better Medical Access",
@@ -766,28 +772,12 @@
     "description_excerpt": " Grade 10 transition faces capacity test as 1.2 million learners join Senior school    Education News "
    },
    {
-    "title": "One in three students has an IEP at some Alabama public schools. Are teachers supported?",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRndXb1Vqc2loT292NTVFTm5qczdVLWNTOUNGRFBLUmszUXJDVnVDX255Y0hiWWFicjNWZW5HQ1A3alBDSGZDUTl6VVFkdl9kaVZ0NHQ1T0xwUG1QdXdEM3dqVTA2bmQyX3BTUWd6bDA2enc0UFVKNmtXLWZJMDNVR1ppX2huU0xwa19rTkw1RXR3ZFhqdUdoSFI1cEQxSk1oVkpTbWlWbzN3bExGRXc3aQ?oc=5",
-    "publisher": "Alabama Daily News",
-    "feed_occurrences": 7,
-    "feed_count": 7,
-    "description_excerpt": " One in three students has an IEP at some Alabama public schools. Are teachers supported?    Alabama Daily News "
-   },
-   {
     "title": "Climate change amplified most extreme weather events studied in 2026",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbEtOTEpldEMyS29TTkd1VzR1cXNlNWU5U2doVnVYMG5DSXNjNUpRb2VGZlZhQ0VhcG81SGtyZUlrTVVwS0k4ZWlacl9NWklJNVhHLXZDUnQ0VHZtYjFqbGVsal9hTF96eDNjcWpYc3BwU19LZ1ZsQWxxZEExU1hrcGhuSkRCMkthSUFFejYyV3BxanpjV2NGWlFTY2ZMU0ZBQVNNZDRSelhZMWtUeXc?oc=5",
     "publisher": "Mongabay",
     "feed_occurrences": 6,
     "feed_count": 6,
     "description_excerpt": " Climate change amplified most extreme weather events studied in 2026    Mongabay "
-   },
-   {
-    "title": "2027 Unpacked: American Entrepreneurship in an Era of Rapid Transformation",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWlNyNk9kYXJMdVlRMXg4Vk9nV0IyV0VZNDlxWUtzSmJzbklnX1M5QnA4bVhCSldnSHQ2QjNnajFKLUlfaXZUalAxdUNNbk9pRjVzcGJfX0xXSE1iX2NCdDBWbkY2eEk2R1hrVjdLSGc4Wl9JaUxfTVVjNjl1LVVmb09YSlhSZzAxNUFvTTZnQ25uTzR6Z2ZzdEFIUElUODY0YkFHb1pBUmVPb3NU?oc=5",
-    "publisher": "Small Business & Entrepreneurship Council",
-    "feed_occurrences": 6,
-    "feed_count": 6,
-    "description_excerpt": " 2027 Unpacked: American Entrepreneurship in an Era of Rapid Transformation    Small Business & Entrepreneurship Council "
    },
    {
     "title": "Ebola: Africa CDC registers 14,032 cases, 3,972 recoveries across affected countries",
@@ -798,20 +788,20 @@
     "description_excerpt": " Ebola: Africa CDC registers 14,032 cases, 3,972 recoveries across affected countries    The Nation Newspaper "
    },
    {
-    "title": "Spanish king nominates conservative Feijoo for premiership bid",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHNGZWtmZTlBNDlLSmwxclIyZ2xva3pYWlJ6cjlBRzhjdUZqQWJTLXhYNDd4cnU5c3NoSWgzMW4xSFZuZVg0YWlYUDdCWGxFY3MyY2F1VHhIMlU0LS1iSXlsTktyZWlHclB0OEhiTjZsUmpXNUxtMEJFNmdvYS1zbHZlYzVIVW5TZ2laU2dUc1BXdXFVWHZNMFZlb1RsY0lvc2lTUXY1cw?oc=5",
-    "publisher": "The Straits Times",
+    "title": "Global push to stop deadly diseases at the border",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3psLXY2MzZtY05md1F5NjNWRHVLYXVBakhTWnIwZGtJeFBaVFFzWTFDVldJN2pvMldHMGRvVkxqbWF2ekFTcWtaR25CWm1uRVVRT3VVT29PZklyUzJyMmczb1Y4UmdpRmVZRUpRZkRGeTd4bnV5VmxLUTh2MnFHSw?oc=5",
+    "publisher": "inkl",
     "feed_occurrences": 6,
     "feed_count": 5,
-    "description_excerpt": " Spanish king nominates conservative Feijoo for premiership bid    The Straits Times "
+    "description_excerpt": " Global push to stop deadly diseases at the border    inkl "
    },
    {
-    "title": "Netanyahu won’t vacate state-owned apartment after losing Israeli election",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGtqMWxWb011amU4STVGRlRZMHVidnVmb0V5ZXhxRE11eVVIRHNodTZHejM1RHRZajFUMkNCSFIyODFPZjh2UjF0ajRaTE0tV0NHMFAyb2RvSmxRTzlrMURRZVFSdjMyRHJ3UjRHdEtQTkpDcjhSY3FSelVjWEsxeVoySTI1YUpVdFlDOG81bXV2Tzg2a2NGSVF3dXFBb21xUjdKRExBZU1qNXRoRnNKUTl0Zk9UVUZUNlBMYi1jSQ?oc=5",
-    "publisher": "The Washington Post",
+    "title": "Spanish king nominates conservative Feijoo for premiership bid",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaG9FZlhkY2ZWQU8wZ3R3RHRyZ3RmMnpJa3cwd1hDaWVNQ2lRUkZRc2Uwc085TE5ZYXBQQ0J5a3h2TWxSVmdydDFKSnhMMWZKOGdnczAtZi04TzVzWUZybkJPZ0FWLUdkNFlGLVNzazh5WHZaSkNnYWFERmFCdHphWXdSNlBWQVV6aGl5cDlPRl85TEtfSFhKSA?oc=5",
+    "publisher": "The Mighty 790 KFGO",
     "feed_occurrences": 5,
     "feed_count": 5,
-    "description_excerpt": " Netanyahu won’t vacate state-owned apartment after losing Israeli election    The Washington Post "
+    "description_excerpt": " Spanish king nominates conservative Feijoo for premiership bid    The Mighty 790 KFGO "
    },
    {
     "title": "New Latvian government approved by parliament / Article",
@@ -838,20 +828,20 @@
     "description_excerpt": " The new cabinet was read out in Parliament: The vote of confidence process begins.    Bugün Kıbrıs "
    },
    {
+    "title": "Feijóo backs coalition with Vox – Confidence vote in Spanish Parliament on January 13",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUkZEc2ttWnMzMHB0SGZOV3FwZzFIMUxJLXY0Qk5obmpqYmZRUFlLdFFrRm9VZnJHT0l4UE5FejVvR0IzekJEWVdqWmJTbDlRalNoYjl4emZKUHdJVGo5RmU1SnY1aXlYZDl5UThyMUwzSUh5d3RjREp5NlhjNHBVUnJ1TDRpWWtfWFFQenRFdWgyekN4bkk2dTRDTzBPUUEwUXVhcG1ETVc2Wkk?oc=5",
+    "publisher": "Ink.com",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " Feijóo backs coalition with Vox – Confidence vote in Spanish Parliament on January 13    Ink.com "
+   },
+   {
     "title": "Victoria’s Treaty: Do election pledges replace democratic deliberation? - ABC Religion & Ethics - ABC News & Headlines",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUnJxVlBlUEhUbW1nNl90czZ1NVUxdk9xQWViRWQ0cVNYanlQVWlFZmMtbkFFcHdycFRaN3VhRmRGdW5IdVNjOFJaUWFRd3Nkb2lEN3B2R180Zy1Wc1paZHBRUTNCVVhobHhXQXd4MHBqakJWQ0hpcHc3YWhMSm5yVWpNRkp1TDFqcjV3R1FUR0RTZDBSTlNpVUNramNfVFVfWDdPWF9QVWdRdw?oc=5",
     "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
     "feed_occurrences": 5,
     "feed_count": 5,
     "description_excerpt": " Victoria’s Treaty: Do election pledges replace democratic deliberation? - ABC Religion & Ethics    ABC News & Headlines – Australian Broadcasting Corporation "
-   },
-   {
-    "title": "A Flagbearer of Democratic Tolerance",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UVGJRcExSYWs3T2l2R1B2S1RGaXpJcVFZVzZBQWEtT2w0emg2SzgxZ1h3Rm9jWC1MOW95NEsteEFtYldSWFhzRm9Lbk1nc3UyWWc?oc=5",
-    "publisher": "Daily Sun",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " A Flagbearer of Democratic Tolerance    Daily Sun "
    },
    {
     "title": "German Social Democrats seek end to secret ballots in chancellor elections",
@@ -862,20 +852,20 @@
     "description_excerpt": " German Social Democrats seek end to secret ballots in chancellor elections    EU Today "
    },
    {
+    "title": "A Flagbearer of Democratic Tolerance",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UVGJRcExSYWs3T2l2R1B2S1RGaXpJcVFZVzZBQWEtT2w0emg2SzgxZ1h3Rm9jWC1MOW95NEsteEFtYldSWFhzRm9Lbk1nc3UyWWc?oc=5",
+    "publisher": "Daily Sun",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " A Flagbearer of Democratic Tolerance    Daily Sun "
+   },
+   {
     "title": "2026 at the ballot box: 6 key elections",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVV8yX2Q1Skh3UkNydXE1YmdSUlZlYzdCZUNqLUt5azFqLVktSzdxZnozNE9ZR0ZvSkpUaTRMZVBTa1lYS1JPSU1FTHNUbnZaOWNBVWloS2JNcHBrTFl2dklGRVBrZ2ZRSU1JdVVvSHY3aEx3VzFuWjNZcXlHM0RRTw?oc=5",
     "publisher": "Roya News English",
     "feed_occurrences": 5,
     "feed_count": 5,
     "description_excerpt": " 2026 at the ballot box: 6 key elections    Roya News English "
-   },
-   {
-    "title": "From homemaker to PM, from PM to history: Begum Khaleda Zia’s eventful political life",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1TaXlCaDBfRFZ0QXlZYjdOVVgyaW80ejFvQVBVU1hKckFfaHdnRlliSXdMNm80eGJnbUIyOUR6dXlxd3p5Z05MY3RB?oc=5",
-    "publisher": "Daily Observer",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " From homemaker to PM, from PM to history: Begum Khaleda Zia’s eventful political life    Daily Observer "
    },
    {
     "title": "Cabinet to remain in office",
@@ -886,12 +876,28 @@
     "description_excerpt": " Cabinet to remain in office    FBC News "
    },
    {
-    "title": "Spanish king asks conservative leader to form govt",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeVZKSE5rTHhDOWlqS3NrckNMLWdrcnYxeVNoVGExb0hoT2ZCTVB4ZG1oWGF5LVAtRVB5UmlQSkUzWS1Gc0JwcEJERG9YUGxFMk5HMDBGajVLelZGYjAxeEJkYU05MWRxcVR5R0NULVI0T0lKUHp0bWtxTW4zSlpwQTI0Tll4QW8?oc=5",
-    "publisher": "香港電台新聞網",
+    "title": "From homemaker to PM, from PM to history: Begum Khaleda Zia’s eventful political life",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1TaXlCaDBfRFZ0QXlZYjdOVVgyaW80ejFvQVBVU1hKckFfaHdnRlliSXdMNm80eGJnbUIyOUR6dXlxd3p5Z05MY3RB?oc=5",
+    "publisher": "Daily Observer",
     "feed_occurrences": 5,
     "feed_count": 5,
-    "description_excerpt": " Spanish king asks conservative leader to form govt    香港電台新聞網 "
+    "description_excerpt": " From homemaker to PM, from PM to history: Begum Khaleda Zia’s eventful political life    Daily Observer "
+   },
+   {
+    "title": "Strong institutions key to post-election stability",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUdaaUVaMXB3dzNRdXFSVjc2ME40Rjgwak5uVjl2R2ZJZHZoSnZJNlUzUExMbnRxTXpBajdfUGtUSThtS0Utd184dnRlMkR2OUFtNlpIQUUzTGNSMmZfTlljWnVLV3VjaFJlSEZqMld2TVlNZVNwVXpSYldrU1pLM2pCZktVV0x2c05j?oc=5",
+    "publisher": "FBC News",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " Strong institutions key to post-election stability    FBC News "
+   },
+   {
+    "title": "No budget, no deal? Four scenarios for the EU budget as Europe heads into election season",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4aWJmVGFnOUtBMTFLUkFPTE9RQzhsaTl4UDAxN2c4OTNXSHE2a1ZnUFhtVV9oa09MS1RuN2FHa2RuYURySEp0ZExkWTBLMWJqRTg0SmFhRVVlOGpFUzdYNUZvOFZDSjBfblh3bzRCblBCRlU?oc=5",
+    "publisher": "AOL.ca",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " No budget, no deal? Four scenarios for the EU budget as Europe heads into election season    AOL.ca "
    },
    {
     "title": "Anwar ends GE16 uncertainty, gives government a year to deliver",
@@ -904,152 +910,151 @@
   ],
   "country_label_concentration": {
    "largest_label": "Cuba",
-   "largest_label_articles": 159,
-   "share_of_country_labelled_articles": 0.25
+   "largest_label_articles": 147,
+   "share_of_country_labelled_articles": 0.275
   },
   "note": "High concentration or unmapped examples require manual inspection; no automatic suppression, no inferred geolocation."
  },
  "publisher_network_contributions": {
-  "unique_direct_urls_not_in_google_sample": 300,
-  "unique_google_urls_not_in_direct_sample": 648,
+  "unique_direct_urls_not_in_google_sample": 209,
+  "unique_google_urls_not_in_direct_sample": 639,
   "urls_found_in_both_channels": 0,
   "warning": "URL comparisons underestimate syndication and Google News links often differ from publisher URLs; counts are not verified distinct real-world events",
   "direct_feed_unique_url_contributions": {
-   "AllAfrica West Africa": 30,
-   "AllAfrica East Africa": 28,
-   "AllAfrica Southern Africa": 27,
-   "Al Jazeera": 23,
-   "France24": 22,
+   "France24": 21,
+   "Al Jazeera": 21,
    "The Guardian World": 21,
-   "France24 ES": 19,
-   "France24 FR": 19,
-   "AllAfrica Central Africa": 16,
-   "Mongabay Global": 13,
-   "BBC World": 13,
-   "ABC Australia": 11,
-   "BBC Latin America": 10,
-   "The Diplomat": 10,
-   "RNZ National": 10,
+   "France24 FR": 21,
+   "France24 ES": 20,
+   "The Diplomat": 13,
+   "ABC Australia": 12,
+   "Mongabay Global": 11,
+   "BBC World": 11,
    "NPR World": 9,
+   "RNZ National": 9,
    "DW World": 7,
    "BBC Brasil": 7,
+   "BBC Latin America": 7,
    "The Guardian Environment": 5,
    "The Conversation France": 4,
-   "UN News": 3,
-   "RNZ World": 3,
    "The Conversation España": 3,
    "BBC Africa": 3,
    "The Conversation Brasil": 2,
+   "RNZ World": 2,
    "NASA News": 2,
-   "RNZ Pacific": 2,
+   "BBC Business": 2,
+   "Global Voices English": 1,
+   "Guardian Africa": 1,
+   "RNZ Pacific": 1,
    "BBC Asia": 1,
-   "Inter Press Service Headlines": 1,
-   "Global Voices English": 1
+   "The Conversation Indonesia": 1,
+   "BBC Europe": 1,
+   "Global Voices Spanish": 1
   }
  },
  "coverage_overview": {
-  "country_labelled_articles": 635,
-  "country_labels_count": 89,
+  "country_labelled_articles": 535,
+  "country_labels_count": 80,
   "top_country_subjects": {
-   "Cuba": 159,
-   "Vietnam": 100,
-   "Nigeria": 39,
+   "Cuba": 147,
+   "Vietnam": 84,
    "India": 28,
+   "China": 19,
+   "Nigeria": 17,
+   "Spain": 16,
    "Ukraine": 16,
-   "Spain": 15,
-   "South Africa": 14,
-   "Rwanda": 13,
-   "China": 13,
-   "Malawi": 12,
-   "Tanzania": 11,
-   "Brazil": 10,
-   "France": 9,
+   "Brazil": 11,
+   "Israel": 9,
    "Chile": 8,
+   "Venezuela": 8,
    "Russia": 7,
-   "Argentina": 7,
-   "Israel": 7,
-   "Colombia": 6,
+   "France": 7,
+   "Argentina": 6,
+   "Mexico": 6,
+   "Canada": 6,
    "Bangladesh": 6,
-   "Poland": 5,
-   "Malaysia": 5,
-   "Venezuela": 5,
+   "Yemen": 5,
+   "New Zealand": 5,
    "Australia": 5,
-   "Peru": 5,
-   "Mexico": 5,
+   "Malaysia": 5,
+   "Singapore": 5,
    "Pakistan": 5,
-   "New Zealand": 4,
-   "Puerto Rico": 4,
-   "Ethiopia": 4,
-   "Ghana": 4
+   "Poland": 4,
+   "Colombia": 4,
+   "United States": 4,
+   "Iran": 4,
+   "Somalia": 4,
+   "Uganda": 4,
+   "Mongolia": 3
   },
-  "distinct_geographic_signal_centers": 273,
+  "distinct_geographic_signal_centers": 256,
   "warning": "Articles matched to cities/regions are not included in country-labelled counts; lack of mapped articles does not mean no news occurred"
  },
  "source_editions": {
   "US": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 135
+   "mapped_pre_dedupe": 142
   },
   "GB": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 122
+   "mapped_pre_dedupe": 123
   },
   "IN": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 128
+   "mapped_pre_dedupe": 134
   },
   "AU": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 125
+   "mapped_pre_dedupe": 127
   },
   "ZA": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 135
+   "mapped_pre_dedupe": 134
   },
   "NG": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 123
+   "mapped_pre_dedupe": 125
   },
   "PH": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 136
+   "mapped_pre_dedupe": 139
   },
   "CA": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 129
+   "mapped_pre_dedupe": 126
   },
   "BR": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 102
+   "mapped_pre_dedupe": 96
   },
   "MX": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 246
+   "mapped_pre_dedupe": 226
   },
   "KE": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 132
+   "mapped_pre_dedupe": 138
   }
  },
- "duplicates_removed": 906,
+ "duplicates_removed": 895,
  "gazetteer_entries": 1204,
  "contextual_alias_groups": 16,
  "global_gazetteer": {
   "available": true,
   "reason": "GeoNames cities15000 loaded",
-  "cities_loaded": 37269,
-  "candidate_names": 12682,
+  "cities_loaded": 37272,
+  "candidate_names": 12683,
   "ambiguous_names": 1428,
   "downloaded": true
  },
@@ -1060,33 +1065,33 @@
   "retention_days": 90,
   "observations": [
    {
-    "at": "2026-12-29T23:42:38+00:00",
-    "mapped_articles": 938,
-    "geographic_signals": 438,
-    "feeds_ok": 170,
+    "at": "2026-12-30T03:46:19+00:00",
+    "mapped_articles": 837,
+    "geographic_signals": 417,
+    "feeds_ok": 164,
     "feeds_attempted": 173,
-    "rejected_matching_occurrences": 4,
+    "rejected_matching_occurrences": 10,
     "ambiguous_mapped_signal_count": 0
    }
   ],
   "latest": {
-   "at": "2026-12-29T23:42:38+00:00",
-   "mapped_articles": 938,
-   "geographic_signals": 438,
-   "feeds_ok": 170,
+   "at": "2026-12-30T03:46:19+00:00",
+   "mapped_articles": 837,
+   "geographic_signals": 417,
+   "feeds_ok": 164,
    "feeds_attempted": 173,
-   "rejected_matching_occurrences": 4,
+   "rejected_matching_occurrences": 10,
    "ambiguous_mapped_signal_count": 0
   },
   "recent_change": {
-   "baseline_at": "2026-12-29T23:42:38+00:00",
+   "baseline_at": "2026-12-30T03:46:19+00:00",
    "geographic_signals_delta": 0,
    "rejected_occurrences_delta": 0,
    "feed_successes_delta": 0
   },
   "rejected_place_labels_in_examples": {
-   "Forest": 3,
-   "Union": 1
+   "Union": 9,
+   "Forest": 1
   },
   "ambiguous_mapped_review": [],
   "limitations": [
