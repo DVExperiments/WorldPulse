@@ -1,14 +1,14 @@
 {
  "schema": 1,
  "release": "v2.4D.19.2",
- "updated_at": "2026-12-31T14:55:50.322298+00:00",
+ "updated_at": "2026-12-31T21:25:25.553989+00:00",
  "mode": "observation_and_offline_drills",
  "feed_outcomes": {
   "aggregator": {
    "total": 121,
-   "successful_nonempty": 113,
+   "successful_nonempty": 112,
    "successful_empty": 8,
-   "transport_failure": 0,
+   "transport_failure": 1,
    "unknown_item_count": 0,
    "unknown_status": 0,
    "empty_samples": [
@@ -21,7 +21,12 @@
     "google/environment/NG",
     "google/environment/CA"
    ],
-   "failure_samples": []
+   "failure_samples": [
+    {
+     "source": "google/economy/ZA",
+     "error": ""
+    }
+   ]
   },
   "publisher": {
    "total": 52,
@@ -97,7 +102,7 @@
     "google_successful_empty": 0
    }
   ],
-  "frozen_snapshot_fingerprint": "84db696d8aabb644cc9906bd94de31a848cd4b4fe509336ee669c31f675608df",
+  "frozen_snapshot_fingerprint": "b020f8ad9214276c662957e2ab298452047520e2d7f5c05a7c7e80bfbd4a6a3f",
   "note": "Synthetic in-memory scenarios confirm gate decisions and snapshot immutability; they do not simulate network fetches, GitHub commits, or guarantee future source availability."
  },
  "limits": [
