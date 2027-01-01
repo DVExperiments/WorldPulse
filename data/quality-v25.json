@@ -1,36 +1,42 @@
 {
  "schema": 1,
  "release": "v2.5.0",
- "generated_at": "2026-12-31T21:25:25.553989+00:00",
+ "generated_at": "2027-01-01T02:12:06.533752+00:00",
  "mode": "observational_non_mutating",
- "source_rows": 1736,
- "displayed_articles": 846,
- "signal_groups": 442,
+ "source_rows": 1735,
+ "displayed_articles": 827,
+ "signal_groups": 435,
  "mapped_location_names": 270,
  "feeds_total": 173,
  "feeds_failed_by_kind": {
-  "aggregator": 1,
-  "publisher": 2
+  "publisher": 3
  },
  "feeds_successful_empty_by_kind": {
   "aggregator": 8
  },
  "geo_match_basis": {
-  "description": 443,
-  "headline": 1231,
-  "d4_explicit_country": 17,
-  "description-curated": 7,
-  "description-normalized": 4,
-  "title-normalized": 17,
-  "headline-expanded": 2,
-  "headline-reviewed-correction": 5,
+  "description": 489,
+  "headline": 1189,
+  "d4_explicit_country": 12,
+  "description-curated": 10,
+  "description-normalized": 5,
+  "title-normalized": 16,
+  "headline-reviewed-correction": 4,
   "description-expanded": 1,
   "headline-curated": 5,
   "headline-multilingual": 2,
   "description-multilingual": 2
  },
- "unmapped_sample_rows": 1714,
+ "unmapped_sample_rows": 1783,
  "publisher_concentration_hotspots": [
+  {
+   "location": "Bozeman",
+   "matched_rows": 10,
+   "leading_publisher": "Bozeman Daily Chronicle",
+   "leading_rows": 10,
+   "publisher_concentration_pct": 100.0,
+   "distinct_publishers": 1
+  },
   {
    "location": "Charlotte",
    "matched_rows": 9,
@@ -41,16 +47,24 @@
   },
   {
    "location": "Hai Phong",
-   "matched_rows": 8,
+   "matched_rows": 9,
    "leading_publisher": "Vietnam.vn",
-   "leading_rows": 8,
+   "leading_rows": 9,
    "publisher_concentration_pct": 100.0,
    "distinct_publishers": 1
   },
   {
-   "location": "Tokyo",
+   "location": "Seoul",
+   "matched_rows": 9,
+   "leading_publisher": "Seoul Economic Daily",
+   "leading_rows": 9,
+   "publisher_concentration_pct": 100.0,
+   "distinct_publishers": 1
+  },
+  {
+   "location": "Ho Chi Minh City",
    "matched_rows": 8,
-   "leading_publisher": "Audacy",
+   "leading_publisher": "Vietnam.vn",
    "leading_rows": 8,
    "publisher_concentration_pct": 100.0,
    "distinct_publishers": 1
@@ -65,27 +79,11 @@
   },
   {
    "location": "Vietnam",
-   "matched_rows": 181,
+   "matched_rows": 201,
    "leading_publisher": "Vietnam.vn",
-   "leading_rows": 173,
-   "publisher_concentration_pct": 95.6,
+   "leading_rows": 193,
+   "publisher_concentration_pct": 96.0,
    "distinct_publishers": 3
-  },
-  {
-   "location": "Uganda",
-   "matched_rows": 16,
-   "leading_publisher": "AllAfrica East Africa",
-   "leading_rows": 15,
-   "publisher_concentration_pct": 93.8,
-   "distinct_publishers": 2
-  },
-  {
-   "location": "Rwanda",
-   "matched_rows": 11,
-   "leading_publisher": "AllAfrica Central Africa",
-   "leading_rows": 10,
-   "publisher_concentration_pct": 90.9,
-   "distinct_publishers": 2
   },
   {
    "location": "Kaduna",
@@ -93,6 +91,30 @@
    "leading_publisher": "LEADERSHIP Newspapers",
    "leading_rows": 8,
    "publisher_concentration_pct": 88.9,
+   "distinct_publishers": 2
+  },
+  {
+   "location": "Uganda",
+   "matched_rows": 17,
+   "leading_publisher": "AllAfrica East Africa",
+   "leading_rows": 15,
+   "publisher_concentration_pct": 88.2,
+   "distinct_publishers": 2
+  },
+  {
+   "location": "Rwanda",
+   "matched_rows": 8,
+   "leading_publisher": "AllAfrica Central Africa",
+   "leading_rows": 7,
+   "publisher_concentration_pct": 87.5,
+   "distinct_publishers": 2
+  },
+  {
+   "location": "Hanoi",
+   "matched_rows": 21,
+   "leading_publisher": "Vietnam.vn",
+   "leading_rows": 16,
+   "publisher_concentration_pct": 76.2,
    "distinct_publishers": 2
   },
   {
@@ -104,14 +126,6 @@
    "distinct_publishers": 2
   },
   {
-   "location": "Hanoi",
-   "matched_rows": 17,
-   "leading_publisher": "Vietnam.vn",
-   "leading_rows": 12,
-   "publisher_concentration_pct": 70.6,
-   "distinct_publishers": 2
-  },
-  {
    "location": "Egypt",
    "matched_rows": 13,
    "leading_publisher": "Sada Elbalad English",
@@ -120,44 +134,60 @@
    "distinct_publishers": 2
   },
   {
-   "location": "Seoul",
-   "matched_rows": 11,
-   "leading_publisher": "Seoul Economic Daily",
-   "leading_rows": 7,
-   "publisher_concentration_pct": 63.6,
+   "location": "New York",
+   "matched_rows": 15,
+   "leading_publisher": "New York Post",
+   "leading_rows": 10,
+   "publisher_concentration_pct": 66.7,
    "distinct_publishers": 2
   },
   {
-   "location": "New York",
-   "matched_rows": 8,
-   "leading_publisher": "New York Post",
-   "leading_rows": 5,
-   "publisher_concentration_pct": 62.5,
-   "distinct_publishers": 3
+   "location": "Poland",
+   "matched_rows": 14,
+   "leading_publisher": "CEO Magazyn",
+   "leading_rows": 9,
+   "publisher_concentration_pct": 64.3,
+   "distinct_publishers": 2
   },
   {
-   "location": "Poland",
+   "location": "Los Angeles",
    "matched_rows": 13,
-   "leading_publisher": "CEO Magazyn",
+   "leading_publisher": "Los Angeles Times",
    "leading_rows": 8,
    "publisher_concentration_pct": 61.5,
    "distinct_publishers": 2
   },
   {
-   "location": "New Zealand",
-   "matched_rows": 10,
-   "leading_publisher": "RNZ National",
-   "leading_rows": 6,
-   "publisher_concentration_pct": 60.0,
-   "distinct_publishers": 3
+   "location": "Sabha",
+   "matched_rows": 9,
+   "leading_publisher": "India Today",
+   "leading_rows": 5,
+   "publisher_concentration_pct": 55.6,
+   "distinct_publishers": 2
   },
   {
-   "location": "England",
+   "location": "Somalia",
+   "matched_rows": 9,
+   "leading_publisher": "Hiiraan Online",
+   "leading_rows": 5,
+   "publisher_concentration_pct": 55.6,
+   "distinct_publishers": 2
+  },
+  {
+   "location": "Bulgaria",
    "matched_rows": 10,
-   "leading_publisher": "The Guardian",
+   "leading_publisher": "France 24",
    "leading_rows": 5,
    "publisher_concentration_pct": 50.0,
-   "distinct_publishers": 4
+   "distinct_publishers": 2
+  },
+  {
+   "location": "Gaza",
+   "matched_rows": 10,
+   "leading_publisher": "The Straits Times",
+   "leading_rows": 5,
+   "publisher_concentration_pct": 50.0,
+   "distinct_publishers": 5
   },
   {
    "location": "Saudi Arabia",
@@ -168,28 +198,36 @@
    "distinct_publishers": 2
   },
   {
-   "location": "Gaza",
-   "matched_rows": 11,
-   "leading_publisher": "The Straits Times",
-   "leading_rows": 5,
-   "publisher_concentration_pct": 45.5,
-   "distinct_publishers": 6
+   "location": "South Korea",
+   "matched_rows": 8,
+   "leading_publisher": "Chosunbiz",
+   "leading_rows": 4,
+   "publisher_concentration_pct": 50.0,
+   "distinct_publishers": 2
   },
   {
-   "location": "Spring",
-   "matched_rows": 11,
-   "leading_publisher": "The Eastern Herald",
-   "leading_rows": 5,
-   "publisher_concentration_pct": 45.5,
-   "distinct_publishers": 3
+   "location": "Bangladesh",
+   "matched_rows": 27,
+   "leading_publisher": "Bangladesh Sangbad Sangstha (BSS)",
+   "leading_rows": 13,
+   "publisher_concentration_pct": 48.1,
+   "distinct_publishers": 4
   },
   {
    "location": "South Africa",
-   "matched_rows": 26,
+   "matched_rows": 24,
    "leading_publisher": "AllAfrica Southern Africa",
    "leading_rows": 11,
-   "publisher_concentration_pct": 42.3,
-   "distinct_publishers": 5
+   "publisher_concentration_pct": 45.8,
+   "distinct_publishers": 6
+  },
+  {
+   "location": "Nepal",
+   "matched_rows": 21,
+   "leading_publisher": "The Rising Nepal",
+   "leading_rows": 9,
+   "publisher_concentration_pct": 42.9,
+   "distinct_publishers": 6
   },
   {
    "location": "Bangsamoro",
@@ -198,14 +236,6 @@
    "leading_rows": 5,
    "publisher_concentration_pct": 41.7,
    "distinct_publishers": 4
-  },
-  {
-   "location": "Bulgaria",
-   "matched_rows": 12,
-   "leading_publisher": "France 24",
-   "leading_rows": 5,
-   "publisher_concentration_pct": 41.7,
-   "distinct_publishers": 3
   },
   {
    "location": "Lagos",
@@ -217,81 +247,49 @@
   },
   {
    "location": "Nigeria",
-   "matched_rows": 57,
+   "matched_rows": 52,
    "leading_publisher": "AllAfrica West Africa",
-   "leading_rows": 22,
-   "publisher_concentration_pct": 38.6,
+   "leading_rows": 20,
+   "publisher_concentration_pct": 38.5,
    "distinct_publishers": 10
   },
   {
-   "location": "Bangladesh",
-   "matched_rows": 34,
-   "leading_publisher": "Bangladesh Sangbad Sangstha (BSS)",
-   "leading_rows": 13,
-   "publisher_concentration_pct": 38.2,
-   "distinct_publishers": 6
+   "location": "England",
+   "matched_rows": 13,
+   "leading_publisher": "The Guardian",
+   "leading_rows": 5,
+   "publisher_concentration_pct": 38.5,
+   "distinct_publishers": 5
   },
   {
-   "location": "Moscow",
-   "matched_rows": 14,
-   "leading_publisher": "DW.com",
+   "location": "Jammu",
+   "matched_rows": 13,
+   "leading_publisher": "Jammu Links News",
    "leading_rows": 5,
-   "publisher_concentration_pct": 35.7,
+   "publisher_concentration_pct": 38.5,
    "distinct_publishers": 3
-  },
-  {
-   "location": "Sabha",
-   "matched_rows": 14,
-   "leading_publisher": "https://www.newsage.in/",
-   "leading_rows": 5,
-   "publisher_concentration_pct": 35.7,
-   "distinct_publishers": 3
-  },
-  {
-   "location": "Sydney",
-   "matched_rows": 14,
-   "leading_publisher": "SMH.com.au",
-   "leading_rows": 5,
-   "publisher_concentration_pct": 35.7,
-   "distinct_publishers": 6
-  },
-  {
-   "location": "Kashmir",
-   "matched_rows": 26,
-   "leading_publisher": "Kashmir News Observer",
-   "leading_rows": 9,
-   "publisher_concentration_pct": 34.6,
-   "distinct_publishers": 12
-  },
-  {
-   "location": "Nepal",
-   "matched_rows": 18,
-   "leading_publisher": "The Rising Nepal",
-   "leading_rows": 6,
-   "publisher_concentration_pct": 33.3,
-   "distinct_publishers": 6
   }
  ],
  "top_mapped_publishers": [
   {
    "publisher": "Vietnam.vn",
-   "matched_rows": 212,
-   "mapped_locations": 16
+   "matched_rows": 245,
+   "mapped_locations": 19
   },
   {
    "publisher": "The Guardian World",
-   "matched_rows": 32,
-   "mapped_locations": 23
+   "matched_rows": 29,
+   "mapped_locations": 22
   },
   {
    "publisher": "AllAfrica East Africa",
-   "matched_rows": 28,
+   "matched_rows": 27,
    "mapped_locations": 8
   },
   {
    "publisher": "AllAfrica West Africa",
-   "matched_rows": 27,
-   "mapped_locations": 4
+   "matched_rows": 26,
+   "mapped_locations": 5
   },
   {
    "publisher": "AllAfrica Southern Africa",
@@ -299,14 +297,24 @@
    "mapped_locations": 5
   },
   {
+   "publisher": "The Times of India",
+   "matched_rows": 24,
+   "mapped_locations": 2
+  },
+  {
+   "publisher": "Al Jazeera",
+   "matched_rows": 24,
+   "mapped_locations": 15
+  },
+  {
    "publisher": "France24",
    "matched_rows": 21,
    "mapped_locations": 15
   },
   {
-   "publisher": "Al Jazeera",
-   "matched_rows": 19,
-   "mapped_locations": 16
+   "publisher": "New York Post",
+   "matched_rows": 17,
+   "mapped_locations": 3
   },
   {
    "publisher": "LEADERSHIP Newspapers",
@@ -314,39 +322,34 @@
    "mapped_locations": 3
   },
   {
+   "publisher": "BBC World",
+   "matched_rows": 16,
+   "mapped_locations": 14
+  },
+  {
    "publisher": "ReliefWeb Updates",
    "matched_rows": 16,
    "mapped_locations": 11
   },
   {
-   "publisher": "AllAfrica Central Africa",
-   "matched_rows": 16,
-   "mapped_locations": 5
-  },
-  {
    "publisher": "Facebook",
-   "matched_rows": 15,
-   "mapped_locations": 4
-  },
-  {
-   "publisher": "The Times of India",
-   "matched_rows": 15,
-   "mapped_locations": 2
-  },
-  {
-   "publisher": "RNZ National",
-   "matched_rows": 15,
-   "mapped_locations": 8
-  },
-  {
-   "publisher": "ABC News - Breaking News, Latest News and Videos",
    "matched_rows": 14,
    "mapped_locations": 3
   },
   {
-   "publisher": "BBC World",
+   "publisher": "Bozeman Daily Chronicle",
    "matched_rows": 14,
-   "mapped_locations": 12
+   "mapped_locations": 2
+  },
+  {
+   "publisher": "France24 FR",
+   "matched_rows": 14,
+   "mapped_locations": 9
+  },
+  {
+   "publisher": "France 24",
+   "matched_rows": 13,
+   "mapped_locations": 3
   },
   {
    "publisher": "Bangladesh Sangbad Sangstha (BSS)",
@@ -354,47 +357,42 @@
    "mapped_locations": 1
   },
   {
-   "publisher": "ABC Australia",
+   "publisher": "AllAfrica Central Africa",
    "matched_rows": 13,
-   "mapped_locations": 11
-  },
-  {
-   "publisher": "France24 FR",
-   "matched_rows": 13,
-   "mapped_locations": 8
-  },
-  {
-   "publisher": "DW.com",
-   "matched_rows": 12,
-   "mapped_locations": 3
+   "mapped_locations": 5
   },
   {
    "publisher": "CEO Magazyn",
    "matched_rows": 11,
-   "mapped_locations": 3
+   "mapped_locations": 2
   },
   {
-   "publisher": "Philippine News Agency",
+   "publisher": "Mongabay",
    "matched_rows": 10,
    "mapped_locations": 2
   },
   {
-   "publisher": "New York Post",
+   "publisher": "Dailyhunt",
    "matched_rows": 10,
    "mapped_locations": 2
   },
   {
-   "publisher": "France24 ES",
+   "publisher": "The Business Journals",
    "matched_rows": 10,
-   "mapped_locations": 6
+   "mapped_locations": 2
   },
   {
-   "publisher": "The Diplomat",
+   "publisher": "RNZ National",
    "matched_rows": 10,
    "mapped_locations": 7
   },
   {
-   "publisher": "The Jerusalem Post",
+   "publisher": "Mongabay Global",
+   "matched_rows": 10,
+   "mapped_locations": 9
+  },
+  {
+   "publisher": "International Business Times",
    "matched_rows": 9,
    "mapped_locations": 2
   }
