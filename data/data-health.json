@@ -1,48 +1,49 @@
 {
  "schema": 1,
- "updated_at": "2027-01-01T02:12:06.533752+00:00",
+ "updated_at": "2027-01-01T09:50:45.232227+00:00",
  "feeds_total": 173,
- "feeds_ok": 170,
+ "feeds_ok": 169,
  "feeds_failed": [
   "direct/RNZ World",
   "direct/CBC World",
+  "direct/UN News",
   "direct/DW Español"
  ],
  "google_feeds_by_region": {
   "US": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 136
+   "mapped_pre_dedupe": 141
   },
   "GB": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 110
+   "mapped_pre_dedupe": 112
   },
   "IN": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 134
+   "mapped_pre_dedupe": 139
   },
   "AU": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 104
+   "mapped_pre_dedupe": 103
   },
   "ZA": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 138
+   "mapped_pre_dedupe": 139
   },
   "NG": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 109
+   "mapped_pre_dedupe": 111
   },
   "PH": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 140
+   "mapped_pre_dedupe": 141
   },
   "CA": {
    "total": 11,
@@ -57,91 +58,123 @@
   "MX": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 217
+   "mapped_pre_dedupe": 219
   },
   "KE": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 143
+   "mapped_pre_dedupe": 146
   }
  },
  "mapped_articles_by_category": {
   "education": 104,
-  "conflict": 84,
-  "health": 83,
-  "community": 254,
-  "science": 59,
-  "hazards": 23,
-  "politics": 78,
-  "economy": 80,
-  "environment": 36,
-  "society": 40,
-  "rights": 15
+  "conflict": 77,
+  "health": 76,
+  "economy": 89,
+  "hazards": 24,
+  "science": 45,
+  "community": 229,
+  "politics": 75,
+  "society": 45,
+  "environment": 41,
+  "rights": 12
  },
  "mapped_articles_by_location_precision": {
-  "country": 535,
-  "place": 311,
-  "region": 10
+  "country": 501,
+  "place": 308,
+  "region": 8
  },
  "location_evidence_counts": {
-  "description": 167,
-  "headline": 689
+  "description": 144,
+  "headline": 673
  },
  "geographic_quadrants": {
-  "NE": 454,
-  "NW": 221,
-  "SE": 88,
-  "SW": 93
+  "NE": 436,
+  "NW": 219,
+  "SW": 99,
+  "SE": 63
  },
- "geo_signal_count": 435,
- "mapped_total": 856,
+ "geo_signal_count": 425,
+ "mapped_total": 817,
  "geo_match_rate_note": "Do not divide mapped records by total fetched: repeat entries, missing timestamps and expired items distort the rate.",
- "unmapped_sample_count": 1783,
- "unmapped_distinct_titles": 802,
+ "unmapped_sample_count": 1714,
+ "unmapped_distinct_titles": 746,
  "unmapped_by_feed": {
-  "Google News MX": 223,
-  "Google News US": 193,
-  "Google News PH": 192,
-  "Google News KE": 189,
-  "Google News ZA": 175,
-  "Google News IN": 172,
+  "Google News MX": 206,
+  "Google News ZA": 172,
+  "Google News PH": 171,
+  "Google News US": 167,
+  "Google News KE": 166,
+  "Google News IN": 156,
   "Google News BR": 132,
-  "Google News AU": 98,
-  "Google News CA": 97,
-  "Google News NG": 94,
-  "Google News GB": 92,
-  "ABC Australia": 16,
-  "RNZ National": 12,
+  "Google News NG": 114,
+  "Google News GB": 108,
+  "Google News AU": 108,
+  "Google News CA": 107,
+  "ABC Australia": 14,
+  "RNZ National": 13,
   "France24 ES": 12,
-  "France24 FR": 10,
   "BBC Brasil": 10,
-  "The Guardian World": 8,
-  "BBC Science": 7
+  "France24 FR": 9,
+  "BBC Science": 7,
+  "BBC Business": 7
  },
  "unmapped_examples": [
   {
-   "title": "YEAR-ENDER 2026: What must change in the education sector in 2027? Experts highlight key priorities",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY3NPTFhCT2tFMVM2QkJWTVpKTG1Da2JEcmhfUVNtaHBoblZ5YUI1N2J5NjRTcnNYQ01ULVRYZkRUYWM3QzFkcHJuNVN0U2prRmI1T2tXQXNRTERGZHRlTE1SZjJ5WnJjUjNNMjBHZmN2aDNLZ0MyaVJ4eC1TaERMbExld2hRQ1NyQWZoc3ltX0lzY0VsZW82MEpCQmExRXEyR0FlbXJUTGJYQnktQUtDNE9Nc1lyV2dyZDRBYzVzQzZDLUIyYm43NWw0UENtVEs0ZWROYmVBTWdvNnR1VkZuSFFFenYzLTBkMzBzUlp5N2HSAfYBQVVfeXFMT2t0M2dkSVFFazFhWFp4M2hqQ2dadlZ6RVZIc3hIdkNkSEduTVoxT1BLbElBeF9vanlFLXpfR0U1Y2UxWk5jYWZoTTdSTEVya1VVWXZVODEyZXpYVk5UN0tzV05TNklyY0ZqLVBEVHJyY0xhLW42SlpuWlY4ZG1pUlBCWGs1LTJYUHZqMWhVNEg5dy14QWFYbEJHdnhvT2psNXR4T1R3clBmNVRoSlFlZEhVTk8xVTZnSjZvVWpLNmRLTXltT2VOcU84M0k5Wk8zUVB5TnVtMzdobWd5dkRRQmpFU0Y4Q0RZdDhFLUlSa19zRVBfanh3?oc=5",
-   "publisher": "Education Times",
+   "title": "Top 10 Best Cities in the World for General Health in 2026",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdndzWEVPNWZmZzlvYjhrdllKa3Uwcl9xbGJjRnlxbnNkWmlLWTQtRE4yZHNkems2b1NEQURDVGlLSnZSa3htMnd2cGoxanRHZXU0Q0RWdFItZ0Frd0NsNnY5V0trcUY1b2ptQ3dxRzgxM0RpZkNBU3d6dUdMYUpNMHhVZWhwT3RvdjhjR3luMFlqb00xZV9sWDFQakVzUQ?oc=5",
+   "publisher": "Aviation A2Z",
    "feed_occurrences": 9,
    "feed_count": 9,
-   "description_excerpt": " YEAR-ENDER 2026: What must change in the education sector in 2027? Experts highlight key priorities    Education Times "
+   "description_excerpt": " Top 10 Best Cities in the World for General Health in 2026    Aviation A2Z "
   },
   {
-   "title": "AI reshapes medicine, robotics and space research in landmark 2026",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95SmxuWWRNbm5uWE5ZQ3ZfR2ZJSDRjQnRwN0VpZ3hBaW0yS2t4WVVQZEhGLTVkUnF5U2gweHFMNWdrWGhRNFVxaUw4bDNVZm1vbHJGQmxmV2JmSkZzTXFwbtIBVkFVX3lxTFA2b3dRMzlOeERyY2lNTUJiTlB3UkZHb2Z6WmgtaFd4a1V1bldaSVd3YmlocFBJaUdGZ2hLbm5xeENiMW5mYW41eVhla1RzdmlfbDRTc0Jn?oc=5",
-   "publisher": "Dunya News",
+   "title": "Businesses seek reforms, policy stability to revive trade, investment in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pYWxZR1IzTm15cW5ndmlTdVIyQmI5VDNQN1VpMEhKS1JlamtFMlF3TU80SXpaU0YyclV4WldvOWRRX21LNGZKekRrd0NpcF9QTEdN?oc=5",
+   "publisher": "Daily Sun",
    "feed_occurrences": 9,
    "feed_count": 9,
-   "description_excerpt": " AI reshapes medicine, robotics and space research in landmark 2026    Dunya News "
+   "description_excerpt": " Businesses seek reforms, policy stability to revive trade, investment in 2027    Daily Sun "
+  },
+  {
+   "title": "The US Economy Enters 2027 on Solid Footing But With New Risks",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQalAtX2k4Q2Rmb1F0RDNiZ252TmlsZU5RUlBEbEp2VHl0N0hGMGl3NEx4d3JEU1EwVXY4MFdUWFMxXzlmWC1HeEJaeVQ1ODBjTVg5NmlxWkZVdUJUbkw3aGlyZHF2emZaTElSaThrcC1DQ1B4VFZBY01ia3ExMGVmQVdXYlNQcTktc2JJenpzUUtMajdudGNYdUZ1QTRuUElqMFE3dlRzbHRUYjRMZm1yOGZFZjAwUXR1?oc=5",
+   "publisher": "Bloomberg",
+   "feed_occurrences": 8,
+   "feed_count": 8,
+   "description_excerpt": " The US Economy Enters 2027 on Solid Footing But With New Risks    Bloomberg "
   },
   {
    "title": "COVID Flu and RSV Surge Across US as Hospitals Face Pressure",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YUE01TDJ2RElkazZLQmxrRG5aVTFYRGgza1NyaG5Ib1p3OFdyUDhEWHJQdXN4OUNNMkN6cmFCT2ZaUktfZ240TS16MzFOX0wzMnNvR3Zad05EMlZrY3c?oc=5",
    "publisher": "cwibc.co.id",
-   "feed_occurrences": 7,
+   "feed_occurrences": 6,
    "feed_count": 5,
    "description_excerpt": " COVID Flu and RSV Surge Across US as Hospitals Face Pressure    cwibc.co.id "
+  },
+  {
+   "title": "What will happen politically in Essex in 2027?",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FT2l3YUhLOG1XTEN1OXFWZ0RzRWdfVkE4WmY3dGlQSXdqaVVnenFiYV9zODFackZPMjNlTUtiSTVSYmxzdFJVRVFjMnlNYmJPaTBGV2lPb0FUYXc?oc=5",
+   "publisher": "BBC",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " What will happen politically in Essex in 2027?    BBC "
+  },
+  {
+   "title": "From Oct. 7 survivors to a record number of women: 7 ways Knesset members stand out",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaEZjT3dZWnRWS0hBal9raWpJWnB0dU1KQWJOU3FTNHRKQ0FuOVRyTUJkQ3BadHhoXzMtZWdsRmVDb3RCZVNHZVlZcW5yNVNKXzVlT1MyYVlyN1V6ZTNGZ010anF5N2Z3TndiTzVFUllLb2E3bGVYUUJnY1hKdHdlelFDTVdmR2ZTeWdnMA?oc=5",
+   "publisher": "Jewish Telegraphic Agency",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " From Oct. 7 survivors to a record number of women: 7 ways Knesset members stand out    Jewish Telegraphic Agency "
+  },
+  {
+   "title": "Inside Netanyahu’s plan to bring down the Israeli government that just ousted him",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM1RVeGV3dnVXYXk0S01UNmdjR1VPSENDQVZVVzVzTW9QZWZFVk5iVHhicVhtZndnLXZucVlGOUJEOTd2V0ZYVFdqel9XZm5zWUVuTUlaN1dGMTYwZGk2bTVhNm1TNW9Zd1FNZ05rSVp1ZkFnWlBJcFF0R013SnNDaU1FLV9lX2Q0anVLZXJfLTk?oc=5",
+   "publisher": "CNN",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Inside Netanyahu’s plan to bring down the Israeli government that just ousted him    CNN "
   },
   {
    "title": "Turkish opposition leader calls for early elections in 2027",
@@ -160,20 +193,20 @@
    "description_excerpt": " Outgoing Sánchez pushes EU budget showdown into new year    EU Perspectives "
   },
   {
+   "title": "Evaluating PAS’s Call for Early Polls",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcmx6ampfeUFEYkYzTWNpbmg5RDdLMGhXY2p6SmRkMnMxRXhmdXZ6d1BRRW1TUXprb2pjb3NwSmo4c2h3a2h3dkJiT3lXQVM2YWlkU1BoTzFaa1FuQlRQcXJnSTd2TXA5MWZrVTJiUnhWRGRLN1FlczVxVHQ1bXpmTTFKZTM?oc=5",
+   "publisher": "Newswav",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Evaluating PAS’s Call for Early Polls    Newswav "
+  },
+  {
    "title": "French PM warns AI enables industrial-scale cyberattacks after parliament website hit",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNak91akpHMnJiaGw1eUVtbk0tQzdaYnJUWlZFMHlkeTAxdXlaX3NCR2JnN0JXVGQtZFpjQXUxVXBudXQxeTVaYjZXeDNXTGRjZmc1dmQtaUhieVpVZmlURlFTREtKU29JTjc2alN1WV9LWVNkYkRBSFZLbFdXYS1ncDlQUHZzeUZPQWZDQmZINmlpaC1hY3ZETWJVdGJzV1pPMDF1OXliS0x6NzF3cjEtMWxJZGNPMzFNMC0w?oc=5",
    "publisher": "Superpower Daily",
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " French PM warns AI enables industrial-scale cyberattacks after parliament website hit    Superpower Daily "
-  },
-  {
-   "title": "How Myanmar stripped the Muslim Rohingya of citizenship, one law at a time",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jVG5mR3NYc1RRQXR6WjNxNlVMamc1N0ZHTktjUjdmOVg0TkJfZlp2QmRYTTZwOTdhRkx5dEJEUTYycWxhaXp3Y25zMXFiSm5jNWk2NzI0M2w?oc=5",
-   "publisher": "TRT World",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " How Myanmar stripped the Muslim Rohingya of citizenship, one law at a time    TRT World "
   },
   {
    "title": "May 2027 be a year of fulfilling expectations and laying foundations for future",
@@ -184,52 +217,12 @@
    "description_excerpt": " May 2027 be a year of fulfilling expectations and laying foundations for future    Prothom Alo English "
   },
   {
-   "title": "PM MARAPE REVIEWS 2026 ECONOMIC PERFORMANCE, INFRASTRUCTURE AND 2027 ELECTION PREPARATIONS",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDA1M3NZRl9Vbnh6WUJmdU9zZURrYnlielJnYWJoNmtkdk1tNXhKUnhJbnJKbUs4MnNWWVpKb05qR3pPTVpMQ0tzVmo2ZU5GTTVMTDFaVl9LVy14VDJyYUtLaTNRVVNuUFF5UkFTSk1SOTRIUFZzRXZNZnFtNUdNZE1yei1oMHRjOTR0TDNldG9jY18wUHF6a1Z3X09pZGp5LVptUks4QXFEaFdpT0E2UFRoOFo3UQ?oc=5",
-   "publisher": "Department of Prime Minister and National Executive Council",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " PM MARAPE REVIEWS 2026 ECONOMIC PERFORMANCE, INFRASTRUCTURE AND 2027 ELECTION PREPARATIONS    Department of Prime Minister and National Executive Council "
-  },
-  {
-   "title": "Consultation in February; the prospect of a vote on 23 May is gaining ground. The ‘Popolari per Meloni’ initiative",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOUxhaU9ET1JZSkY2c3NPVWhNM2paWmczNW1wR1ZBbmdpemdHbVZMVFpWRE9zMlpza0lYTk5EMmU2dnJPVTFJSGNORk1QajJtVl9qVnd4NEdnSm1EZ0s5OF85dExxM253S2tlaW9tZ3BLaThtXzV1NTJPRUltSnZaVmlVcFhKSWd2VEtIT2FOVjA4SVAwVlBSeDI1QmtBMnRSLW10QWthczR4NFE1N1JOb2l2aFo2ck9BcmFnSzlHZlB5a1VfeHdyQ2hmVlRMaGpUM2hZdEVyMG5aTW5IZkY5V3ppU0ZGaHMtajVyaEFjOFhtYVV0R3dIUUhuVQ?oc=5",
-   "publisher": "Il Sole 24 ORE",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Consultation in February; the prospect of a vote on 23 May is gaining ground. The ‘Popolari per Meloni’ initiative    Il Sole 24 ORE "
-  },
-  {
-   "title": "Review of Parliamentary Proceedings As The Year 2026 Draws To Close",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVUZNblRvc0Z6YTZNNGhITkdGaWxRanEwMlZ6VGsxUmR1YkRaRVI4T25oX1c4UTFhM0V2M2djNFdNUmtpZUhxS1A3M09scDBDRzMtakxXdFRKNTQ2RlVpRnBDM0dkMmJzVV9zeFQyUUlHYVJPSWpJeVlCV0lFNUllRnNYTm9EWl9mdm5Ia0VSQ251LTRYb0FHcW1pOWrSAZwBQVVfeXFMTVVGTW5Ub3NGemE2TTRoSE5HRmlsUWpxMDJWelRrMVJkdWJEWkVSOE9uaF9XOFExYTNFdjNnYzRXTVJraWVIcUtQNzNPbHAwQ0czLWpMV3RUSjU0NkZVaUZwQzNHZDJic1Vfc3hUMlFJR2FST0lqSXlZQldJRTVJZUZzWE5vRFpfZnZuSGtFUkNudS00WG9BR3FtaTlq?oc=5",
-   "publisher": "Voice Gambia",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Review of Parliamentary Proceedings As The Year 2026 Draws To Close    Voice Gambia "
-  },
-  {
-   "title": "A defiant Netanyahu draws accusations of incitement with campaign against his rival",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUXhEZU9PZGhqNG8wUjE5VTVZb3JVLTNuazZKUTBvdXJaTm1rQlBSUlFiOHp3WjVEYk5JTUlCbHNncDdZMXdTR3BxSlZOYlhMajMzYmJMM3d2WWdlbTZnQ1FjdHhmckdfdWFPc25YelpRT0lfVDFMY3JuWTJHNUdBMlRYSk1fVjdHU2tKX3AwVHJselFlRnJaYVgzV00zQmVYd296bTBXSzBvbmx1QmxCSHRPTWZvZHJDQ0lDeWZsWV9hVzB2ajZFXzNTMjVIUzDSAdwBQVVfeXFMUDkxWGVhdEhaZ1h6bUl4dnJKSTd6LW1mR0JBN0k3MG5aNy1feEdWaVZ2WGtSVlRwSGlQMURHdThrMGhhcXQwdmFteEhwXzV3b3ZKT3IwZWpqc1ZtOHVsNGl5UWdURnhfZ2t6cFVsQ3JzdmY3ZXNkZnR0WFhKVU0xRk9aZE92aUJrUG1fUVlLN3BnWVlDNVdtOEw4WHNubkhjdjJlemVRSjF0ay10VTNJOUVBTVVmMVpSU0czZzIwcU9RZm13UmlRV0JhVjJVQ3ZCNXJnM2YyVFBlcW9pRg?oc=5",
-   "publisher": "The New Indian Express",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " A defiant Netanyahu draws accusations of incitement with campaign against his rival    The New Indian Express "
-  },
-  {
    "title": "Will Anwar be forced to call an early election?",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVFdacmtnZzV0Y3QxMlpsOXJOVHQtZFVaNFgzVVBMWVhVakFKLVhKbjU4OGxxbGVOQXV2Zjdyb3ViclZFMnFnZEJpN1owdENkSDZPM3FKMXU3VmdKck9fRkpTcUIwZ2hBSkVvQWhFQXc4bmpSQnJrbjRTQ0o3NV9IQTJjQWowSERHeVpwSGFjaWpGZw?oc=5",
    "publisher": "The Straits Times",
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " Will Anwar be forced to call an early election?    The Straits Times "
-  },
-  {
-   "title": "Civil society groups urge Anwar to commit to full term until December 2027",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ0lXaFhNclplU2pCOENfRE94d1I2aTFhYkpBMFFHNXN0MkNCOGV5LUJlNEY5RU5nR2FJcm1ILTEzWW8wRk5aWjVwQ1UwaDBSZW1WcGRRUEZnSFRBZVF6MmF5SFVoMGh3cXk5Mmw4bmtsTDdKNVo2dXZsNnVERFFzdTZnYzE1UTBmRFFNZWVUQWpOR2xiam9qcjlYbG4xd3JkZXNGamtoV2hZVm9UREFGT05GY1FoQQ?oc=5",
-   "publisher": "Newswav",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Civil society groups urge Anwar to commit to full term until December 2027    Newswav "
   },
   {
    "title": "Andy Burnham's House of Lords plan risks repeating Nicola Sturgeon's mistakes",
@@ -240,68 +233,36 @@
    "description_excerpt": " Andy Burnham's House of Lords plan risks repeating Nicola Sturgeon's mistakes    The Herald "
   },
   {
-   "title": "Looking back at 2026: Began with hope, ended in turmoil",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mWmFQWWR6LXVsREo3bnlFOFNGUWl2bEZNWGRtWmtWUERPeUVCSGhMeWd0NUUtcXRjQUx1V0c0TGtTWWsyWmFtT2Y0U3RyNFc0VlBzU2NZbWpIOW_SAWhBVV95cUxQLVYwTWRkaVlyakFiLVlrc0cxNmJoRUtlUjE3TmhrMWpJY2lIbk92OWdqbEtFZFZfc2Z6ZS14ZG9QZ0tKcXRUN1BaR01TRDRIc1VLcDV6LUhDeXdPMFAwcjlzbDdVZ2Eybw?oc=5",
-   "publisher": "Prothom Alo English",
+   "title": "Civil Groups Urge Anwar To Serve Full Term, Let EC Set Tentative GE16 Date",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUWx0VU44X3prcl9mbW5qRThRYWIyVEhibnhSdEdrS000TVBzRXBVRkpWU0JlcEJpdXNLUElRV0daYVhDQmlDRW9wMF81TG14VDJaTm11SlNvZTJVemFKbXNCX3p2dGxka294XzIwSVh5bmJsaE1WZFFlM05ZSXdkVXQyZlczaU14bUJVOTZmR3Y2a3ViWjJSRWExT1lvRjI4QmJQNU5WSXdUYk5x?oc=5",
+   "publisher": "PenangToday",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Looking back at 2026: Began with hope, ended in turmoil    Prothom Alo English "
+   "description_excerpt": " Civil Groups Urge Anwar To Serve Full Term, Let EC Set Tentative GE16 Date    PenangToday "
   },
   {
-   "title": "PM’s constitutional powers to advise the king cannot be eroded",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ0tuOHo5SVI3Uk1kNGt6QkRlNk42cmRMSkZWX0h0ajAwOXh2dV9tS2JfWk9xemx1ZWdqMmNYOW9ORjMwS3RxVERYUFJhRTMwR0dNUkEwMVBjazJnYnYxMGJkMXpBcmY2Vkh3V1AtQ1pXMWR0RFpyelBuZjhpM3VtUk5saWo4bk12Z3RYaTdxVUdvQWc2MS1jLVF2QjJCNjlNVVlJ?oc=5",
-   "publisher": "Aliran",
+   "title": "Myanmar’s Rohingya Lost Citizenship through Successive Laws",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFBQMmEzbHp3YmdLTnRMWVUyZ01VVlAzOGVGMUk5VzVLS1lhc25zZUdyY3VDNFFCWWhWUWtRSnl5cWRldFozWG5SRENZUFg5eW5HMjVLc0ZxQ3QwMndvOGFTRlFpNnhwdnJjcUZ5bk1kUHl5XzJ3ZHZwMFdiNmVMelJVT3UzaXdsMjZzWDBMY2xPbUU1?oc=5",
+   "publisher": "خبرگزاری بین المللی قرآن",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " PM’s constitutional powers to advise the king cannot be eroded    Aliran "
+   "description_excerpt": " Myanmar’s Rohingya Lost Citizenship through Successive Laws    خبرگزاری بین المللی قرآن "
   },
   {
-   "title": "Civil groups want Anwar to commit to full Parliament term, allow early GE16 date announcement",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTF9VNHVVZXdqSGVtVFVhMWpHLV9GNHBzVENXei1yRlMtMXpHaHotNzNlOG1VeURnOUdwbmFCSHNpdHpEbHZOSzhUQ3pWdXMtY1JlSzJOWDFlMFdLTHhzMEJHN2hEYkRVSFE2aHJWRXpsQVN2TGp3RDE4NWs5bkFjNG1lblQ5REctSDBHNTZjamdLWGJENXdhRlBKN1JkNFVaLTNhZC1wb0F5Z3lpWHJlazJkRjNZcmxjanRj0gHAAUFVX3lxTE1IQWZFNmxDVFRTdUNHV25ZQ29TTUJYUDFtVHZYT2JkbnBRd1ZRQkxoSUtKMzBIYzVVa2EyX1psd2hROFBmWUFEUzVwR1FJcVZMaG9ha1RMVkNkTWU0V3JPdXRyWDlsSEtXWWYzeGJOR2Nfa3k5d0xXZ19kT1Z6ajFwSWlUUE10YjY3YVh0ZlBRUjFoTWhyX2N6NkMyZkpZM21LckJCNnlpcV8tMWY4SHJ1QUxab1lpa3FPSnhyVGlWag?oc=5",
-   "publisher": "NST Online",
+   "title": "Wales' 2026 political earthquake started in Caerphilly",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ncUhXczVMNHdFWHA5Xy1IVmxYdm9JV2x1SmhpVV9oTnhVbHpVN3gzdkhTdGFmT0ZuU08zcS1MOVhaWklzZmpPcXlzeDl1MUROX2FCVWI3RkdCaGFfblE?oc=5",
+   "publisher": "BBC",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Civil groups want Anwar to commit to full Parliament term, allow early GE16 date announcement    NST Online "
+   "description_excerpt": " Wales' 2026 political earthquake started in Caerphilly    BBC "
   },
   {
-   "title": "Ahmad Samsuri urges PN to strengthen election machinery ahead of GE16, state polls",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORnZPZXo2Ujg3Q0gyQ0dUdFotd1dHbllrVENlRXo2Q1lNSmphb2FpYThfSTlJbUJCX2pCMGMtcFZxNURIV1NqQnFfRWdUUmpTWnZ1MlNYYUEwaHZNVUNQaGNNaG1wM1VsOHk5TWlMZXIyb0NVM1pLdzA4bl9sdzFDMzAycFliZk52and1UGxZQkhwWVNvbUVleWEwelA3X0wzUnR6d3ktUXdJR3ljRU8tcTl0YW9YY3R1N1JXWFZ1cWo2Z05uNEdIV2xUOA?oc=5",
-   "publisher": "KLSE Screener",
+   "title": "Review of Parliamentary Proceedings As The Year 2026 Draws To Close",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVUZNblRvc0Z6YTZNNGhITkdGaWxRanEwMlZ6VGsxUmR1YkRaRVI4T25oX1c4UTFhM0V2M2djNFdNUmtpZUhxS1A3M09scDBDRzMtakxXdFRKNTQ2RlVpRnBDM0dkMmJzVV9zeFQyUUlHYVJPSWpJeVlCV0lFNUllRnNYTm9EWl9mdm5Ia0VSQ251LTRYb0FHcW1pOWrSAZwBQVVfeXFMTVVGTW5Ub3NGemE2TTRoSE5HRmlsUWpxMDJWelRrMVJkdWJEWkVSOE9uaF9XOFExYTNFdjNnYzRXTVJraWVIcUtQNzNPbHAwQ0czLWpMV3RUSjU0NkZVaUZwQzNHZDJic1Vfc3hUMlFJR2FST0lqSXlZQldJRTVJZUZzWE5vRFpfZnZuSGtFUkNudS00WG9BR3FtaTlq?oc=5",
+   "publisher": "Voice Gambia",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Ahmad Samsuri urges PN to strengthen election machinery ahead of GE16, state polls    KLSE Screener "
-  },
-  {
-   "title": "Happy New Year, there’s work to be done",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeEdHZnBPa3Z5MW1Hd3JMTWVkai1QNjRtR1lQSWJaVU1oeTBZekhScmowV01DQzdlZFF6OGRhN3BuZzNHbF92RDc1ODBRbnFSMFFGMXM1WWhmVFhkYUN1bDM2TlpZaExGRTI5MjR1eEJnNmJmWTF4TW8tX3E1a05RU3BTRVB0bHBZcGFJZG9pUXhCY2t2bHJpNGdvOHZQckZ2aGJoZnRWbmtqQVpjSFNjNkcxRzU0OVVUbl9UTldiONIBxgFBVV95cUxPU0ZuVUs0QTdVVGVpaXZsc29Fa2Jxb0tEQzVRYTN0dXY3UW1pLTdPTkgtRC0yMmlpM0JKUW42VEVnS0JhQm5SN290OFJmSFY4V3BvT003SUI3c3IyMmZSTHBjbmlSM29aX3hVZVNfenlmaEQ5S0didnZjWk15Q3Jic1RBUmJfc01ydHNFeUgwSnhOSTJ6UTJRQUtNbWFoM2otdFFMbzdhRlhscEwwX2hTZmZDdVh1aS1hWFBuOHVLdXMyMk1TUHc?oc=5",
-   "publisher": "The Indian Express",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Happy New Year, there’s work to be done    The Indian Express "
-  },
-  {
-   "title": "Malaysian royals' growing influence tests limits of constitutional power",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ3JyVXo2UlZSdXBCQktPb1RoTERXNUZxNVhEMVVHaVFvd2xjZE81RDNOeS1ieVVHUjE0OFdaaVN6bF83b25FX1UxV0UyeUhEX05ZcE9XTFZnQjVMaFI5MUprOHRtRzlyaEZCaVNiZ3cyX3B1TWVTNFBwdE1VOHo4ZkFjdV9hZFI4SUxPNkhpd0h4QmR5clpYX1JCeFdBa1Q1ZDlrYVZOQ1U?oc=5",
-   "publisher": "The Straits Times",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Malaysian royals' growing influence tests limits of constitutional power    The Straits Times "
-  },
-  {
-   "title": "26 Achievements of the BNP Government in 10 Months",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tQ1hVUDFpa005VGNJVlVueWs0bEVsazduZE9CTWNNbmtaekQweU0wSmVsTFBpRElwTmlWSmxDRkN6ZTJJeVJFZFdTZVgzUVV3all1aWMxNndnb28?oc=5",
-   "publisher": "RTV News",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " 26 Achievements of the BNP Government in 10 Months    RTV News "
-  },
-  {
-   "title": "Greek Government Bets on Delivery With 138-Point Plan as It Heads Into Election Year",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1lCdjJyYXN4WUluSXhaSXlSVW51d0FtME1JeWMxbXI0c0VrOWdrOUhTNkhCUXZoa21sZTZKRm84TWkzd0pRbDM1ZkxxZDNleUhuNldBblFUT3hDV08wbktKU2FhbzdGaEo2ZUtZQlZoeG5TblJZMnM4SFdtM1dOODFPRUFrcWtrWXFPbmc4VWpkcVNRVEZfWHZwRTNRZjdqT2FqYg?oc=5",
-   "publisher": "iefimerida.gr",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Greek Government Bets on Delivery With 138-Point Plan as It Heads Into Election Year    iefimerida.gr "
+   "description_excerpt": " Review of Parliamentary Proceedings As The Year 2026 Draws To Close    Voice Gambia "
   },
   {
    "title": "COMMENT | End political uncertainty, let EC announce tentative GE16 date",
@@ -312,12 +273,60 @@
    "description_excerpt": " COMMENT | End political uncertainty, let EC announce tentative GE16 date    Malaysiakini "
   },
   {
-   "title": "Former SC judge Satish Chandra Sharma takes charge as head of Delimitation Commission",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOVZGUkk3UjRiUk5wdjNNcEtZWFZETG1ITnNYN2xmMXhXa1dNSjlpUmVjUEFhM0k4dHdzcFVkVjFNLWVqLW9EdHF0bjNDRnp5QmUtdGlfc2ZRMG1RSzgyUC1jcEdZcmg4Y2w1dUIxNkdLWlV2OHRiVlppbkd3M3dWSjBOQmVqQmpnMVEyWHJYTHZzbUxORk92cTV1TlFZYktwQVlGUGZRR0ZJTkZfMWE2NjZRZy1rSWlieWU4VjhZYThWdEVldkpXSFpSSFQ4aXVkSkI3SdIB4gFBVV95cUxOMHRLSFRCZWNDRnBITmtiSXlWdF9MV2tIRHprZUU4azFlbzBGNlYzZjRRWFZWR2NhMTFBQjVXT0RUV01CZmUwRmZ4SDFwTEdLY0ctZkl6di1QMGc0NXk0bGUwVUU4ZFRFNTJpQW00YmFhTXRxeWRoN3dnVWdwWHQxN3Rlc2hIcXdHOUZRR1JieE9VN3NsZmhQODdwVHp1SnNuUzQzRUl4QjhCaXFhUlBhWFFtQmk4dmItWUJ1UEwwSDgwZjZ3dms0RENIMnFtZjFUNnV5TTJMWDNRUTk0d2RyX1NB?oc=5",
-   "publisher": "The New Indian Express",
+   "title": "Happy New Year, there’s work to be done",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeEdHZnBPa3Z5MW1Hd3JMTWVkai1QNjRtR1lQSWJaVU1oeTBZekhScmowV01DQzdlZFF6OGRhN3BuZzNHbF92RDc1ODBRbnFSMFFGMXM1WWhmVFhkYUN1bDM2TlpZaExGRTI5MjR1eEJnNmJmWTF4TW8tX3E1a05RU3BTRVB0bHBZcGFJZG9pUXhCY2t2bHJpNGdvOHZQckZ2aGJoZnRWbmtqQVpjSFNjNkcxRzU0OVVUbl9UTldiONIBxgFBVV95cUxPU0ZuVUs0QTdVVGVpaXZsc29Fa2Jxb0tEQzVRYTN0dXY3UW1pLTdPTkgtRC0yMmlpM0JKUW42VEVnS0JhQm5SN290OFJmSFY4V3BvT003SUI3c3IyMmZSTHBjbmlSM29aX3hVZVNfenlmaEQ5S0didnZjWk15Q3Jic1RBUmJfc01ydHNFeUgwSnhOSTJ6UTJRQUtNbWFoM2otdFFMbzdhRlhscEwwX2hTZmZDdVh1aS1hWFBuOHVLdXMyMk1TUHc?oc=5",
+   "publisher": "The Indian Express",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Former SC judge Satish Chandra Sharma takes charge as head of Delimitation Commission    The New Indian Express "
+   "description_excerpt": " Happy New Year, there’s work to be done    The Indian Express "
+  },
+  {
+   "title": "26 Achievements of the BNP Government in 10 Months",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tQ1hVUDFpa005VGNJVlVueWs0bEVsazduZE9CTWNNbmtaekQweU0wSmVsTFBpRElwTmlWSmxDRkN6ZTJJeVJFZFdTZVgzUVV3all1aWMxNndnb28?oc=5",
+   "publisher": "RTV News",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " 26 Achievements of the BNP Government in 10 Months    RTV News "
+  },
+  {
+   "title": "A test of transparency: on the Delimitation Commission",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUTZaRjBCV1VtdWpzMmJNNW9kRmhHWTI2c2Z5bUVBVld2V0QzZnd5WWZVZFdZbEQ5bERoZ2dJTTRubDh1RkFHRUk2MFdQOHpuaVFpQ0pkbk1jMF9iUXM5SUJkS1k2bWNZRWxVUlBFamxWb2dvY1FfMXNxUUFjaXFRNnR1a09HalE0Wk9IemtQMGplVUZCdFp6M0xqck1zZlExS2N3bjRGWkVGeVJvSjNGYlZqdHNHYmfSAb4BQVVfeXFMUE5pS2ctYWpFR0t5c1lERkxCQnNXelhOQjRNc2czVWlIR05UbEI5cFJiTHRCUFIzbnI5a0xOajhUSFFXdjJoQU5TVkpsZXVySUZLRGN5Ym1LdXpCV25ObWxMc1YwMGZyaEpkZXkzQ1hkc2pFN3Bwb3hPdlRGckR5bkVfd2VwODZqS0dLMlg4MjllTDdQakdHRFA3QzU3RW9YTkhoME9ZT1JCb2c3LW1OMEZwUjlucXI0Nl9fYkxQUQ?oc=5",
+   "publisher": "The Hindu",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " A test of transparency: on the Delimitation Commission    The Hindu "
+  },
+  {
+   "title": "Ahmad Samsuri urges PN to strengthen election machinery ahead of GE16, state polls",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORnZPZXo2Ujg3Q0gyQ0dUdFotd1dHbllrVENlRXo2Q1lNSmphb2FpYThfSTlJbUJCX2pCMGMtcFZxNURIV1NqQnFfRWdUUmpTWnZ1MlNYYUEwaHZNVUNQaGNNaG1wM1VsOHk5TWlMZXIyb0NVM1pLdzA4bl9sdzFDMzAycFliZk52and1UGxZQkhwWVNvbUVleWEwelA3X0wzUnR6d3ktUXdJR3ljRU8tcTl0YW9YY3R1N1JXWFZ1cWo2Z05uNEdIV2xUOA?oc=5",
+   "publisher": "KLSE Screener",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Ahmad Samsuri urges PN to strengthen election machinery ahead of GE16, state polls    KLSE Screener "
+  },
+  {
+   "title": "Greek Government Bets on Delivery With 138-Point Plan as It Heads Into Election Year",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1lCdjJyYXN4WUluSXhaSXlSVW51d0FtME1JeWMxbXI0c0VrOWdrOUhTNkhCUXZoa21sZTZKRm84TWkzd0pRbDM1ZkxxZDNleUhuNldBblFUT3hDV08wbktKU2FhbzdGaEo2ZUtZQlZoeG5TblJZMnM4SFdtM1dOODFPRUFrcWtrWXFPbmc4VWpkcVNRVEZfWHZwRTNRZjdqT2FqYg?oc=5",
+   "publisher": "iefimerida.gr",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Greek Government Bets on Delivery With 138-Point Plan as It Heads Into Election Year    iefimerida.gr "
+  },
+  {
+   "title": "The 2006 Liberal leadership saga just got reignited",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZFRMXzlXVk1qdi1hOXE2RkpfcEFQRVpMU3hOYmVEOWNjT0dQSnh2VElBZzEwQ3p4U1ppYnNGUF9sVDRTUmo1aWxtVE5qcFY2MUdyV1RtVFBoMHlRNncwYTdVNGEwN25HYlFVWWwtTjZRak5wV2J4MEowME5yYlZkanIwZFBSUjlwNTdpaFl4bF8zUVRiXzB1eE5GTzNUTmVpVlhvemkwN1Q1cmJLaXNDRnJPVV96YlU2bGJDR2VFd2w5SHM4aGFtRXBmVjNneWt0T2VMOFRySTFWaURfUXZydWFtekhFbjF3aVZVei04RDFMQ1d6YTd6VlNmc1R5aGg3aTYyUQ?oc=5",
+   "publisher": "The Australian",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " The 2006 Liberal leadership saga just got reignited    The Australian "
+  },
+  {
+   "title": "A new political era but with old economic woes",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LZ19TWkVlY1ZsY2hqaFpYc2hQTmpRV3h1bGU1dTdvN1FrYWRfSEpmaW1ldlJnUXJTTVNoXzNpZkRSNkxyYlRTRTVPNUxtclk?oc=5",
+   "publisher": "The New Nation",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " A new political era but with old economic woes    The New Nation "
   },
   {
    "title": "BD :228 killed in mob violence, 152 in political clashes in 2026, reports ASK",
@@ -328,12 +337,20 @@
    "description_excerpt": " BD :228 killed in mob violence, 152 in political clashes in 2026, reports ASK    TRIPURAINFO "
   },
   {
-   "title": "Election petitions, murder trials test Judiciary in 2026",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZjlOV3hTa0FBZGs5ci1DSTB0MUJ1dHM5U2VpcFJFbklVRS1pcmlPTlBvTjMzbVltcnJrRW5Tb1lIYUZRMlVNSTl4cmpmZHVsTW1SbzRtWEZtSnNWYzNwQng2Y3VYd0ltLTZTWEhuOXllWFF1dVd5bkhJa0ZXQmFoLVB6bzVmRW81c3ZZSXM4dnVjWTc1c3REdnRZa25JRVpGamR3TFNsdjNva0t2RTlOcA?oc=5",
-   "publisher": "Daily Monitor",
+   "title": "2027, Europe’s year of reckoning: seven nations vote as the technocrats hold their breath",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSndmcF9nVlpvaU51MlRtaGo4c3FkbDRrdzBoeWNWZ01XdkNhczBIdFJtNDhLcTlsTnlaN1FiU2NXVTd6UGxlQmt3c3Z6dU1TMFBEQTVjempKcXlzQnY1bGdBVlQ0SGI5QjVlTU5nWjJjMWhVY2Q2UGlmZ1dReEVjbWxma3l0dw?oc=5",
+   "publisher": "Il Politico Web",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Election petitions, murder trials test Judiciary in 2026    Daily Monitor "
+   "description_excerpt": " 2027, Europe’s year of reckoning: seven nations vote as the technocrats hold their breath    Il Politico Web "
+  },
+  {
+   "title": "Recap 2026: The stories that shaped wildlife conservation",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQekRUT0FfNW1EMXp3NnVhamNGYjdaMjNZblRYaGw5Rmp4RWN3dmZsUTEyOGpsc0hyblQ3QkFzS3FRYjFZa3I5dGpLUGk1d2hGOXAwdG9MYjBHSmVQT3FzaXJ4TVo5REtwNEtxdE5UVVlvb1hBRzg2NHlxcGdKQlNlSkxsLURMNXgzVlZ4M2Z3UXk5TDB2TmwxVUhsb0tCQ0NYMEN6bXViYTFrdzVMc1pVaUhRWTAtTk80QjRRedIBygFBVV95cUxQWHVLM0ZsMC10NnptSnhWR1BnaTh0QkdxM3dDWm92bXNOd281em54LWFoc3VidHdGRWZlUy1IbHFWdkh2WmxMV3ZSa2ZHYjNvQmJDVFBBUmV2U21nTU1yNlo3azA2SEtzQkxnM0laQXBYbnlDSzRzaWd3NHE4d0xFOHZreXpUcEZLc1IxaVlNY0hGNG5zbzlKOWtqQzdiOG1GN1FhU2FjcUxlZTZ2ZXBCVk5MOHc4QzFKd3FDcjRwUjdCZmVwaEpWY1dn?oc=5",
+   "publisher": "Down To Earth",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Recap 2026: The stories that shaped wildlife conservation    Down To Earth "
   },
   {
    "title": "In a changing environment, humans and wildlife come into close quarters",
@@ -344,44 +361,12 @@
    "description_excerpt": " In a changing environment, humans and wildlife come into close quarters    Blue Ridge Public Radio "
   },
   {
-   "title": "Environment Minnesota Program Agenda 2027",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORzM2YTlVSmMyMUJXdmhDRlZyUFpRSnVwQ1ZMRWFzZlhFa0F1UkRrc0dfRUZwRWg1UTBVbHhWblo5MTJQWGZWa0FRLTl0dWdmcTRNQzBxSHliNUkxTFhvOE1hQXd4dElGNUlIbXBNd0MtbkRmdHUyelZVdVhUUlc4VU1XcEVtdFUyS216OTk0Vmo5NFRULXhr?oc=5",
-   "publisher": "Environment America",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Environment Minnesota Program Agenda 2027    Environment America "
-  },
-  {
    "title": "Environmental Conservation Grants for Nonprofits in the USA: Government Funding, Foundations and Corporate Partnerships",
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxONHFNc2x4bWxzdjF3V0ZrM184ZzU0WEFmY2JfS294Nm83VjVGZW16NV8wS3pxQ3NuSi1oSnIxRk9Yd3k1TW9yRXBjLTVLX2JjODlIcURLVDVGcGZYVTV2a3NMa2tGbTNGYjJHdTl2cHF0QlZaX3B0NTV5SDVXZnM3ZHIxb0F3ODBZQzNodmdwTjR5TkEza2hyOG9GMEhJQWo5cVZHZnNjZWF6UVhPOEZyYUR3cnVuUkxvd0xIOHItekltV05xWmxiT1NhWjR5TG51N3lLX1NLemdqeE51SzhEN2hWa3d4MjJ5ckFqZWlGa2RtVmt2bFFXQk1IbHNrLWx3NXFmd1pFNmdwUUZHMXNYaUhBSdIBmAJBVV95cUxNZEwybzhHMTJ4WTVsR19jTVhWeFhOenVOUlBuaXJ0MXE0SzlpN0RPakRUZnN0WHhiMUk4NVc2QV94bUZlaUVXaWJfbVZGOEVUblYwODQ4LVdDN3VLX01iMTh6R1ZYRVFQa3BaOTRoRTJNaGY4VHNfRXhydGhjd1lCSEJpYmlfQmhQWWQ3TjJJTFhYWkE4eDVCaUI1WHJoUFJQUlV3eFdDVWdvVkRUTDlCUnZqYmo5b3F3YUN0NWR3V2VsdmRoa1FpTDhMZUVuLUdQWVh6RGJOdm9ENGJua3NWelFhMm1TVnRNRmo0TlFRRTFsUHJSX0syVmpDUXJQeUxzT29wZWszZV9EUDJDd1l4TnFTcnZobmRk?oc=5",
    "publisher": "fundsforNGOs",
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " Environmental Conservation Grants for Nonprofits in the USA: Government Funding, Foundations and Corporate Partnerships    fundsforNGOs "
-  },
-  {
-   "title": "Climate change puts migratory animals, ecosystems and local economies at risk",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMDdubG1Cd3A3NTNNY0ZKX2xLb1VYdVpIS1QxRmVWS1JrQTUxa1lwQ05WaXdXZXRkdmswSkhMQ1R2S2k2MktyU3Y5ZnJFUDR4c1RjcWxYVjg5Rm14Y1FmODRPNlpwTzJUZlMxUE5uU2ZXZ21yLXNtOGhCNzRKNDdaelpPRC1qRXp2QVpON3lhLUpIcDA5TFlHMHdDcHd0VW5KR3dsRE52WVh0Y3JkQmhYaNIBtgFBVV95cUxPN3Rad0k0ZmRWOGFQZURvTzJ3YmNkeXZHM3ZEZWUxRUEtQTZaUXNUcXlRWG5odWl6MHoyWGR4VF85Znppb0pwWnhGd1loSUxTUVJ5VHhFdVVLSU1JWUJTS1lBZEZRQURLUE5pTmdGLTRNblUxdHF0bFEyUmc5bkE0WVQ3SEJNcDRLLTYwUWEzUjI4NWJsYWRfcXpvZ0RUZXRaUlZ3Q3hBWnZ1S0gyN3FTRlRfRU9QZw?oc=5",
-   "publisher": "Mongabay",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Climate change puts migratory animals, ecosystems and local economies at risk    Mongabay "
-  },
-  {
-   "title": "Adirondack wildlife concerns and protections in 2026",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQnpVd244M2JVRDRnN3gtYWJPYnBIc1ZQV2hKdURKVUxDNDJHZVNOTEJYS04wSHJncnlPeHN1eW0wTmJISDdUdUJXUnF5aVo2MWFTei1fUHp4TXdQU2JIaERrYWZYblNzcUh5a2xGRWM5TndjRGhnNEV2U3dWYUo0YTlDaW40cFp5V29udElMcGdpUW5ONFFsaEc4WEUwV0J5Z2FUWnlub21UV0czZ2c?oc=5",
-   "publisher": "Adirondack Explorer",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Adirondack wildlife concerns and protections in 2026    Adirondack Explorer "
-  },
-  {
-   "title": "Learn How to Grow a Climate-Smart Garden with UMass Amherst",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOGg2WDAtY3V2QjlWTFpqamhkZU5pVWtBb0I1SDlHR1l6bGRPMzRwQm1sVFc1RDM2X21QUUcwZGpqNWlfT0hlVjRydGw1bXZRZjcwOUVhc3FKdDEyTjRBRU02QmNNdmVXMGlhRmtteTJmenhrZml0VlpDYnVlZmZKTEF5QjhRanQ5ZjBPYW55MmtVWlFWTVBtUnhVZ3lnOFpU?oc=5",
-   "publisher": "Amherst Indy",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Learn How to Grow a Climate-Smart Garden with UMass Amherst    Amherst Indy "
   },
   {
    "title": "Seven Good Things That Happened to the Planet in 2026 (Yes, Really)",
@@ -392,45 +377,61 @@
    "description_excerpt": " Seven Good Things That Happened to the Planet in 2026 (Yes, Really)    Mother Jones "
   },
   {
-   "title": "Sportsman’s Corner: Massachusetts to allow Sunday hunting",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOTBndTRTVzdwaVdvWk9yRnVveFp3bUNwSDhSdkJBVTl4NFZDbEdBYmtjYWtiMXVfd2xYMXNMeURMWHZobTd3YWYxRE9PcGpmSGtlemE0RkJaOXNjLWNOb2dFVmRtNm9tT245Wi03NFg3RUQ4X3RBZXU3b1NFX3dXV2lSY01VSmFRbldOUFdUWEZyYkFpc3NOdWdR?oc=5",
-   "publisher": "Athol Daily News",
+   "title": "Climate change puts migratory animals, ecosystems and local economies at risk",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMDdubG1Cd3A3NTNNY0ZKX2xLb1VYdVpIS1QxRmVWS1JrQTUxa1lwQ05WaXdXZXRkdmswSkhMQ1R2S2k2MktyU3Y5ZnJFUDR4c1RjcWxYVjg5Rm14Y1FmODRPNlpwTzJUZlMxUE5uU2ZXZ21yLXNtOGhCNzRKNDdaelpPRC1qRXp2QVpON3lhLUpIcDA5TFlHMHdDcHd0VW5KR3dsRE52WVh0Y3JkQmhYaNIBtgFBVV95cUxPN3Rad0k0ZmRWOGFQZURvTzJ3YmNkeXZHM3ZEZWUxRUEtQTZaUXNUcXlRWG5odWl6MHoyWGR4VF85Znppb0pwWnhGd1loSUxTUVJ5VHhFdVVLSU1JWUJTS1lBZEZRQURLUE5pTmdGLTRNblUxdHF0bFEyUmc5bkE0WVQ3SEJNcDRLLTYwUWEzUjI4NWJsYWRfcXpvZ0RUZXRaUlZ3Q3hBWnZ1S0gyN3FTRlRfRU9QZw?oc=5",
+   "publisher": "Mongabay",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Sportsman’s Corner: Massachusetts to allow Sunday hunting    Athol Daily News "
+   "description_excerpt": " Climate change puts migratory animals, ecosystems and local economies at risk    Mongabay "
+  },
+  {
+   "title": "How NGOs Can Find and Secure International Grants for Environmental Conservation",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOelVzb0I4c1JSdWFRWVBSNU9KU2RPR25LTGI5VGVPUDFISWdkQkdtSXE0dFJKcXpZbV8yTHJRUWYwUTNEWF84NDFRYXhVRC1ERDYtSXpvR1F2bFZWckpSRkNoNU9oeUtJZzBWbFlWMWdfbkNOU1NRSnY2ZWp5R1J3dGdaenlHSTQ1NjdGZ0x0Ym5pVm1aTFdsVVV3ay1hdnU4NWJXVWdvNXllYy0wbkxzQkVnbDg4UUpoNFp5a0VXM21rN1lUckRscGdJYmxKMHhLd3E0SWZ0dXFQUWhicHhwYm9n0gHnAUFVX3lxTFBPSE9qU1BCdG5Bc09zWU02QXl6bUYxUkNETE9NZ0stOVJmV1lQTldhakhyQk1LWHdpWmgxUVVkaWtfanlYQ3l0TF82bTJlcGVIeGo2V2ZHcWhrYXhxSk9xRll4T1hiUlg2UVlXTmdmSVRqXzM5Ui1nal8wVDBqY1FJVFp0UWpYSG9zU05nMmxBaTdKblBNeWpBTWM0UU1wRmhwTy0wVWticm14SHJwd0lLRWVwNGJ1Z1pLX2JhVjVKeW9nM0VfQUVyb2pjdkV3SFFWQmZWclpqYldrNlNCdkNzb3FlajJNNA?oc=5",
+   "publisher": "fundsforNGOs",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " How NGOs Can Find and Secure International Grants for Environmental Conservation    fundsforNGOs "
+  },
+  {
+   "title": "Adirondack wildlife concerns and protections in 2026",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQnpVd244M2JVRDRnN3gtYWJPYnBIc1ZQV2hKdURKVUxDNDJHZVNOTEJYS04wSHJncnlPeHN1eW0wTmJISDdUdUJXUnF5aVo2MWFTei1fUHp4TXdQU2JIaERrYWZYblNzcUh5a2xGRWM5TndjRGhnNEV2U3dWYUo0YTlDaW40cFp5V29udElMcGdpUW5ONFFsaEc4WEUwV0J5Z2FUWnlub21UV0czZ2c?oc=5",
+   "publisher": "Adirondack Explorer",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Adirondack wildlife concerns and protections in 2026    Adirondack Explorer "
   }
  ],
  "unmapped_review_file": "data/unmatched-review.json",
  "direct_source_breakdown": {
   "configured": 52,
-  "successful": 49,
-  "mapped_pre_dedupe": 306
+  "successful": 48,
+  "mapped_pre_dedupe": 270
  },
  "publisher_by_editorial_region": {
   "africa": {
    "configured": 6,
    "successful": 6,
-   "mapped_pre_dedupe": 93,
+   "mapped_pre_dedupe": 53,
    "feeds": [
     {
      "source": "direct/AllAfrica West Africa",
      "status": "ok",
-     "mapped_pre_dedupe": 26
+     "mapped_pre_dedupe": 13
     },
     {
      "source": "direct/AllAfrica East Africa",
      "status": "ok",
-     "mapped_pre_dedupe": 27
+     "mapped_pre_dedupe": 23
     },
     {
      "source": "direct/AllAfrica Central Africa",
      "status": "ok",
-     "mapped_pre_dedupe": 13
+     "mapped_pre_dedupe": 4
     },
     {
      "source": "direct/AllAfrica Southern Africa",
      "status": "ok",
-     "mapped_pre_dedupe": 26
+     "mapped_pre_dedupe": 11
     },
     {
      "source": "direct/Africa Arguments",
@@ -440,7 +441,7 @@
     {
      "source": "direct/The Conversation Africa",
      "status": "ok",
-     "mapped_pre_dedupe": 0
+     "mapped_pre_dedupe": 1
     }
    ]
   },
@@ -452,7 +453,7 @@
     {
      "source": "direct/Mongabay Indonesia",
      "status": "ok",
-     "mapped_pre_dedupe": 0
+     "mapped_pre_dedupe": 1
     },
     {
      "source": "direct/The Conversation Indonesia",
@@ -462,7 +463,7 @@
     {
      "source": "direct/The Diplomat",
      "status": "ok",
-     "mapped_pre_dedupe": 9
+     "mapped_pre_dedupe": 8
     }
    ]
   },
@@ -486,17 +487,17 @@
   "global": {
    "configured": 6,
    "successful": 6,
-   "mapped_pre_dedupe": 15,
+   "mapped_pre_dedupe": 14,
    "feeds": [
     {
      "source": "direct/Global Voices English",
      "status": "ok",
-     "mapped_pre_dedupe": 2
+     "mapped_pre_dedupe": 1
     },
     {
      "source": "direct/Global Voices Spanish",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 2
     },
     {
      "source": "direct/Global Voices Portuguese",
@@ -516,19 +517,19 @@
     {
      "source": "direct/Inter Press Service Headlines",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 0
     }
    ]
   },
   "international": {
    "configured": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 107,
+   "mapped_pre_dedupe": 115,
    "feeds": [
     {
      "source": "direct/BBC World",
      "status": "ok",
-     "mapped_pre_dedupe": 16
+     "mapped_pre_dedupe": 17
     },
     {
      "source": "direct/BBC Science",
@@ -538,27 +539,27 @@
     {
      "source": "direct/BBC Business",
      "status": "ok",
-     "mapped_pre_dedupe": 3
+     "mapped_pre_dedupe": 4
     },
     {
      "source": "direct/Al Jazeera",
      "status": "ok",
-     "mapped_pre_dedupe": 19
+     "mapped_pre_dedupe": 21
     },
     {
      "source": "direct/The Guardian World",
      "status": "ok",
-     "mapped_pre_dedupe": 29
+     "mapped_pre_dedupe": 28
     },
     {
      "source": "direct/The Guardian Environment",
      "status": "ok",
-     "mapped_pre_dedupe": 5
+     "mapped_pre_dedupe": 6
     },
     {
      "source": "direct/DW World",
      "status": "ok",
-     "mapped_pre_dedupe": 4
+     "mapped_pre_dedupe": 3
     },
     {
      "source": "direct/France24",
@@ -568,7 +569,7 @@
     {
      "source": "direct/NPR World",
      "status": "ok",
-     "mapped_pre_dedupe": 4
+     "mapped_pre_dedupe": 9
     },
     {
      "source": "direct/NPR Science",
@@ -614,7 +615,7 @@
     {
      "source": "direct/ABC Australia",
      "status": "ok",
-     "mapped_pre_dedupe": 9
+     "mapped_pre_dedupe": 11
     },
     {
      "source": "direct/RNZ World",
@@ -624,7 +625,7 @@
     {
      "source": "direct/RNZ National",
      "status": "ok",
-     "mapped_pre_dedupe": 10
+     "mapped_pre_dedupe": 6
     },
     {
      "source": "direct/CBC World",
@@ -639,12 +640,12 @@
     {
      "source": "direct/France24 FR",
      "status": "ok",
-     "mapped_pre_dedupe": 14
+     "mapped_pre_dedupe": 15
     },
     {
      "source": "direct/France24 ES",
      "status": "ok",
-     "mapped_pre_dedupe": 9
+     "mapped_pre_dedupe": 12
     },
     {
      "source": "direct/DW Español",
@@ -679,12 +680,12 @@
     {
      "source": "direct/BBC Europe",
      "status": "ok",
-     "mapped_pre_dedupe": 2
+     "mapped_pre_dedupe": 1
     },
     {
      "source": "direct/RNZ Pacific",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/Guardian Africa",
@@ -717,53 +718,85 @@
   },
   "specialist": {
    "configured": 3,
-   "successful": 3,
-   "mapped_pre_dedupe": 21,
+   "successful": 2,
+   "mapped_pre_dedupe": 18,
    "feeds": [
     {
      "source": "direct/ReliefWeb Updates",
      "status": "ok",
-     "mapped_pre_dedupe": 16
+     "mapped_pre_dedupe": 17
     },
     {
      "source": "direct/UN News",
-     "status": "ok",
-     "mapped_pre_dedupe": 3
+     "status": "failed",
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/NASA News",
      "status": "ok",
-     "mapped_pre_dedupe": 2
+     "mapped_pre_dedupe": 1
     }
    ]
   }
  },
  "geographic_mapping_review": {
-  "distinct_unmapped_titles": 802,
+  "distinct_unmapped_titles": 746,
   "high_repeat_unmapped_examples": [
    {
-    "title": "YEAR-ENDER 2026: What must change in the education sector in 2027? Experts highlight key priorities",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY3NPTFhCT2tFMVM2QkJWTVpKTG1Da2JEcmhfUVNtaHBoblZ5YUI1N2J5NjRTcnNYQ01ULVRYZkRUYWM3QzFkcHJuNVN0U2prRmI1T2tXQXNRTERGZHRlTE1SZjJ5WnJjUjNNMjBHZmN2aDNLZ0MyaVJ4eC1TaERMbExld2hRQ1NyQWZoc3ltX0lzY0VsZW82MEpCQmExRXEyR0FlbXJUTGJYQnktQUtDNE9Nc1lyV2dyZDRBYzVzQzZDLUIyYm43NWw0UENtVEs0ZWROYmVBTWdvNnR1VkZuSFFFenYzLTBkMzBzUlp5N2HSAfYBQVVfeXFMT2t0M2dkSVFFazFhWFp4M2hqQ2dadlZ6RVZIc3hIdkNkSEduTVoxT1BLbElBeF9vanlFLXpfR0U1Y2UxWk5jYWZoTTdSTEVya1VVWXZVODEyZXpYVk5UN0tzV05TNklyY0ZqLVBEVHJyY0xhLW42SlpuWlY4ZG1pUlBCWGs1LTJYUHZqMWhVNEg5dy14QWFYbEJHdnhvT2psNXR4T1R3clBmNVRoSlFlZEhVTk8xVTZnSjZvVWpLNmRLTXltT2VOcU84M0k5Wk8zUVB5TnVtMzdobWd5dkRRQmpFU0Y4Q0RZdDhFLUlSa19zRVBfanh3?oc=5",
-    "publisher": "Education Times",
+    "title": "Top 10 Best Cities in the World for General Health in 2026",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdndzWEVPNWZmZzlvYjhrdllKa3Uwcl9xbGJjRnlxbnNkWmlLWTQtRE4yZHNkems2b1NEQURDVGlLSnZSa3htMnd2cGoxanRHZXU0Q0RWdFItZ0Frd0NsNnY5V0trcUY1b2ptQ3dxRzgxM0RpZkNBU3d6dUdMYUpNMHhVZWhwT3RvdjhjR3luMFlqb00xZV9sWDFQakVzUQ?oc=5",
+    "publisher": "Aviation A2Z",
     "feed_occurrences": 9,
     "feed_count": 9,
-    "description_excerpt": " YEAR-ENDER 2026: What must change in the education sector in 2027? Experts highlight key priorities    Education Times "
+    "description_excerpt": " Top 10 Best Cities in the World for General Health in 2026    Aviation A2Z "
    },
    {
-    "title": "AI reshapes medicine, robotics and space research in landmark 2026",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95SmxuWWRNbm5uWE5ZQ3ZfR2ZJSDRjQnRwN0VpZ3hBaW0yS2t4WVVQZEhGLTVkUnF5U2gweHFMNWdrWGhRNFVxaUw4bDNVZm1vbHJGQmxmV2JmSkZzTXFwbtIBVkFVX3lxTFA2b3dRMzlOeERyY2lNTUJiTlB3UkZHb2Z6WmgtaFd4a1V1bldaSVd3YmlocFBJaUdGZ2hLbm5xeENiMW5mYW41eVhla1RzdmlfbDRTc0Jn?oc=5",
-    "publisher": "Dunya News",
+    "title": "Businesses seek reforms, policy stability to revive trade, investment in 2027",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pYWxZR1IzTm15cW5ndmlTdVIyQmI5VDNQN1VpMEhKS1JlamtFMlF3TU80SXpaU0YyclV4WldvOWRRX21LNGZKekRrd0NpcF9QTEdN?oc=5",
+    "publisher": "Daily Sun",
     "feed_occurrences": 9,
     "feed_count": 9,
-    "description_excerpt": " AI reshapes medicine, robotics and space research in landmark 2026    Dunya News "
+    "description_excerpt": " Businesses seek reforms, policy stability to revive trade, investment in 2027    Daily Sun "
+   },
+   {
+    "title": "The US Economy Enters 2027 on Solid Footing But With New Risks",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQalAtX2k4Q2Rmb1F0RDNiZ252TmlsZU5RUlBEbEp2VHl0N0hGMGl3NEx4d3JEU1EwVXY4MFdUWFMxXzlmWC1HeEJaeVQ1ODBjTVg5NmlxWkZVdUJUbkw3aGlyZHF2emZaTElSaThrcC1DQ1B4VFZBY01ia3ExMGVmQVdXYlNQcTktc2JJenpzUUtMajdudGNYdUZ1QTRuUElqMFE3dlRzbHRUYjRMZm1yOGZFZjAwUXR1?oc=5",
+    "publisher": "Bloomberg",
+    "feed_occurrences": 8,
+    "feed_count": 8,
+    "description_excerpt": " The US Economy Enters 2027 on Solid Footing But With New Risks    Bloomberg "
    },
    {
     "title": "COVID Flu and RSV Surge Across US as Hospitals Face Pressure",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YUE01TDJ2RElkazZLQmxrRG5aVTFYRGgza1NyaG5Ib1p3OFdyUDhEWHJQdXN4OUNNMkN6cmFCT2ZaUktfZ240TS16MzFOX0wzMnNvR3Zad05EMlZrY3c?oc=5",
     "publisher": "cwibc.co.id",
-    "feed_occurrences": 7,
+    "feed_occurrences": 6,
     "feed_count": 5,
     "description_excerpt": " COVID Flu and RSV Surge Across US as Hospitals Face Pressure    cwibc.co.id "
+   },
+   {
+    "title": "What will happen politically in Essex in 2027?",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FT2l3YUhLOG1XTEN1OXFWZ0RzRWdfVkE4WmY3dGlQSXdqaVVnenFiYV9zODFackZPMjNlTUtiSTVSYmxzdFJVRVFjMnlNYmJPaTBGV2lPb0FUYXc?oc=5",
+    "publisher": "BBC",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " What will happen politically in Essex in 2027?    BBC "
+   },
+   {
+    "title": "From Oct. 7 survivors to a record number of women: 7 ways Knesset members stand out",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaEZjT3dZWnRWS0hBal9raWpJWnB0dU1KQWJOU3FTNHRKQ0FuOVRyTUJkQ3BadHhoXzMtZWdsRmVDb3RCZVNHZVlZcW5yNVNKXzVlT1MyYVlyN1V6ZTNGZ010anF5N2Z3TndiTzVFUllLb2E3bGVYUUJnY1hKdHdlelFDTVdmR2ZTeWdnMA?oc=5",
+    "publisher": "Jewish Telegraphic Agency",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " From Oct. 7 survivors to a record number of women: 7 ways Knesset members stand out    Jewish Telegraphic Agency "
+   },
+   {
+    "title": "Inside Netanyahu’s plan to bring down the Israeli government that just ousted him",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM1RVeGV3dnVXYXk0S01UNmdjR1VPSENDQVZVVzVzTW9QZWZFVk5iVHhicVhtZndnLXZucVlGOUJEOTd2V0ZYVFdqel9XZm5zWUVuTUlaN1dGMTYwZGk2bTVhNm1TNW9Zd1FNZ05rSVp1ZkFnWlBJcFF0R013SnNDaU1FLV9lX2Q0anVLZXJfLTk?oc=5",
+    "publisher": "CNN",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " Inside Netanyahu’s plan to bring down the Israeli government that just ousted him    CNN "
    },
    {
     "title": "Turkish opposition leader calls for early elections in 2027",
@@ -782,20 +815,20 @@
     "description_excerpt": " Outgoing Sánchez pushes EU budget showdown into new year    EU Perspectives "
    },
    {
+    "title": "Evaluating PAS’s Call for Early Polls",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcmx6ampfeUFEYkYzTWNpbmg5RDdLMGhXY2p6SmRkMnMxRXhmdXZ6d1BRRW1TUXprb2pjb3NwSmo4c2h3a2h3dkJiT3lXQVM2YWlkU1BoTzFaa1FuQlRQcXJnSTd2TXA5MWZrVTJiUnhWRGRLN1FlczVxVHQ1bXpmTTFKZTM?oc=5",
+    "publisher": "Newswav",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " Evaluating PAS’s Call for Early Polls    Newswav "
+   },
+   {
     "title": "French PM warns AI enables industrial-scale cyberattacks after parliament website hit",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNak91akpHMnJiaGw1eUVtbk0tQzdaYnJUWlZFMHlkeTAxdXlaX3NCR2JnN0JXVGQtZFpjQXUxVXBudXQxeTVaYjZXeDNXTGRjZmc1dmQtaUhieVpVZmlURlFTREtKU29JTjc2alN1WV9LWVNkYkRBSFZLbFdXYS1ncDlQUHZzeUZPQWZDQmZINmlpaC1hY3ZETWJVdGJzV1pPMDF1OXliS0x6NzF3cjEtMWxJZGNPMzFNMC0w?oc=5",
     "publisher": "Superpower Daily",
     "feed_occurrences": 5,
     "feed_count": 5,
     "description_excerpt": " French PM warns AI enables industrial-scale cyberattacks after parliament website hit    Superpower Daily "
-   },
-   {
-    "title": "How Myanmar stripped the Muslim Rohingya of citizenship, one law at a time",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jVG5mR3NYc1RRQXR6WjNxNlVMamc1N0ZHTktjUjdmOVg0TkJfZlp2QmRYTTZwOTdhRkx5dEJEUTYycWxhaXp3Y25zMXFiSm5jNWk2NzI0M2w?oc=5",
-    "publisher": "TRT World",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " How Myanmar stripped the Muslim Rohingya of citizenship, one law at a time    TRT World "
    },
    {
     "title": "May 2027 be a year of fulfilling expectations and laying foundations for future",
@@ -806,52 +839,12 @@
     "description_excerpt": " May 2027 be a year of fulfilling expectations and laying foundations for future    Prothom Alo English "
    },
    {
-    "title": "PM MARAPE REVIEWS 2026 ECONOMIC PERFORMANCE, INFRASTRUCTURE AND 2027 ELECTION PREPARATIONS",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDA1M3NZRl9Vbnh6WUJmdU9zZURrYnlielJnYWJoNmtkdk1tNXhKUnhJbnJKbUs4MnNWWVpKb05qR3pPTVpMQ0tzVmo2ZU5GTTVMTDFaVl9LVy14VDJyYUtLaTNRVVNuUFF5UkFTSk1SOTRIUFZzRXZNZnFtNUdNZE1yei1oMHRjOTR0TDNldG9jY18wUHF6a1Z3X09pZGp5LVptUks4QXFEaFdpT0E2UFRoOFo3UQ?oc=5",
-    "publisher": "Department of Prime Minister and National Executive Council",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " PM MARAPE REVIEWS 2026 ECONOMIC PERFORMANCE, INFRASTRUCTURE AND 2027 ELECTION PREPARATIONS    Department of Prime Minister and National Executive Council "
-   },
-   {
-    "title": "Consultation in February; the prospect of a vote on 23 May is gaining ground. The ‘Popolari per Meloni’ initiative",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOUxhaU9ET1JZSkY2c3NPVWhNM2paWmczNW1wR1ZBbmdpemdHbVZMVFpWRE9zMlpza0lYTk5EMmU2dnJPVTFJSGNORk1QajJtVl9qVnd4NEdnSm1EZ0s5OF85dExxM253S2tlaW9tZ3BLaThtXzV1NTJPRUltSnZaVmlVcFhKSWd2VEtIT2FOVjA4SVAwVlBSeDI1QmtBMnRSLW10QWthczR4NFE1N1JOb2l2aFo2ck9BcmFnSzlHZlB5a1VfeHdyQ2hmVlRMaGpUM2hZdEVyMG5aTW5IZkY5V3ppU0ZGaHMtajVyaEFjOFhtYVV0R3dIUUhuVQ?oc=5",
-    "publisher": "Il Sole 24 ORE",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " Consultation in February; the prospect of a vote on 23 May is gaining ground. The ‘Popolari per Meloni’ initiative    Il Sole 24 ORE "
-   },
-   {
-    "title": "Review of Parliamentary Proceedings As The Year 2026 Draws To Close",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVUZNblRvc0Z6YTZNNGhITkdGaWxRanEwMlZ6VGsxUmR1YkRaRVI4T25oX1c4UTFhM0V2M2djNFdNUmtpZUhxS1A3M09scDBDRzMtakxXdFRKNTQ2RlVpRnBDM0dkMmJzVV9zeFQyUUlHYVJPSWpJeVlCV0lFNUllRnNYTm9EWl9mdm5Ia0VSQ251LTRYb0FHcW1pOWrSAZwBQVVfeXFMTVVGTW5Ub3NGemE2TTRoSE5HRmlsUWpxMDJWelRrMVJkdWJEWkVSOE9uaF9XOFExYTNFdjNnYzRXTVJraWVIcUtQNzNPbHAwQ0czLWpMV3RUSjU0NkZVaUZwQzNHZDJic1Vfc3hUMlFJR2FST0lqSXlZQldJRTVJZUZzWE5vRFpfZnZuSGtFUkNudS00WG9BR3FtaTlq?oc=5",
-    "publisher": "Voice Gambia",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " Review of Parliamentary Proceedings As The Year 2026 Draws To Close    Voice Gambia "
-   },
-   {
-    "title": "A defiant Netanyahu draws accusations of incitement with campaign against his rival",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUXhEZU9PZGhqNG8wUjE5VTVZb3JVLTNuazZKUTBvdXJaTm1rQlBSUlFiOHp3WjVEYk5JTUlCbHNncDdZMXdTR3BxSlZOYlhMajMzYmJMM3d2WWdlbTZnQ1FjdHhmckdfdWFPc25YelpRT0lfVDFMY3JuWTJHNUdBMlRYSk1fVjdHU2tKX3AwVHJselFlRnJaYVgzV00zQmVYd296bTBXSzBvbmx1QmxCSHRPTWZvZHJDQ0lDeWZsWV9hVzB2ajZFXzNTMjVIUzDSAdwBQVVfeXFMUDkxWGVhdEhaZ1h6bUl4dnJKSTd6LW1mR0JBN0k3MG5aNy1feEdWaVZ2WGtSVlRwSGlQMURHdThrMGhhcXQwdmFteEhwXzV3b3ZKT3IwZWpqc1ZtOHVsNGl5UWdURnhfZ2t6cFVsQ3JzdmY3ZXNkZnR0WFhKVU0xRk9aZE92aUJrUG1fUVlLN3BnWVlDNVdtOEw4WHNubkhjdjJlemVRSjF0ay10VTNJOUVBTVVmMVpSU0czZzIwcU9RZm13UmlRV0JhVjJVQ3ZCNXJnM2YyVFBlcW9pRg?oc=5",
-    "publisher": "The New Indian Express",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " A defiant Netanyahu draws accusations of incitement with campaign against his rival    The New Indian Express "
-   },
-   {
     "title": "Will Anwar be forced to call an early election?",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVFdacmtnZzV0Y3QxMlpsOXJOVHQtZFVaNFgzVVBMWVhVakFKLVhKbjU4OGxxbGVOQXV2Zjdyb3ViclZFMnFnZEJpN1owdENkSDZPM3FKMXU3VmdKck9fRkpTcUIwZ2hBSkVvQWhFQXc4bmpSQnJrbjRTQ0o3NV9IQTJjQWowSERHeVpwSGFjaWpGZw?oc=5",
     "publisher": "The Straits Times",
     "feed_occurrences": 5,
     "feed_count": 5,
     "description_excerpt": " Will Anwar be forced to call an early election?    The Straits Times "
-   },
-   {
-    "title": "Civil society groups urge Anwar to commit to full term until December 2027",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ0lXaFhNclplU2pCOENfRE94d1I2aTFhYkpBMFFHNXN0MkNCOGV5LUJlNEY5RU5nR2FJcm1ILTEzWW8wRk5aWjVwQ1UwaDBSZW1WcGRRUEZnSFRBZVF6MmF5SFVoMGh3cXk5Mmw4bmtsTDdKNVo2dXZsNnVERFFzdTZnYzE1UTBmRFFNZWVUQWpOR2xiam9qcjlYbG4xd3JkZXNGamtoV2hZVm9UREFGT05GY1FoQQ?oc=5",
-    "publisher": "Newswav",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " Civil society groups urge Anwar to commit to full term until December 2027    Newswav "
    },
    {
     "title": "Andy Burnham's House of Lords plan risks repeating Nicola Sturgeon's mistakes",
@@ -862,36 +855,44 @@
     "description_excerpt": " Andy Burnham's House of Lords plan risks repeating Nicola Sturgeon's mistakes    The Herald "
    },
    {
-    "title": "Looking back at 2026: Began with hope, ended in turmoil",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mWmFQWWR6LXVsREo3bnlFOFNGUWl2bEZNWGRtWmtWUERPeUVCSGhMeWd0NUUtcXRjQUx1V0c0TGtTWWsyWmFtT2Y0U3RyNFc0VlBzU2NZbWpIOW_SAWhBVV95cUxQLVYwTWRkaVlyakFiLVlrc0cxNmJoRUtlUjE3TmhrMWpJY2lIbk92OWdqbEtFZFZfc2Z6ZS14ZG9QZ0tKcXRUN1BaR01TRDRIc1VLcDV6LUhDeXdPMFAwcjlzbDdVZ2Eybw?oc=5",
-    "publisher": "Prothom Alo English",
+    "title": "Civil Groups Urge Anwar To Serve Full Term, Let EC Set Tentative GE16 Date",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUWx0VU44X3prcl9mbW5qRThRYWIyVEhibnhSdEdrS000TVBzRXBVRkpWU0JlcEJpdXNLUElRV0daYVhDQmlDRW9wMF81TG14VDJaTm11SlNvZTJVemFKbXNCX3p2dGxka294XzIwSVh5bmJsaE1WZFFlM05ZSXdkVXQyZlczaU14bUJVOTZmR3Y2a3ViWjJSRWExT1lvRjI4QmJQNU5WSXdUYk5x?oc=5",
+    "publisher": "PenangToday",
     "feed_occurrences": 5,
     "feed_count": 5,
-    "description_excerpt": " Looking back at 2026: Began with hope, ended in turmoil    Prothom Alo English "
+    "description_excerpt": " Civil Groups Urge Anwar To Serve Full Term, Let EC Set Tentative GE16 Date    PenangToday "
    },
    {
-    "title": "PM’s constitutional powers to advise the king cannot be eroded",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ0tuOHo5SVI3Uk1kNGt6QkRlNk42cmRMSkZWX0h0ajAwOXh2dV9tS2JfWk9xemx1ZWdqMmNYOW9ORjMwS3RxVERYUFJhRTMwR0dNUkEwMVBjazJnYnYxMGJkMXpBcmY2Vkh3V1AtQ1pXMWR0RFpyelBuZjhpM3VtUk5saWo4bk12Z3RYaTdxVUdvQWc2MS1jLVF2QjJCNjlNVVlJ?oc=5",
-    "publisher": "Aliran",
+    "title": "Myanmar’s Rohingya Lost Citizenship through Successive Laws",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFBQMmEzbHp3YmdLTnRMWVUyZ01VVlAzOGVGMUk5VzVLS1lhc25zZUdyY3VDNFFCWWhWUWtRSnl5cWRldFozWG5SRENZUFg5eW5HMjVLc0ZxQ3QwMndvOGFTRlFpNnhwdnJjcUZ5bk1kUHl5XzJ3ZHZwMFdiNmVMelJVT3UzaXdsMjZzWDBMY2xPbUU1?oc=5",
+    "publisher": "خبرگزاری بین المللی قرآن",
     "feed_occurrences": 5,
     "feed_count": 5,
-    "description_excerpt": " PM’s constitutional powers to advise the king cannot be eroded    Aliran "
+    "description_excerpt": " Myanmar’s Rohingya Lost Citizenship through Successive Laws    خبرگزاری بین المللی قرآن "
    },
    {
-    "title": "Civil groups want Anwar to commit to full Parliament term, allow early GE16 date announcement",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTF9VNHVVZXdqSGVtVFVhMWpHLV9GNHBzVENXei1yRlMtMXpHaHotNzNlOG1VeURnOUdwbmFCSHNpdHpEbHZOSzhUQ3pWdXMtY1JlSzJOWDFlMFdLTHhzMEJHN2hEYkRVSFE2aHJWRXpsQVN2TGp3RDE4NWs5bkFjNG1lblQ5REctSDBHNTZjamdLWGJENXdhRlBKN1JkNFVaLTNhZC1wb0F5Z3lpWHJlazJkRjNZcmxjanRj0gHAAUFVX3lxTE1IQWZFNmxDVFRTdUNHV25ZQ29TTUJYUDFtVHZYT2JkbnBRd1ZRQkxoSUtKMzBIYzVVa2EyX1psd2hROFBmWUFEUzVwR1FJcVZMaG9ha1RMVkNkTWU0V3JPdXRyWDlsSEtXWWYzeGJOR2Nfa3k5d0xXZ19kT1Z6ajFwSWlUUE10YjY3YVh0ZlBRUjFoTWhyX2N6NkMyZkpZM21LckJCNnlpcV8tMWY4SHJ1QUxab1lpa3FPSnhyVGlWag?oc=5",
-    "publisher": "NST Online",
+    "title": "Wales' 2026 political earthquake started in Caerphilly",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ncUhXczVMNHdFWHA5Xy1IVmxYdm9JV2x1SmhpVV9oTnhVbHpVN3gzdkhTdGFmT0ZuU08zcS1MOVhaWklzZmpPcXlzeDl1MUROX2FCVWI3RkdCaGFfblE?oc=5",
+    "publisher": "BBC",
     "feed_occurrences": 5,
     "feed_count": 5,
-    "description_excerpt": " Civil groups want Anwar to commit to full Parliament term, allow early GE16 date announcement    NST Online "
+    "description_excerpt": " Wales' 2026 political earthquake started in Caerphilly    BBC "
    },
    {
-    "title": "Ahmad Samsuri urges PN to strengthen election machinery ahead of GE16, state polls",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORnZPZXo2Ujg3Q0gyQ0dUdFotd1dHbllrVENlRXo2Q1lNSmphb2FpYThfSTlJbUJCX2pCMGMtcFZxNURIV1NqQnFfRWdUUmpTWnZ1MlNYYUEwaHZNVUNQaGNNaG1wM1VsOHk5TWlMZXIyb0NVM1pLdzA4bl9sdzFDMzAycFliZk52and1UGxZQkhwWVNvbUVleWEwelA3X0wzUnR6d3ktUXdJR3ljRU8tcTl0YW9YY3R1N1JXWFZ1cWo2Z05uNEdIV2xUOA?oc=5",
-    "publisher": "KLSE Screener",
+    "title": "Review of Parliamentary Proceedings As The Year 2026 Draws To Close",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVUZNblRvc0Z6YTZNNGhITkdGaWxRanEwMlZ6VGsxUmR1YkRaRVI4T25oX1c4UTFhM0V2M2djNFdNUmtpZUhxS1A3M09scDBDRzMtakxXdFRKNTQ2RlVpRnBDM0dkMmJzVV9zeFQyUUlHYVJPSWpJeVlCV0lFNUllRnNYTm9EWl9mdm5Ia0VSQ251LTRYb0FHcW1pOWrSAZwBQVVfeXFMTVVGTW5Ub3NGemE2TTRoSE5HRmlsUWpxMDJWelRrMVJkdWJEWkVSOE9uaF9XOFExYTNFdjNnYzRXTVJraWVIcUtQNzNPbHAwQ0czLWpMV3RUSjU0NkZVaUZwQzNHZDJic1Vfc3hUMlFJR2FST0lqSXlZQldJRTVJZUZzWE5vRFpfZnZuSGtFUkNudS00WG9BR3FtaTlq?oc=5",
+    "publisher": "Voice Gambia",
     "feed_occurrences": 5,
     "feed_count": 5,
-    "description_excerpt": " Ahmad Samsuri urges PN to strengthen election machinery ahead of GE16, state polls    KLSE Screener "
+    "description_excerpt": " Review of Parliamentary Proceedings As The Year 2026 Draws To Close    Voice Gambia "
+   },
+   {
+    "title": "COMMENT | End political uncertainty, let EC announce tentative GE16 date",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXJFckRLSXk1NXNmUHo4dmgtMjZTX2lBYllja1JRZ2hKS2FXZ3UtR0U2NU5HNlViUXo0S3UyTEFtRU1tNE5kWnEtVU1sYmc3dVc3QjAzUi1kM1YwbEpHWDdxVDgweGhpYlN1ZXFmR2hJVnNPdi01Z2ozWTlpNzZ5dUNRTnhyS28xUFdVZUJlN1V0OXd5eUJ4SWJJSzVabXNTRzA4cmlBbTlzalF5aDAwT3lRMA?oc=5",
+    "publisher": "Malaysiakini",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " COMMENT | End political uncertainty, let EC announce tentative GE16 date    Malaysiakini "
    },
    {
     "title": "Happy New Year, there’s work to be done",
@@ -904,122 +905,122 @@
   ],
   "country_label_concentration": {
    "largest_label": "Vietnam",
-   "largest_label_articles": 98,
-   "share_of_country_labelled_articles": 0.183
+   "largest_label_articles": 106,
+   "share_of_country_labelled_articles": 0.212
   },
   "note": "High concentration or unmapped examples require manual inspection; no automatic suppression, no inferred geolocation."
  },
  "publisher_network_contributions": {
-  "unique_direct_urls_not_in_google_sample": 276,
-  "unique_google_urls_not_in_direct_sample": 595,
+  "unique_direct_urls_not_in_google_sample": 241,
+  "unique_google_urls_not_in_direct_sample": 597,
   "urls_found_in_both_channels": 0,
   "warning": "URL comparisons underestimate syndication and Google News links often differ from publisher URLs; counts are not verified distinct real-world events",
   "direct_feed_unique_url_contributions": {
-   "The Guardian World": 29,
-   "AllAfrica East Africa": 27,
-   "AllAfrica Southern Africa": 26,
-   "AllAfrica West Africa": 26,
+   "The Guardian World": 28,
+   "AllAfrica East Africa": 23,
+   "Al Jazeera": 21,
    "France24": 21,
-   "Al Jazeera": 19,
-   "BBC World": 16,
-   "ReliefWeb Updates": 16,
-   "France24 FR": 14,
-   "AllAfrica Central Africa": 13,
-   "RNZ National": 10,
+   "ReliefWeb Updates": 17,
+   "BBC World": 17,
+   "France24 FR": 15,
+   "AllAfrica West Africa": 13,
+   "France24 ES": 12,
+   "AllAfrica Southern Africa": 11,
+   "ABC Australia": 11,
    "Mongabay Global": 10,
-   "ABC Australia": 9,
-   "France24 ES": 9,
-   "The Diplomat": 9,
+   "NPR World": 9,
+   "The Diplomat": 8,
+   "The Guardian Environment": 6,
+   "RNZ National": 6,
    "BBC Science": 6,
    "Guardian Asia": 5,
-   "The Guardian Environment": 5,
-   "DW World": 4,
-   "NPR World": 4,
+   "AllAfrica Central Africa": 4,
+   "DW World": 3,
    "BBC Latin America": 3,
+   "BBC Business": 3,
    "BBC Africa": 3,
-   "UN News": 3,
-   "NASA News": 2,
-   "BBC Business": 2,
    "BBC Asia": 2,
-   "BBC Europe": 2,
-   "Global Voices English": 2,
-   "Africa Arguments": 1,
+   "Global Voices Spanish": 2,
+   "Global Voices Portuguese": 1,
+   "BBC Europe": 1,
+   "The Conversation Africa": 1,
+   "BBC Middle East": 1,
    "BBC Brasil": 1
   }
  },
  "coverage_overview": {
-  "country_labelled_articles": 535,
+  "country_labelled_articles": 501,
   "country_labels_count": 84,
   "top_country_subjects": {
-   "Vietnam": 98,
-   "Cuba": 35,
-   "Ukraine": 32,
-   "Nigeria": 30,
+   "Vietnam": 106,
+   "Ukraine": 30,
+   "Cuba": 24,
    "India": 21,
-   "Uganda": 16,
-   "China": 15,
-   "France": 14,
-   "Mexico": 14,
-   "Pakistan": 14,
-   "Malawi": 13,
-   "South Africa": 13,
-   "Brazil": 13,
-   "Colombia": 11,
-   "Chile": 11,
-   "Israel": 10,
-   "Iran": 9,
-   "Canada": 9,
-   "Russia": 8,
+   "Nigeria": 20,
+   "China": 16,
+   "Brazil": 14,
+   "Israel": 13,
+   "Chile": 13,
+   "Mexico": 13,
+   "Iran": 12,
+   "France": 11,
+   "Somalia": 10,
+   "South Africa": 10,
+   "Pakistan": 10,
+   "Russia": 9,
+   "Colombia": 9,
+   "Uganda": 8,
+   "Australia": 8,
    "Argentina": 8,
-   "Rwanda": 7,
-   "Nepal": 6,
-   "Australia": 6,
+   "Canada": 8,
+   "Kenya": 8,
+   "Nepal": 7,
+   "Bangladesh": 7,
    "Sudan": 5,
-   "Kenya": 5,
-   "Bangladesh": 5,
-   "Somalia": 5,
-   "Senegal": 4,
-   "Malaysia": 4,
-   "Peru": 4
+   "Malaysia": 5,
+   "Spain": 5,
+   "New Zealand": 4,
+   "United States": 4,
+   "Malta": 4
   },
-  "distinct_geographic_signal_centers": 272,
+  "distinct_geographic_signal_centers": 269,
   "warning": "Articles matched to cities/regions are not included in country-labelled counts; lack of mapped articles does not mean no news occurred"
  },
  "source_editions": {
   "US": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 136
+   "mapped_pre_dedupe": 141
   },
   "GB": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 110
+   "mapped_pre_dedupe": 112
   },
   "IN": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 134
+   "mapped_pre_dedupe": 139
   },
   "AU": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 104
+   "mapped_pre_dedupe": 103
   },
   "ZA": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 138
+   "mapped_pre_dedupe": 139
   },
   "NG": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 109
+   "mapped_pre_dedupe": 111
   },
   "PH": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 140
+   "mapped_pre_dedupe": 141
   },
   "CA": {
    "requests": 11,
@@ -1034,23 +1035,23 @@
   "MX": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 217
+   "mapped_pre_dedupe": 219
   },
   "KE": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 143
+   "mapped_pre_dedupe": 146
   }
  },
- "duplicates_removed": 879,
+ "duplicates_removed": 902,
  "gazetteer_entries": 1204,
  "contextual_alias_groups": 16,
  "global_gazetteer": {
   "available": true,
   "reason": "GeoNames cities15000 loaded",
   "cities_loaded": 37275,
-  "candidate_names": 12683,
-  "ambiguous_names": 1428,
+  "candidate_names": 12682,
+  "ambiguous_names": 1427,
   "downloaded": true
  },
  "warning": "Unmapped count includes repeated feed entries. RSS geo-matching reflects place mentions, not necessarily where events occurred.",
@@ -1060,36 +1061,42 @@
   "retention_days": 90,
   "observations": [
    {
-    "at": "2027-01-01T02:12:06+00:00",
-    "mapped_articles": 856,
-    "geographic_signals": 435,
-    "feeds_ok": 170,
+    "at": "2027-01-01T09:50:45+00:00",
+    "mapped_articles": 817,
+    "geographic_signals": 425,
+    "feeds_ok": 169,
     "feeds_attempted": 173,
-    "rejected_matching_occurrences": 14,
-    "ambiguous_mapped_signal_count": 0
+    "rejected_matching_occurrences": 13,
+    "ambiguous_mapped_signal_count": 1
    }
   ],
   "latest": {
-   "at": "2027-01-01T02:12:06+00:00",
-   "mapped_articles": 856,
-   "geographic_signals": 435,
-   "feeds_ok": 170,
+   "at": "2027-01-01T09:50:45+00:00",
+   "mapped_articles": 817,
+   "geographic_signals": 425,
+   "feeds_ok": 169,
    "feeds_attempted": 173,
-   "rejected_matching_occurrences": 14,
-   "ambiguous_mapped_signal_count": 0
+   "rejected_matching_occurrences": 13,
+   "ambiguous_mapped_signal_count": 1
   },
   "recent_change": {
-   "baseline_at": "2027-01-01T02:12:06+00:00",
+   "baseline_at": "2027-01-01T09:50:45+00:00",
    "geographic_signals_delta": 0,
    "rejected_occurrences_delta": 0,
    "feed_successes_delta": 0
   },
   "rejected_place_labels_in_examples": {
    "Union": 12,
-   "Rubio": 1,
-   "David": 1
+   "Rubio": 1
   },
-  "ambiguous_mapped_review": [],
+  "ambiguous_mapped_review": [
+   {
+    "name": "Ontario",
+    "category": "community",
+    "sampled_article_count": 1,
+    "review_reason": "ambiguous_place_name_needs_manual_review"
+   }
+  ],
   "limitations": [
    "This report flags possible mistakes; flags are not proven errors.",
    "Repeated RSS items may inflate rejected matching occurrences.",
