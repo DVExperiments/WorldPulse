@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "release": "v2.4D.19.2",
- "updated_at": "2027-01-01T23:51:17.134115+00:00",
+ "updated_at": "2027-01-02T06:30:02.061248+00:00",
  "mode": "observation_and_offline_drills",
  "feed_outcomes": {
   "aggregator": {
    "total": 121,
-   "successful_nonempty": 111,
-   "successful_empty": 10,
+   "successful_nonempty": 112,
+   "successful_empty": 9,
    "transport_failure": 0,
    "unknown_item_count": 0,
    "unknown_status": 0,
@@ -20,7 +20,6 @@
     "google/environment/AU",
     "google/environment/NG",
     "google/environment/CA",
-    "google/environment/BR",
     "google/society/BR"
    ],
    "failure_samples": []
@@ -35,11 +34,11 @@
    "empty_samples": [],
    "failure_samples": [
     {
-     "source": "direct/RNZ World",
+     "source": "direct/CBC World",
      "error": ""
     },
     {
-     "source": "direct/CBC World",
+     "source": "direct/UN News",
      "error": ""
     },
     {
@@ -103,7 +102,7 @@
     "google_successful_empty": 0
    }
   ],
-  "frozen_snapshot_fingerprint": "9c48381c4e01e7afb5dffea700c1f9474f358d0d564e3acbfff4333136ca2670",
+  "frozen_snapshot_fingerprint": "b9db3314c61ecca5aa94e506fc4c4ad7dc8fcfdb442b23fa66fa7e05a7fbeb3f",
   "note": "Synthetic in-memory scenarios confirm gate decisions and snapshot immutability; they do not simulate network fetches, GitHub commits, or guarantee future source availability."
  },
  "limits": [
