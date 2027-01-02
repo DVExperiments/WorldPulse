@@ -1,131 +1,164 @@
 {
  "schema": 1,
- "updated_at": "2027-01-02T06:30:02.061248+00:00",
+ "updated_at": "2027-01-02T14:05:36.252426+00:00",
  "feeds_total": 173,
- "feeds_ok": 170,
+ "feeds_ok": 169,
  "feeds_failed": [
+  "direct/France24",
   "direct/CBC World",
-  "direct/UN News",
+  "direct/France24 FR",
   "direct/DW Español"
  ],
  "google_feeds_by_region": {
   "US": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 141
+   "mapped_pre_dedupe": 140
   },
   "GB": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 128
+   "mapped_pre_dedupe": 140
   },
   "IN": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 140
+   "mapped_pre_dedupe": 132
   },
   "AU": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 126
+   "mapped_pre_dedupe": 139
   },
   "ZA": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 143
+   "mapped_pre_dedupe": 139
   },
   "NG": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 126
+   "mapped_pre_dedupe": 134
   },
   "PH": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 143
+   "mapped_pre_dedupe": 142
   },
   "CA": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 123
+   "mapped_pre_dedupe": 138
   },
   "BR": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 69
+   "mapped_pre_dedupe": 86
   },
   "MX": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 260
+   "mapped_pre_dedupe": 259
   },
   "KE": {
    "total": 11,
    "ok": 11,
-   "mapped_pre_dedupe": 141
+   "mapped_pre_dedupe": 140
   }
  },
  "mapped_articles_by_category": {
-  "conflict": 146,
-  "education": 92,
-  "economy": 82,
-  "community": 203,
-  "science": 44,
-  "hazards": 23,
-  "politics": 64,
-  "health": 82,
-  "environment": 46,
+  "conflict": 161,
+  "education": 103,
+  "community": 146,
+  "economy": 83,
+  "science": 43,
+  "hazards": 16,
+  "health": 78,
   "society": 24,
-  "rights": 4
+  "environment": 47,
+  "politics": 74,
+  "rights": 5
  },
  "mapped_articles_by_location_precision": {
-  "country": 513,
-  "place": 293,
-  "region": 4
+  "country": 499,
+  "place": 270,
+  "region": 11
  },
  "location_evidence_counts": {
-  "headline": 668,
-  "description": 142
+  "headline": 649,
+  "description": 131
  },
  "geographic_quadrants": {
-  "NE": 493,
-  "NW": 203,
-  "SE": 57,
-  "SW": 57
+  "NE": 470,
+  "NW": 197,
+  "SE": 54,
+  "SW": 59
  },
- "geo_signal_count": 368,
- "mapped_total": 810,
+ "geo_signal_count": 356,
+ "mapped_total": 780,
  "geo_match_rate_note": "Do not divide mapped records by total fetched: repeat entries, missing timestamps and expired items distort the rate.",
- "unmapped_sample_count": 1501,
- "unmapped_distinct_titles": 615,
+ "unmapped_sample_count": 1397,
+ "unmapped_distinct_titles": 604,
  "unmapped_by_feed": {
-  "Google News MX": 167,
-  "Google News PH": 164,
-  "Google News US": 160,
-  "Google News KE": 156,
-  "Google News ZA": 154,
-  "Google News IN": 153,
-  "Google News BR": 109,
-  "Google News CA": 92,
-  "Google News AU": 88,
-  "Google News NG": 88,
-  "Google News GB": 87,
+  "Google News MX": 159,
+  "Google News PH": 150,
+  "Google News ZA": 148,
+  "Google News US": 145,
+  "Google News IN": 143,
+  "Google News KE": 141,
+  "Google News BR": 110,
+  "Google News NG": 90,
+  "Google News CA": 88,
+  "Google News AU": 84,
+  "Google News GB": 83,
   "ABC Australia": 13,
-  "RNZ National": 11,
-  "France24 FR": 7,
-  "BBC Science": 6,
-  "BBC Business": 6,
-  "France24 ES": 6,
-  "BBC World": 4
+  "The Guardian World": 7,
+  "RNZ National": 7,
+  "BBC World": 5,
+  "BBC Science": 4,
+  "France24 ES": 4,
+  "DW World": 2
  },
  "unmapped_examples": [
   {
-   "title": "Health for All in 2026",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pTUdmZGdUR0h4alNvZ3FxX1AzNzEtcG9OTTZPMS1Ma1gwWENLYkl6dDJLMTltYkNwMlpsNUNiNm9tUzhWQmZ2NFRLT2wyYmI0RE5hR1VlZU0ySm50ckNrSDAzXy1HOW1K?oc=5",
-   "publisher": "www.pib.gov.in",
+   "title": "The state Of American healthcare in 2026: The growing divide between medical innovation and access to care",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbnFSamVkZHFoMjJyeWhISWJtODYzbWNicWZ1NGYzQ3EzMzIwUlI3VWYtWFFERXZtc0tYZ3B3a1pRal90aW5ZLWdlcl9YVWgzY2tWbVJ5d2tDdXpCZUx5eGNYS29oU2JXUmJRT2JCelNXOWpiblhhcjZSc2RYVmtfQlppX3A5bExwVWlEclZBeW5vMDFxWTNn?oc=5",
+   "publisher": "The American Bazaar",
+   "feed_occurrences": 9,
+   "feed_count": 9,
+   "description_excerpt": " The state Of American healthcare in 2026: The growing divide between medical innovation and access to care    The American Bazaar "
+  },
+  {
+   "title": "UAE announces distance learning from January 4 for schools and universities",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbm1HUm5kMmVDd3pVZnVZLW5Ld0JweGstZTlyODctZVpIZzhrdW5HdUxNWDkxdTZIb3QyTGFjaGpLVUwyZjk2Z3RtYmZlbkZmbmJEeElXTE13TTNkVjNnUDRsVTdWd2FfOTAxMl85Ykx6S3l6T1ZxZzY5bmtBbV80TzBWb1RtWnhvMm90MTFER2txeGdET0I4cVBIcXZoRmhTOW9uYWV2anp5OE9wSzFhZ0NYclBWX2s0VlHSAcwBQVVfeXFMUGZLdXBmcDNsWXl3bHNuU3p5cXVZRDd3SnhQX29HZWdjOElpQm1ZT0xPVUNZcG9WdjhLaDA0VTdsLS1ycFVCX1NtRElvYmhPS0JpZnpTNmlJeC1oYXZCdDA5ZkVwQXRPcDUxWl96clVfc1BJNnplVktraWMwdUNXaUl2NlRCV01GVDNBRUlEOHExVnZKWjNYS0VrWWVQak5sTmlaaDNNZVJDTnhjVURhaV9nZTI4aHI2OTJqRDN6bTZyRkVTZllzdXBDMWFo?oc=5",
+   "publisher": "Gulf News",
+   "feed_occurrences": 9,
+   "feed_count": 9,
+   "description_excerpt": " UAE announces distance learning from January 4 for schools and universities    Gulf News "
+  },
+  {
+   "title": "Ten challenges before Indian economy in 2027 as growth faces inflation and other hurdles",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGIyc0hsVWVnZHBnUkVFS0I5VGFJaFc3cTRWWHhibXNqR1EyUEt0ZDRJWi1iVGhScXRzTFlLTUFDTDNKWmFCd1dKR0U4MXZvWndhdWwwWnJIbHRnWlZFY1YzQ3M3UUxCbXlZQWdZX0RkWFFseDFXYWVmNS1DeUNESzJNcjNnU0QyTzdVZG1DMkpnUGM1R0RYWEFnVjQwRWpDb2Z0WHY5bTE0VllwTi1DNEhMazJTbm84cnBrVVlPcjAzVkxlT3I5WDR1UWlZbVdLSUJKbjd4RU9TSlM5OXpxYjFXY9IB6AFBVV95cUxNVEo5WGtHYVJXLUY4QTNXWTJCN1NnN01famRrNnRvTExyYloxWUVHVlJmTEpFVjB0OERGZTFoUGFxbGg4NUxVRWVIOXhPZWVqZ1FvazFuVFZZXzRuc0EzM1dwNDdhTl8zckhvem16RVZHbHRSaHotMlNyS0p2RXRqQURGUUhmcEVhSzNLTlFPaFhHbi05aXNndE5yQ2NHWFhnN2FSVGJYSGdpUy1rZUt4cUJ1ZzhGZUIyTzhabHNEXzZ6QlpRQ21SMk1vYUxMYTJweUZTRWZDbDViRFFQZDh2YlNZOFp6Zl9E?oc=5",
+   "publisher": "bfsi.economictimes.indiatimes.com",
+   "feed_occurrences": 9,
+   "feed_count": 9,
+   "description_excerpt": " Ten challenges before Indian economy in 2027 as growth faces inflation and other hurdles    bfsi.economictimes.indiatimes.com "
+  },
+  {
+   "title": "2027 academic year: Millions of learners from PP1 to university wait for Ruto’s free education promise",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUHA0Ymx0QThldXhsZVhPVFZBVVFmR1RuUXJ0S09ZcmlJczR1YU9GbFZHcWxybFVVbzBpZHRpVGlMR0FlWWF4WjFGVkVFVUdyM1pQRjNLMFZMSnZscEZYcDhXN1hldnpLbnNxeVd2dmlsRGt6N3NidXZINl9USGpOSmtqMk9uVUxPRGZqZnlTWnBBWExpRUtESE14MEtrNFRja1k3SVNHSU9ONEJiQXBrQVV3X2RDc3V5dVUyeThjNnVwWmhxNi1kbmpiTnpMQUktZUhZ?oc=5",
+   "publisher": "People Daily",
    "feed_occurrences": 8,
    "feed_count": 8,
-   "description_excerpt": " Health for All in 2026    www.pib.gov.in "
+   "description_excerpt": " 2027 academic year: Millions of learners from PP1 to university wait for Ruto’s free education promise    People Daily "
+  },
+  {
+   "title": "UAE Moves Schools and Universities to Online Learning",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xVjNUdkdTNjl0aHRwc0tvOFBKSXFHUTBGWTZZYnBhN01udjJ5dWpwNFNYTW5JYm10dDEzeWFrN0czaFJiRkp1dWNTSF8tWWpLbW1yY1ZfMjZlSnNLQmc?oc=5",
+   "publisher": "bsinews.id",
+   "feed_occurrences": 7,
+   "feed_count": 7,
+   "description_excerpt": " UAE Moves Schools and Universities to Online Learning    bsinews.id "
   },
   {
    "title": "Persons With Mental Illness Struggle To Find Community Living Options",
@@ -136,44 +169,12 @@
    "description_excerpt": " Persons With Mental Illness Struggle To Find Community Living Options    IndiaSpend "
   },
   {
-   "title": "Rapid developments in wiretapping scandal: Opposition ready to \"dissolve\" Parliament - Androulakis' shock plan",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONklxd2dNMnhjLUtCQnVVZkVNS202SHBucVZCV3E3LXBnNFBINl8yWWs5LVd0QnhFLVQtRkZhcFNGc2FlQWRBZUswdW5YVUtWcXZZOXU4d2pJRGpQbjNUMmNPc0I2cmhrY09TWDBzTGJlb1piTVBVcURmZDBzTXgza0JNMlJ1VjlWaVMwNHlpdjhWcDRuVzBOaTNINUV0TmJlUEU4NXBRWUNIbl9pOXBSNmdhdDlmYlhxUTFTVTBjd2NLX2hCanIzVnd6amMxQjMtakoyYjdyemJ1TGhHUEZONFZUV2l5UjBzQldKbzdsLWZzSFNDZ0FTXzV4RUNtZjM5Z1JRNFZ5ZzR2clU?oc=5",
-   "publisher": "bankingnews.gr",
-   "feed_occurrences": 10,
-   "feed_count": 5,
-   "description_excerpt": " Rapid developments in wiretapping scandal: Opposition ready to \"dissolve\" Parliament - Androulakis' shock plan    bankingnews.gr "
-  },
-  {
-   "title": "How to grow a private college? These schools are doubling down on what's in demand.",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTnFUNFI4cE85OUZDQThQeWVNQTRMajJWc0hUdEtUOV9lNnR6NmpwSUdoN0lFMmFvUERZT2dKNVFPTWxNSGxLVmdzVTU3N1hSb1BFUU53QmFFUXptWk12TUV6WmhTYnlfc09IX1hDMTBKWkM4VUdPdkNIZ0ZGR3BCd0hBbTd4MXJsaVdMQmt4LUEwc1FqWGctdzJ1Tk1xMEMzZ2JEZE01SlRhYnc?oc=5",
-   "publisher": "The Business Journals",
-   "feed_occurrences": 10,
-   "feed_count": 5,
-   "description_excerpt": " How to grow a private college? These schools are doubling down on what's in demand.    The Business Journals "
-  },
-  {
-   "title": "Untangling the German election process",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GR196MnNJWXVmTEdhN01iMTl0TnlmOXhoaWxYdFY0QjVhaE5FYUpkRmcwV0FkRTl4dURnVDI5Z19hc3NzOWg5V0dodFRwVVNSQmQtYWpDTWlMd0x6TjJVdUZJMjNQMzTSAWdBVV95cUxORUFOM3ZBb3ZzdTVQQnYxdnFIbXd2cjdxZnM2ZWZ3azFHSFZmS1pSQWk1RHZCNG1sSFdzYUoyUkNvSzB4ZGp6WDFkWDR1ZlZDMkxWdlBZSklRQ1RHM2plbVpxRGpDcWpZ?oc=5",
-   "publisher": "DW.com",
+   "title": "2027, a pivotal election year that could radically alter Europe's face",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWVF0MmpJOUpIVHU5SzFFMkZvcTI3b3h1bW5nZXBmc2lEeHg4SW1HVW9IVE1JaUxEb2ZGeVJNM3NjcDdORm9RNUlxdXdyUnE5aXNEYndlaWxKMXZ1N3QzYzlMQkxpbXBkOG81WTZTczZqTXZkY0MzZW8yZzRJa3hiRDcwelJVTTBVZUUtN2tva25XaUtJcGpsdWhhelJMM3VtQ295ZTJsRUYzc2VjeGY4eHdSMExjN0ZqZjFvb2FTZG83UUxhRG5XS2xsVENzZm15VDdWU1FjTVFxdWs?oc=5",
+   "publisher": "Le Monde.fr",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Untangling the German election process    DW.com "
-  },
-  {
-   "title": "Outgoing Sánchez pushes EU budget showdown into new year",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKMlZsUjNRaVE1MGlQVFctVXJoc19yQ3ljd2lXUjBzVjVwNEk5a3VwSXJWaHYzMUpObXNNczJUeHFuQ1dwdUdoSjlrWHZzZmU0RVJzRHRjR1JZNlZtSVByMXhCSzd3aTZvTk50OW10ZFQ5anJTNW9WcXlZczhNQjA?oc=5",
-   "publisher": "EU Perspectives",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Outgoing Sánchez pushes EU budget showdown into new year    EU Perspectives "
-  },
-  {
-   "title": "French parliament passes 2027 budget as no-confidence measures fail",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FbllTV0hyellHVTFZX3JkejRFcTRhQXlxRjB3T0hqYWhmVGd5NWJXdVpVLUFWdlM3UW9DdUs4Qy1TQ2ZNQUEtVHhBYw?oc=5",
-   "publisher": "AFP.com",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " French parliament passes 2027 budget as no-confidence measures fail    AFP.com "
+   "description_excerpt": " 2027, a pivotal election year that could radically alter Europe's face    Le Monde.fr "
   },
   {
    "title": "How Consequential Was 2026 for Europe, Really?",
@@ -184,12 +185,20 @@
    "description_excerpt": " How Consequential Was 2026 for Europe, Really?    Hungarian Conservative "
   },
   {
-   "title": "From Oct. 7 survivors to a record number of women: 7 ways Knesset members stand out",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONVB5LW1JczVtUjB0dUJNVGFNajRKeHJxU0lJYk9oVmluV1N1NlBVamd5c09vWHZPenU0bTZWWUVIMzI2Z3ZGNzBSTUpDSjZMOW5qYUx5dUxhN2hybExFYmI3V0NSYjNxQ2NRUUxDWFc3T3ROUkU2TjJGNkM3X2JEWm50cTdjNkhUeHFYU2ZQVk5valpPbGZjNDZOd2ZMNFRONnRIeE1IZFFmZGN5ZW9QejR2UHA1cENFeTI5a3g4Zw?oc=5",
-   "publisher": "The Forward",
+   "title": "Outgoing Sánchez pushes EU budget showdown into new year",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKMlZsUjNRaVE1MGlQVFctVXJoc19yQ3ljd2lXUjBzVjVwNEk5a3VwSXJWaHYzMUpObXNNczJUeHFuQ1dwdUdoSjlrWHZzZmU0RVJzRHRjR1JZNlZtSVByMXhCSzd3aTZvTk50OW10ZFQ5anJTNW9WcXlZczhNQjA?oc=5",
+   "publisher": "EU Perspectives",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " From Oct. 7 survivors to a record number of women: 7 ways Knesset members stand out    The Forward "
+   "description_excerpt": " Outgoing Sánchez pushes EU budget showdown into new year    EU Perspectives "
+  },
+  {
+   "title": "Branden Leslie reviews 2026 parliament work and priorities",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMHZFRHRsdURpNVlZbXFnaFd4aXV3eUFCQWwyYlEyZjNfbFpkOXhpLTNqQzNFR2Q4VE5xclJvYzNCeUJuUlNxWlNBRjRpWnlpZGxLSEtlV3RrZ0FFUjE0dy0tZjR6OS1yV3NIVVBhcTB5SVViTks5aWUyaTFnbW1BcUFZc3p5NkV2ZDNNcUdJbEpWNS1iRmtJNUk5ei1NWWdC?oc=5",
+   "publisher": "PembinaValleyOnline",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Branden Leslie reviews 2026 parliament work and priorities    PembinaValleyOnline "
   },
   {
    "title": "Premier: Government Will Block Attempts to Influence Election from Abroad",
@@ -200,28 +209,20 @@
    "description_excerpt": " Premier: Government Will Block Attempts to Influence Election from Abroad    TASR "
   },
   {
+   "title": "Irene Campbell calls for urgent ban on trophy hunting imports, citing ‘massively disappointing’ delay",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV0MyaUFuUVk5LVB5N2x3WlZMRVkza2xJMm9FOTk4Rm9lMEZsU2I1bHBzaXByRnJEckliczBRRHZoT2FwdnZSbVFxRFhvWjA3NlRuVXVwUlZvS2JJN0VLc3Y4YWMwbHQwSFhnWlU1QmZiaEJUOE5kYlJwUmZJb2NQTTU2WVpzVVk2SU04eC1YdmdmazNDbmFvMm5rajhCSm54bExTUEYwM0xfanFpcWNETkpxNl9YZU40ak5sVnZnU2VMVVVJaXc?oc=5",
+   "publisher": "www.labourhome.co.uk",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Irene Campbell calls for urgent ban on trophy hunting imports, citing ‘massively disappointing’ delay    www.labourhome.co.uk "
+  },
+  {
    "title": "The Rakyat Are Not Stupid: Decoding the \"126 vs. GE16\" Political Noise",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR3piUUhKR1N1UnlDNEY5OFUxYTB2REFEQVRHUC1xRXVWVlQxNTd4blVyRVpjaHlNa1g4dTlVcjBPeVg3NmRnZ20tWlFKSnB2YWhCdE5BWE9UQXNYeWZOTG54TWpXLUhvVHl3TDRkSjlULTFIWEpPcGNqMVhWdzNJTHJrZTNuQ2lNNjE4UWUtSDlrOVVfQ1ZmQ1hSeGU4S2o5OFNXOGtuaER6QjA?oc=5",
    "publisher": "Newswav",
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " The Rakyat Are Not Stupid: Decoding the \"126 vs. GE16\" Political Noise    Newswav "
-  },
-  {
-   "title": "How Europe’s march to the right could shape 2027",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZUdyaGJFY0thUGREOEJrTlpUN1NlT1I2SkVlT1RVYTlWakNsaGthZ0toTEFGc1QzT2l1RjlibFNfVHRRcFJydDkzcVpiWFN2LUhCNFZRUzJyUkFkSFJBZU1abk1kUjBBTHotMFV6SDVJRnJFc3llQ3F4SVZoOXVnTjduWTdTUzk1N0pMeGZPVk1jTk1SQy1jbWtYamgtb0NjTXcxVUowQXp2Mk1iQ3c?oc=5",
-   "publisher": "The Independent",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " How Europe’s march to the right could shape 2027    The Independent "
-  },
-  {
-   "title": "Wales' 2026 political earthquake started in Caerphilly",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EdjVKbXFyVjZfaFhMZDFYeUFQd0ZsRU9qTmN4VHdWaWZHdDJTMmJfM1h6a09rcHNMLWJYMXJkaUJkd0lFTTU3dDB3WThPdWM3NllIcms3MnkyVUE?oc=5",
-   "publisher": "BBC",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Wales' 2026 political earthquake started in Caerphilly    BBC "
   },
   {
    "title": "Uncertain election date: the President of the Republic awaits Meloni. No to caretaker governments",
@@ -232,12 +233,12 @@
    "description_excerpt": " Uncertain election date: the President of the Republic awaits Meloni. No to caretaker governments    la Repubblica "
   },
   {
-   "title": "Netanyahu draws accusations of incitement - The Arkansas Democrat-Gazette",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0U2MnRtdGMyR2NYUVVQQW9tV2V2Z2oydHYwd0hLdlZfT2JJV1R1bVJsYm53ODA2TFg4QzNEZ2FoemhjS19OZlR5Um01Y1MwLXlXVGxWQjZSVDhZLThDR2tyUEJ3VkRiVVhNbElBeUxhMDI0aEctUzVMZXdsZ3cyNXRMVWpoaElwZkpxaWExY3ByVnRJ?oc=5",
-   "publisher": "The Arkansas Democrat-Gazette",
+   "title": "Longer presidential terms will not solve governance problems – Bright Simons",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaXgxclhhS3JIaEpiWEZELTdadVJETjBGQWdRWERJVHEyeUFjc3phVkJ2TjRxZjJLYUhsM25HV3NaTzNTS0QyLU1uQzVHQjFVdE1BZy1uVHkzTXhtcW10T1RmOGNZM1czQ0JEV2YxQ2lVYmNiUVpvNDdOdmhFbXNwWE42Z3czZlhWUzRwSGpTUV8zUjNhcVVSMGw5aWZxY0Z3OWc5SUpR?oc=5",
+   "publisher": "MyJoyOnline",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Netanyahu draws accusations of incitement    The Arkansas Democrat-Gazette "
+   "description_excerpt": " Longer presidential terms will not solve governance problems – Bright Simons    MyJoyOnline "
   },
   {
    "title": "What Šoškić’s government’s economic programme will look like: liberal course tested by social promises",
@@ -256,12 +257,12 @@
    "description_excerpt": " Jamaat seeks to keep pressure on govt ahead of parliament session    Prothom Alo English "
   },
   {
-   "title": "2026 LGBTQ rights update: Bright spots in Europe despite far-right upsurge",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOXlkT3lscW1VZ2ExRDRENHFFS2lOOFpTMzYtSTNWSG8ycktteWc3b05ZM3FIZkRPY3p3YkF0cXdGR3U2VWFnbjkxbUEzZ19iWWw1dTdBeFlXS01wY2FOX0tIOGFLc3huWElicEw4b1JZd3VZa0w3YjVPb292bWFNTk9DbThfb3BpLTNGMU0xUWpiS2tRUUdmcWpLNVZzVzVna2E2WlVqUnM2UQ?oc=5",
-   "publisher": "Erasing 76 Crimes",
+   "title": "Parliamentary Affairs Minister describes Winter Session as productive and beneficial",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTVVWXdsZWRwc3MxVDhfYVI5M0dKaWxLQWVBNlpoanFMODdhSjNrZ2JYMDB3alE2a0Q3cVZoYllfc0FZdVZ3cFVUcE5DS0h4S2tfSmpTMjVwY29PNHI0QWRuRmFzNXVnNDZFV1JPWTB5Y05GdXFQWHM1Vk9CRlkwc3VJTFNLTHlzRjJnNC1PWGRIX1c3UGtVZFNLT2ZDRWgzb1Zhc1VBLWVXaEJ3X3dZ?oc=5",
+   "publisher": "News On AIR",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " 2026 LGBTQ rights update: Bright spots in Europe despite far-right upsurge    Erasing 76 Crimes "
+   "description_excerpt": " Parliamentary Affairs Minister describes Winter Session as productive and beneficial    News On AIR "
   },
   {
    "title": "Nik Đeljošaj for \"Vijesti\": To the EU and through the transitional government:",
@@ -272,38 +273,6 @@
    "description_excerpt": " Nik Đeljošaj for \"Vijesti\": To the EU and through the transitional government:    vijesti.me "
   },
   {
-   "title": "Žugić is back at the helm of Žabljak, DPS accuses the government of violating procedure",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTGNhalNaYjlwVWY2aVEwMFEwalFrQ1dKcWdubllLdEJ3QThTRmpOT2E0eFc3VFVRODkzVENpY3VramthQzRaWUU0eUxtSHJ5ekF0QklfeXQ4al9LN2VxZllWZ0h5UE9Wc1RfeTBzVUczTF9Ib1NIczdvTnRlVzVpcExVRzlldDBKS29lT1RmLWxyeU5wS3BLdGZudmlMTTVOYjFVZ2NHdFhGcHNadERFbXJsa29RMGVYb3hIRTFxSdIBvwFBVV95cUxPTGNhalNaYjlwVWY2aVEwMFEwalFrQ1dKcWdubllLdEJ3QThTRmpOT2E0eFc3VFVRODkzVENpY3VramthQzRaWUU0eUxtSHJ5ekF0QklfeXQ4al9LN2VxZllWZ0h5UE9Wc1RfeTBzVUczTF9Ib1NIczdvTnRlVzVpcExVRzlldDBKS29lT1RmLWxyeU5wS3BLdGZudmlMTTVOYjFVZ2NHdFhGcHNadERFbXJsa29RMGVYb3hIRTFxSQ?oc=5",
-   "publisher": "vijesti.me",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Žugić is back at the helm of Žabljak, DPS accuses the government of violating procedure    vijesti.me "
-  },
-  {
-   "title": "“The synchronisation of elections may enhance administrative efficiency but raises fundamental questions concerning parliamentary accountability and federalism.” Critically examine",
-   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQTmk1VEZkM3VYb1J3QzUtTHJoLU1vZ1hFa19TSWVYN1RnbDZvYkwtQ1hqckZJZGM1dmZIY1ZBUG9IZmJTZTBDN1B2clZIMlZiRW93dXA4ZVdtVTE4b2tuR3dUbGt6N09aSGlzeEQ4ckxldklTbGdqUEo4eTZEdUU5TDBrT1VpdVNtUngyb2w3Q1U2eGF0ZUZ2cm5CMmVfZmNGYkxNLXpURUpJYlJKX0djQnRlOTJBVkRMbzlyLXo0clBSazZCd0hFYUc2Z1BlNmRKN1Q3eE4yUTQyWHJ2cXZpUXdGRU12VHA3amR0T3o0TXBIQ0ZXWGJhUTJVZUdHOVRhWjNGb2pnWUhyMVNtZ1RvbGgtSzhIR0NVQkYzNURKQy1Wcko1RHlISTRSWmZlVkJjM2hSS3JLYlc5Uzk2dW9Fa3E0ZXRJdw?oc=5",
-   "publisher": "INSIGHTS IAS",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " “The synchronisation of elections may enhance administrative efficiency but raises fundamental questions concerning parliamentary accountability and federalism"
-  },
-  {
-   "title": "One Nation One Election: Next major item on government’s agenda for 2027",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVWg5VVlKVld4NWFKTlZYTmcxRFh2YlR2aGJDZFJoYW9lS2xIb0RubzJ2RkFybGx3Yl83Zjl6cGk4LU96aDJkWFNsZDhvbzMwb0dXTXUtR1RmenBFNmlYQjZab1psazdBRk5rWDYwNVIweTJ6TzZ4ZEF0UFJXaEttVmxvejJqNTM3dUN2VHRvVmhISUdUaE8xZEFYNHZMWUNVZms3NDBTR3k0UHJQaW1oY1BCQll4RkhjaUQtV2JR0gHDAUFVX3lxTE9CTFQzOVN4VzRWRk0za2Fia0ZHWEhRZmpMNzBoWVI5YjB6ay1WbUI3MEFZNlhvR1YtZXUybE81RjRYNFY0WjdiNDNnd29sVDhlaW9HanFDN0c5NE5IbFhPNmVHSEZWNGc0b1dQV0V2dFp6Z21BZXoxZDY5NnIyTDFjSS1tdVJOLTBYR0c4M0wtSTJCQWducU5JNEJBRzlSZURaVmdaVlh4RTg0T3N3M1pWRGhYcXRzNmxrNHdrWTk5aXk1RQ?oc=5",
-   "publisher": "The Statesman",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " One Nation One Election: Next major item on government’s agenda for 2027    The Statesman "
-  },
-  {
-   "title": "Gasoline and diesel in January 2027: how much it will cost to fill up the tank after the review of the discounts",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVzFIVzJPVXV3NXBWUG9oZEpldmlrRzdjTmZoa29fcG5WZ1BlaUh0N1dvNUl6WUtmYmZlaDFTWmkwblRGMHJvNzc1SUpqRmU2ZVpuNzJkMnM0RHJndFJqYTQ2dnh0a0x3V3BMd1ZWZGpGNHJMLXB6ZS04Q3M3UTJqeDFfWTBmTEJUcGfSAY8BQVVfeXFMTktVa1dDdFdUYzhxUTBIX0FxcV9hVDVqNVZVRlM3eXZLcVRiUWNsN05RTE92a1NibENtUzJyVkgxTWxjUWJxaXVKRFRpQXR6MlA0MWZrVjRUVWVSamlIdldsSW1faU90eTRNUTNUM295MFA3LXprcEVianRwbmlBSlRiaDhiYkVNdU5HdHdzTzQ?oc=5",
-   "publisher": "Demócrata",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Gasoline and diesel in January 2027: how much it will cost to fill up the tank after the review of the discounts    Demócrata "
-  },
-  {
    "title": "Cabinet papers show 2011 was a year of winning a majority but with prospects of industrial action",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTEZXTUFwSkVmQ0FLTjlKTFVuaEY3UVhkM1ZRNnh1S1gxWkRtOTJSeFUtT0VGcVRZczNLd0FMcGp5eVVXTUZ5WkowcXp5VHFzT0Q5cjB2b21Ya0szNHFLWHo2aGxYMU1zeXFUV0VvYjFlQkVhQUk1VlRuM2Jfb2JmNTZnOE1jQ0ZibFc3alFvcEdpYklnOC1reUFmUmtPY0I2NUhHeW41T2lNaGFOLTE0SUtIMDRKUFBZWkJSOG5XYkktOFVZWk1j?oc=5",
    "publisher": "Deadline News",
@@ -312,44 +281,12 @@
    "description_excerpt": " Cabinet papers show 2011 was a year of winning a majority but with prospects of industrial action    Deadline News "
   },
   {
-   "title": "Council participation “key” to good governance in 2027 - Augusta-Margaret River Times",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZjNUekNUc3RDVDY3eWduelNKUjNzeEFDY1JiaU4tU0RZU0NuMThDRkpRZ2UzSTZwWGZ3dUFPbldwM2JRUENIVU1ScVFyZG9lZXRKYktfbkIxVU5tMWxSZmNPNlF0WTlBTFBaUlhzQ1MyeFgxUjdyVmdIblVreVFaUWI1ajlLVUJaWjZWeTUtWG5YR0RfOGl2bV9lX3YyVFo1bjlOZ0MwVDUxaExZbnRGbjlreS1rUmtzU3ROOUZwcVJ3NDg?oc=5",
-   "publisher": "Augusta-Margaret River Times",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Council participation “key” to good governance in 2027    Augusta-Margaret River Times "
-  },
-  {
-   "title": "The 2006 Liberal leadership saga just got reignited",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZFRMXzlXVk1qdi1hOXE2RkpfcEFQRVpMU3hOYmVEOWNjT0dQSnh2VElBZzEwQ3p4U1ppYnNGUF9sVDRTUmo1aWxtVE5qcFY2MUdyV1RtVFBoMHlRNncwYTdVNGEwN25HYlFVWWwtTjZRak5wV2J4MEowME5yYlZkanIwZFBSUjlwNTdpaFl4bF8zUVRiXzB1eE5GTzNUTmVpVlhvemkwN1Q1cmJLaXNDRnJPVV96YlU2bGJDR2VFd2w5SHM4aGFtRXBmVjNneWt0T2VMOFRySTFWaURfUXZydWFtekhFbjF3aVZVei04RDFMQ1d6YTd6VlNmc1R5aGg3aTYyUQ?oc=5",
-   "publisher": "The Australian",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " The 2006 Liberal leadership saga just got reignited    The Australian "
-  },
-  {
-   "title": "Civil Groups Urge Anwar To Serve Full Term, Let EC Set Tentative GE16 Date",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUWx0VU44X3prcl9mbW5qRThRYWIyVEhibnhSdEdrS000TVBzRXBVRkpWU0JlcEJpdXNLUElRV0daYVhDQmlDRW9wMF81TG14VDJaTm11SlNvZTJVemFKbXNCX3p2dGxka294XzIwSVh5bmJsaE1WZFFlM05ZSXdkVXQyZlczaU14bUJVOTZmR3Y2a3ViWjJSRWExT1lvRjI4QmJQNU5WSXdUYk5x?oc=5",
-   "publisher": "PenangToday",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Civil Groups Urge Anwar To Serve Full Term, Let EC Set Tentative GE16 Date    PenangToday "
-  },
-  {
    "title": "Essex Faces Major Political Tests and Council Reforms in 2027",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyc2R3Nld0UGdia29CN2w4SlVrU3Y2N2JhRTVzalNabU1hWWd1ZWNDMERkQmtiSUFKSTVIYTd2UmdDNEd4Z1JhZFhWNUsyU04xWmRkbVhQc1FmdTE0bkpGX2Ztdkh5RTM5Vk45SQ?oc=5",
    "publisher": "cwibc.co.id",
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " Essex Faces Major Political Tests and Council Reforms in 2027    cwibc.co.id "
-  },
-  {
-   "title": "Nishant Kumar will lead JD(U) in future, says party chief Sanjay Jha",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSUd1TFAxMEF5VVp6di1EZVh3cklsZ21RcHNVQndGSmpfcXR3RFBjMzQwTDNuTkxqMjIxNEZVREs0RUVLVVktbHZUUjdDVzB1UGswM1ZJTE9QX0hkSnVTWUFITUYzZURXbXZTWHY5cFh6X0JsQlNmbVRIZ0M5c25QcGxzOWFCMXJ2ZERLQlpVaVR1d0JXRV9pd2dnZHRRWVZEX1F1b2JHZzJUUW4ySFZja2xPdS1NNm1iSG5Yb3FWNUzSAc4BQVVfeXFMTk9YRzlwQmtiNDhIX0NxQVY3bHZtMXUteEhBemtiUmRJMWktV1NYbG5wR1dDZkdVNTBYdFZZdG13UWZONFdmYWV5N1VCRHFMY0NqRDJ6RXBKQ2thWmdaZkNkdDM5WHVHQXoyendvZC0wMEhhQ011a0ZNQVhMTHBxZlRmcEtnQXA0N1JnZ1Y2ZmVZNVFZeWtnSEQwQVRyM2NLWk9qWTFIM1EyR041N1dmLWVabnpwaDFHSUk2WXFBY2JrZXZjNjVNNEd1Tk5YYWc?oc=5",
-   "publisher": "The New Indian Express",
-   "feed_occurrences": 5,
-   "feed_count": 5,
-   "description_excerpt": " Nishant Kumar will lead JD(U) in future, says party chief Sanjay Jha    The New Indian Express "
   },
   {
    "title": "OPINION: Turkey’s decaying regime is beyond repair",
@@ -368,20 +305,20 @@
    "description_excerpt": " Essex Faces Major Political Decisions and Elections in 2027    BeritaJejaring.co.id "
   },
   {
-   "title": "2027, Europe’s year of reckoning: seven nations vote as the technocrats hold their breath",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSndmcF9nVlpvaU51MlRtaGo4c3FkbDRrdzBoeWNWZ01XdkNhczBIdFJtNDhLcTlsTnlaN1FiU2NXVTd6UGxlQmt3c3Z6dU1TMFBEQTVjempKcXlzQnY1bGdBVlQ0SGI5QjVlTU5nWjJjMWhVY2Q2UGlmZ1dReEVjbWxma3l0dw?oc=5",
-   "publisher": "Il Politico Web",
+   "title": "A fish unique to one lake in Eastern Oregon finds a second home - Oregon Public Broadcasting",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04NDhOU083eU5fRkllQmhYZzl3Ul91NG1zb3JUTmRucGlnVklYem93b1ByRU8zTGh3MUVXcTY3M1V3dzk2aWgtTkVLUGVrSUtxcnhDT01RWWlCc0pDMHhkd2lZMmhud256ckNJQkJsUjFhVFdYT2hBYWZ3?oc=5",
+   "publisher": "Oregon Public Broadcasting - OPB",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " 2027, Europe’s year of reckoning: seven nations vote as the technocrats hold their breath    Il Politico Web "
+   "description_excerpt": " A fish unique to one lake in Eastern Oregon finds a second home    Oregon Public Broadcasting - OPB "
   },
   {
-   "title": "Ruto Pledges to Accept Defeat in 2027, Defends Record as Journalists Press Him on Economy, Police Abuses",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbWRsTkpSd1U2UHE5SmF5eklUM0lNdW9kS1hCVGgyTThjZnNTRXZRem9ZaWZNX3JvbFlLbWQ2UXFOLWtKQjJ5ZVJ1ZGVJYS14WXdYZm5yemxJcF96T1R4b0Z3OHA0M2wzOXBNOGhwSFJMWXI5VDVTNzFMZUVnTmxqbVR0YnR2ZjFhNnkzNV9od0J2UGkzS2Nxb3diNUxwWi03LTFuYW1jTVhwRFhFNjFoTHVSQjd3Ry1QbVl2TGpfbWlqOGs5RVNaZHd0aFNPRi05bXBYNDQ3aTNuaDNUWG9Gc0dNVQ?oc=5",
-   "publisher": "LiveNow Africa",
+   "title": "New Colorado laws impact outdoors, environment",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ta3lqY0pTM2ZFSUJobUY4VDVqWUV3a2NUbnk4OFZtQ3lPcUtoa1lKU3pUejA4VmYtQjk4d1dGbm9tRkRwejN0dGhDdUhJRUd6R09pcEU1cVQtcks5YXpPT3g3TkllZ212a0RrWWtTRVo5UFBWNnRLSg?oc=5",
+   "publisher": "Alamosa Citizen",
    "feed_occurrences": 5,
    "feed_count": 5,
-   "description_excerpt": " Ruto Pledges to Accept Defeat in 2027, Defends Record as Journalists Press Him on Economy, Police Abuses    LiveNow Africa "
+   "description_excerpt": " New Colorado laws impact outdoors, environment    Alamosa Citizen "
   },
   {
    "title": "Environmental Conservation Grants for Kenyan NGOs: Funding Opportunities for Wildlife Protection, Habitat Restoration and Community Conservation",
@@ -392,55 +329,119 @@
    "description_excerpt": " Environmental Conservation Grants for Kenyan NGOs: Funding Opportunities for Wildlife Protection, Habitat Restoration and Community Conservation    fundsforNGO"
   },
   {
+   "title": "Four new year wildlife walks in Lincolnshire",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1YkRQLWk4dEFWVVYzemtuM2Vpck1rNzJ5UTF2NlpXWmpqV2FCRFVoVHZfM3A1eVJ5RVhVUEtCSDFGMnEwLTRfNXRYYm1kSkkzWVBzNU52NzZkZDQ?oc=5",
+   "publisher": "BBC",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Four new year wildlife walks in Lincolnshire    BBC "
+  },
+  {
+   "title": "Project Cheetah",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTcTlyWVhROEFVZlNmYmEtS1BQYTFPaGlpbHJUdUZUeXd6Tl82QXdqcFFZVThpRE9hbWY0cXBRdTZfWXdJOUNiTmtOdzZaYWhsMnhuX2NhcnExaHBiQU5aUm9kd191enVJOGt2MzhR?oc=5",
+   "publisher": "INSIGHTS IAS",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Project Cheetah    INSIGHTS IAS "
+  },
+  {
    "title": "Ministry of Environment Introduces 2027 Environmental Calendar to Boost Public Awareness",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDRXNFFramtMMHJoQ0M3OFhTYzRaV2RsbmxMb241MTJGaUJfSUVnajR1bW1pcjlzVFNnZ2Yydkl3SEZQUUlOeDFub2kxVUNQVGdZQU1aTzZjYVphdnh3UDAxY0dvV3RZbTJBTS1lZE9vRDN2YnljQjZCNzFKQ1gzd3BoSk9HcGtFYkVvdEIzbVdKZG84VE1haUgyUnpadVR3c3hMcGh3dHJzX281X2pZc01uVnJUM1Z2dXFlbW9BRlg2dw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM3JpYkpRRHc5ZWdvcHNSdXpXcENEdWhtY1RZeG5oN25LeTZwdm1iVTZyVWJlT1Btc0ZnYVZGZE5yaUtvNkVhVUFLM19JNGZrbEE2YlhRcnRyMGdwWDVHeDFXRTJlbUVyZm5GVlRvRnpUNTMyRE5HUktNZHNJQlhraU0zR2JfV1E0X2FFeDBTcDNFYVZvRmpab3dZdkdmZmNCYkJ6WjlXTEJxT194dl95VmdjSTZFcHJzUS1DXzl1UXZRZlh1Ynlr?oc=5",
    "publisher": "Newsfirst",
    "feed_occurrences": 5,
    "feed_count": 5,
    "description_excerpt": " Ministry of Environment Introduces 2027 Environmental Calendar to Boost Public Awareness    Newsfirst "
+  },
+  {
+   "title": "Akshay Kumar turns tiger hunter, Bhumi Pednekar plays climate warrior in Priyadarshan's next - Mid-Day",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMjk4akJKXzN1Uk5TVGl1bWg2cTR2Z2JBUUgyQ29qSG1PT1hCNDlCbGZDRERucHRXanNudnBrV01zWk5FTm5BQzZ6dEh5a3dJa0o4d1ZTVnA3bjR4eEVWOHJTUGFXUUV0c2NXQjBwT3NjMW4zZ0lzUWExRU9JU25Bbk8zX2hzNndBS1NTdHdtNmRITGt6UVFvdzNXUHhKNWIxcEEybVF6UGI5OEdrdHhWU2dMSVc5R2xjM1RfZnhGOWYySWp3d0l2cV9DSVRnYzFGVUxKeU84RzJfMkZYWkh6NG0xNFRhQUdx?oc=5",
+   "publisher": "Mid-Day",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Akshay Kumar turns tiger hunter, Bhumi Pednekar plays climate warrior in Priyadarshan's next    Mid-Day "
+  },
+  {
+   "title": "Rare bird of prey manages successful breeding season at Cumbrian nature reserve",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR09lUHkzWkpOQ3pLcDJ2c0g4VW11ZmRzbkpBRWZnUGVzTmViUFJ1eHhZNEpnaTFuUlFDYVhMUmdzVmFQYXVYaU9sVi15MHpMSGRBR2R3T21nY2ZCWUNZNXIxa21Uazh3TWZ0NnZBOTNMOWRQeDc5Q3pJenlIQ21Wb0VVSHFJVFBpN3UyazYyckE2MDk3Unc?oc=5",
+   "publisher": "NW Mail",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Rare bird of prey manages successful breeding season at Cumbrian nature reserve    NW Mail "
+  },
+  {
+   "title": "Sibley Prairie escaped development, but fundraising continues to finish the job",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ2lET2Jadks5SEQ5UXVqWmowR2ZsNEllOEw5d3BvamVQMEFWamxEejJfR09qNGtBUFhWM1NwWEJNQ1lSbTREQy1wb0dnU2RhZDU3eGNrWGxUaWNhMGlhc1E2N3kyMlJ0b1RLTTRQbGhkeUZ5Zkk3Tk5KWWRpY0JjQmJyd1VZZWdsX0JBZ0NoYnRXc2thM0dmVU5Zak5NbWduemZuRV9Ca3djMmM2LThkbTRKWkpMekpUa1hVTnZfM3pSaFk?oc=5",
+   "publisher": "MLive.com",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Sibley Prairie escaped development, but fundraising continues to finish the job    MLive.com "
+  },
+  {
+   "title": "WWF highlights 2026 animal 'winners and losers'",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS2dZUVdzUklLWnhQaVZKQU5WbjFtSE9JN2NlbGZLUHluX2xIMDg0QS1aczVmWGtVUk5hS0IyaXAzenB4TkVUangxWl9BRjlsX1JQemlicV9HSXA0RjliZG5YQ2NLZm51dWU1MXpKYUlnLWYwbjZsTkZGeXhnNHdqLWxxZnY?oc=5",
+   "publisher": "DW.com",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " WWF highlights 2026 animal 'winners and losers'    DW.com "
+  },
+  {
+   "title": "Can Ladakh’s new wildlife safaris to spot snow leopards balance conservation and tourism?",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcXZ1ZmZqdWdxcXdDNzIxd2lid3NoMG1BakxEQ19CZl9ic3J6LXBqTlpKUU13T2xYQlpSY2RrbjNhbzF1R2g5VHEzM2UzSFNlb2xoUHBpYTh0aTAwM3BTZHZ3b0thcEFLNk45NXRlQWlNbnVDRlNVNkJSNEo5UThsRmkxU0xRUzB4cGhicVNFRjdzN1BMSnFYZFdWZlhiRHlDeWRqZUh4VUNYYmxZWUFPMzRYckdBLVlyYXoyVjMtNDF2aE4yZXV2SzF1ZmJSOW5jLWFveS16V1BvaFhH0gHjAUFVX3lxTE5XcEw2bFg4MDBLcl8zT2NFWmtDWlhlME1CdGN6ZmZoWkVxbnZZZ0J4VFNCNnRpZlFyZkU5TlRZMnhFclNLMVExYV9PYXo3Qk9hZEp5Z0tUcVljZ1pjXzBJRDMyMHY4QzdSSXRJVUwxU0kzWTJHZExCQmZZVFlnMVBveS10OVBGSGJsRGdkZ1UyWElCWmtqb1lmNkJtcE1Nd2pTQjdoVnlFYkVUT01ZR2Q4cUNsZmE4RVNGNGtqcjZfVzRfMnJURXNnZmNPN25HNGF5NlFYSENaalVxcGx2b3RmYkIw?oc=5",
+   "publisher": "The Hindu",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Can Ladakh’s new wildlife safaris to spot snow leopards balance conservation and tourism?    The Hindu "
+  },
+  {
+   "title": "Five cheetah cubs born at Kuno National Park on New Year’s Day; population rises to 68",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZnJCUEtxVjhLME01UFFNZWVLbnhTR09jZW00aV9YSDV1QmJkVENtX09IZGZCTm1IVTdMYlpwRzZOcHZmMUVBMmsyZjlhRnhJdk9TemFGV3M3Vng1Q1MzMXNSUjUxeFhyTHhBVU05MWRWMzBhZjYwSFZPNlFicHAwNEsyeWJwbElKWDlyRzBpVkFoX0hpN3JaRl94X2NhakI0emsxSG9yVTdpUTZJeHJNbzNpLXAwdXpJSjdYVEpTQTk1QkhxX3F4Y2JhR0lvWlJzVjBpOWFOblVmMmYzUlZxa0VCMFdHQ21R?oc=5",
+   "publisher": "ANI News",
+   "feed_occurrences": 5,
+   "feed_count": 5,
+   "description_excerpt": " Five cheetah cubs born at Kuno National Park on New Year’s Day; population rises to 68    ANI News "
   }
  ],
  "unmapped_review_file": "data/unmatched-review.json",
  "direct_source_breakdown": {
   "configured": 52,
-  "successful": 49,
-  "mapped_pre_dedupe": 232
+  "successful": 48,
+  "mapped_pre_dedupe": 159
  },
  "publisher_by_editorial_region": {
   "africa": {
    "configured": 6,
    "successful": 6,
-   "mapped_pre_dedupe": 47,
+   "mapped_pre_dedupe": 17,
    "feeds": [
     {
      "source": "direct/AllAfrica West Africa",
      "status": "ok",
-     "mapped_pre_dedupe": 11
+     "mapped_pre_dedupe": 1
     },
     {
      "source": "direct/AllAfrica East Africa",
      "status": "ok",
-     "mapped_pre_dedupe": 20
+     "mapped_pre_dedupe": 8
     },
     {
      "source": "direct/AllAfrica Central Africa",
      "status": "ok",
-     "mapped_pre_dedupe": 10
+     "mapped_pre_dedupe": 8
     },
     {
      "source": "direct/AllAfrica Southern Africa",
      "status": "ok",
-     "mapped_pre_dedupe": 4
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/Africa Arguments",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/The Conversation Africa",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 0
     }
    ]
   },
@@ -469,12 +470,12 @@
   "europe": {
    "configured": 2,
    "successful": 2,
-   "mapped_pre_dedupe": 1,
+   "mapped_pre_dedupe": 0,
    "feeds": [
     {
      "source": "direct/The Conversation France",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/The Conversation España",
@@ -486,7 +487,7 @@
   "global": {
    "configured": 6,
    "successful": 6,
-   "mapped_pre_dedupe": 3,
+   "mapped_pre_dedupe": 1,
    "feeds": [
     {
      "source": "direct/Global Voices English",
@@ -511,7 +512,7 @@
     {
      "source": "direct/Mongabay Global",
      "status": "ok",
-     "mapped_pre_dedupe": 2
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/Inter Press Service Headlines",
@@ -522,23 +523,23 @@
   },
   "international": {
    "configured": 11,
-   "successful": 11,
-   "mapped_pre_dedupe": 94,
+   "successful": 10,
+   "mapped_pre_dedupe": 68,
    "feeds": [
     {
      "source": "direct/BBC World",
      "status": "ok",
-     "mapped_pre_dedupe": 10
+     "mapped_pre_dedupe": 14
     },
     {
      "source": "direct/BBC Science",
      "status": "ok",
-     "mapped_pre_dedupe": 5
+     "mapped_pre_dedupe": 7
     },
     {
      "source": "direct/BBC Business",
      "status": "ok",
-     "mapped_pre_dedupe": 0
+     "mapped_pre_dedupe": 2
     },
     {
      "source": "direct/Al Jazeera",
@@ -548,22 +549,22 @@
     {
      "source": "direct/The Guardian World",
      "status": "ok",
-     "mapped_pre_dedupe": 25
+     "mapped_pre_dedupe": 16
     },
     {
      "source": "direct/The Guardian Environment",
      "status": "ok",
-     "mapped_pre_dedupe": 2
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/DW World",
      "status": "ok",
-     "mapped_pre_dedupe": 3
+     "mapped_pre_dedupe": 1
     },
     {
      "source": "direct/France24",
-     "status": "ok",
-     "mapped_pre_dedupe": 21
+     "status": "failed",
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/NPR World",
@@ -608,8 +609,8 @@
   },
   "regional": {
    "configured": 17,
-   "successful": 15,
-   "mapped_pre_dedupe": 79,
+   "successful": 14,
+   "mapped_pre_dedupe": 66,
    "feeds": [
     {
      "source": "direct/ABC Australia",
@@ -624,7 +625,7 @@
     {
      "source": "direct/RNZ National",
      "status": "ok",
-     "mapped_pre_dedupe": 8
+     "mapped_pre_dedupe": 7
     },
     {
      "source": "direct/CBC World",
@@ -638,13 +639,13 @@
     },
     {
      "source": "direct/France24 FR",
-     "status": "ok",
-     "mapped_pre_dedupe": 17
+     "status": "failed",
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/France24 ES",
      "status": "ok",
-     "mapped_pre_dedupe": 18
+     "mapped_pre_dedupe": 20
     },
     {
      "source": "direct/DW Español",
@@ -674,7 +675,7 @@
     {
      "source": "direct/BBC Middle East",
      "status": "ok",
-     "mapped_pre_dedupe": 2
+     "mapped_pre_dedupe": 6
     },
     {
      "source": "direct/BBC Europe",
@@ -689,12 +690,12 @@
     {
      "source": "direct/Guardian Africa",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 2
     },
     {
      "source": "direct/Guardian Asia",
      "status": "ok",
-     "mapped_pre_dedupe": 5
+     "mapped_pre_dedupe": 3
     }
    ]
   },
@@ -717,17 +718,17 @@
   },
   "specialist": {
    "configured": 3,
-   "successful": 2,
-   "mapped_pre_dedupe": 1,
+   "successful": 3,
+   "mapped_pre_dedupe": 0,
    "feeds": [
     {
      "source": "direct/ReliefWeb Updates",
      "status": "ok",
-     "mapped_pre_dedupe": 1
+     "mapped_pre_dedupe": 0
     },
     {
      "source": "direct/UN News",
-     "status": "failed",
+     "status": "ok",
      "mapped_pre_dedupe": 0
     },
     {
@@ -739,15 +740,47 @@
   }
  },
  "geographic_mapping_review": {
-  "distinct_unmapped_titles": 615,
+  "distinct_unmapped_titles": 604,
   "high_repeat_unmapped_examples": [
    {
-    "title": "Health for All in 2026",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pTUdmZGdUR0h4alNvZ3FxX1AzNzEtcG9OTTZPMS1Ma1gwWENLYkl6dDJLMTltYkNwMlpsNUNiNm9tUzhWQmZ2NFRLT2wyYmI0RE5hR1VlZU0ySm50ckNrSDAzXy1HOW1K?oc=5",
-    "publisher": "www.pib.gov.in",
+    "title": "The state Of American healthcare in 2026: The growing divide between medical innovation and access to care",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbnFSamVkZHFoMjJyeWhISWJtODYzbWNicWZ1NGYzQ3EzMzIwUlI3VWYtWFFERXZtc0tYZ3B3a1pRal90aW5ZLWdlcl9YVWgzY2tWbVJ5d2tDdXpCZUx5eGNYS29oU2JXUmJRT2JCelNXOWpiblhhcjZSc2RYVmtfQlppX3A5bExwVWlEclZBeW5vMDFxWTNn?oc=5",
+    "publisher": "The American Bazaar",
+    "feed_occurrences": 9,
+    "feed_count": 9,
+    "description_excerpt": " The state Of American healthcare in 2026: The growing divide between medical innovation and access to care    The American Bazaar "
+   },
+   {
+    "title": "UAE announces distance learning from January 4 for schools and universities",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbm1HUm5kMmVDd3pVZnVZLW5Ld0JweGstZTlyODctZVpIZzhrdW5HdUxNWDkxdTZIb3QyTGFjaGpLVUwyZjk2Z3RtYmZlbkZmbmJEeElXTE13TTNkVjNnUDRsVTdWd2FfOTAxMl85Ykx6S3l6T1ZxZzY5bmtBbV80TzBWb1RtWnhvMm90MTFER2txeGdET0I4cVBIcXZoRmhTOW9uYWV2anp5OE9wSzFhZ0NYclBWX2s0VlHSAcwBQVVfeXFMUGZLdXBmcDNsWXl3bHNuU3p5cXVZRDd3SnhQX29HZWdjOElpQm1ZT0xPVUNZcG9WdjhLaDA0VTdsLS1ycFVCX1NtRElvYmhPS0JpZnpTNmlJeC1oYXZCdDA5ZkVwQXRPcDUxWl96clVfc1BJNnplVktraWMwdUNXaUl2NlRCV01GVDNBRUlEOHExVnZKWjNYS0VrWWVQak5sTmlaaDNNZVJDTnhjVURhaV9nZTI4aHI2OTJqRDN6bTZyRkVTZllzdXBDMWFo?oc=5",
+    "publisher": "Gulf News",
+    "feed_occurrences": 9,
+    "feed_count": 9,
+    "description_excerpt": " UAE announces distance learning from January 4 for schools and universities    Gulf News "
+   },
+   {
+    "title": "Ten challenges before Indian economy in 2027 as growth faces inflation and other hurdles",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGIyc0hsVWVnZHBnUkVFS0I5VGFJaFc3cTRWWHhibXNqR1EyUEt0ZDRJWi1iVGhScXRzTFlLTUFDTDNKWmFCd1dKR0U4MXZvWndhdWwwWnJIbHRnWlZFY1YzQ3M3UUxCbXlZQWdZX0RkWFFseDFXYWVmNS1DeUNESzJNcjNnU0QyTzdVZG1DMkpnUGM1R0RYWEFnVjQwRWpDb2Z0WHY5bTE0VllwTi1DNEhMazJTbm84cnBrVVlPcjAzVkxlT3I5WDR1UWlZbVdLSUJKbjd4RU9TSlM5OXpxYjFXY9IB6AFBVV95cUxNVEo5WGtHYVJXLUY4QTNXWTJCN1NnN01famRrNnRvTExyYloxWUVHVlJmTEpFVjB0OERGZTFoUGFxbGg4NUxVRWVIOXhPZWVqZ1FvazFuVFZZXzRuc0EzM1dwNDdhTl8zckhvem16RVZHbHRSaHotMlNyS0p2RXRqQURGUUhmcEVhSzNLTlFPaFhHbi05aXNndE5yQ2NHWFhnN2FSVGJYSGdpUy1rZUt4cUJ1ZzhGZUIyTzhabHNEXzZ6QlpRQ21SMk1vYUxMYTJweUZTRWZDbDViRFFQZDh2YlNZOFp6Zl9E?oc=5",
+    "publisher": "bfsi.economictimes.indiatimes.com",
+    "feed_occurrences": 9,
+    "feed_count": 9,
+    "description_excerpt": " Ten challenges before Indian economy in 2027 as growth faces inflation and other hurdles    bfsi.economictimes.indiatimes.com "
+   },
+   {
+    "title": "2027 academic year: Millions of learners from PP1 to university wait for Ruto’s free education promise",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUHA0Ymx0QThldXhsZVhPVFZBVVFmR1RuUXJ0S09ZcmlJczR1YU9GbFZHcWxybFVVbzBpZHRpVGlMR0FlWWF4WjFGVkVFVUdyM1pQRjNLMFZMSnZscEZYcDhXN1hldnpLbnNxeVd2dmlsRGt6N3NidXZINl9USGpOSmtqMk9uVUxPRGZqZnlTWnBBWExpRUtESE14MEtrNFRja1k3SVNHSU9ONEJiQXBrQVV3X2RDc3V5dVUyeThjNnVwWmhxNi1kbmpiTnpMQUktZUhZ?oc=5",
+    "publisher": "People Daily",
     "feed_occurrences": 8,
     "feed_count": 8,
-    "description_excerpt": " Health for All in 2026    www.pib.gov.in "
+    "description_excerpt": " 2027 academic year: Millions of learners from PP1 to university wait for Ruto’s free education promise    People Daily "
+   },
+   {
+    "title": "UAE Moves Schools and Universities to Online Learning",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xVjNUdkdTNjl0aHRwc0tvOFBKSXFHUTBGWTZZYnBhN01udjJ5dWpwNFNYTW5JYm10dDEzeWFrN0czaFJiRkp1dWNTSF8tWWpLbW1yY1ZfMjZlSnNLQmc?oc=5",
+    "publisher": "bsinews.id",
+    "feed_occurrences": 7,
+    "feed_count": 7,
+    "description_excerpt": " UAE Moves Schools and Universities to Online Learning    bsinews.id "
    },
    {
     "title": "Persons With Mental Illness Struggle To Find Community Living Options",
@@ -758,44 +791,12 @@
     "description_excerpt": " Persons With Mental Illness Struggle To Find Community Living Options    IndiaSpend "
    },
    {
-    "title": "Rapid developments in wiretapping scandal: Opposition ready to \"dissolve\" Parliament - Androulakis' shock plan",
-    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONklxd2dNMnhjLUtCQnVVZkVNS202SHBucVZCV3E3LXBnNFBINl8yWWs5LVd0QnhFLVQtRkZhcFNGc2FlQWRBZUswdW5YVUtWcXZZOXU4d2pJRGpQbjNUMmNPc0I2cmhrY09TWDBzTGJlb1piTVBVcURmZDBzTXgza0JNMlJ1VjlWaVMwNHlpdjhWcDRuVzBOaTNINUV0TmJlUEU4NXBRWUNIbl9pOXBSNmdhdDlmYlhxUTFTVTBjd2NLX2hCanIzVnd6amMxQjMtakoyYjdyemJ1TGhHUEZONFZUV2l5UjBzQldKbzdsLWZzSFNDZ0FTXzV4RUNtZjM5Z1JRNFZ5ZzR2clU?oc=5",
-    "publisher": "bankingnews.gr",
-    "feed_occurrences": 10,
-    "feed_count": 5,
-    "description_excerpt": " Rapid developments in wiretapping scandal: Opposition ready to \"dissolve\" Parliament - Androulakis' shock plan    bankingnews.gr "
-   },
-   {
-    "title": "How to grow a private college? These schools are doubling down on what's in demand.",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTnFUNFI4cE85OUZDQThQeWVNQTRMajJWc0hUdEtUOV9lNnR6NmpwSUdoN0lFMmFvUERZT2dKNVFPTWxNSGxLVmdzVTU3N1hSb1BFUU53QmFFUXptWk12TUV6WmhTYnlfc09IX1hDMTBKWkM4VUdPdkNIZ0ZGR3BCd0hBbTd4MXJsaVdMQmt4LUEwc1FqWGctdzJ1Tk1xMEMzZ2JEZE01SlRhYnc?oc=5",
-    "publisher": "The Business Journals",
-    "feed_occurrences": 10,
-    "feed_count": 5,
-    "description_excerpt": " How to grow a private college? These schools are doubling down on what's in demand.    The Business Journals "
-   },
-   {
-    "title": "Untangling the German election process",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GR196MnNJWXVmTEdhN01iMTl0TnlmOXhoaWxYdFY0QjVhaE5FYUpkRmcwV0FkRTl4dURnVDI5Z19hc3NzOWg5V0dodFRwVVNSQmQtYWpDTWlMd0x6TjJVdUZJMjNQMzTSAWdBVV95cUxORUFOM3ZBb3ZzdTVQQnYxdnFIbXd2cjdxZnM2ZWZ3azFHSFZmS1pSQWk1RHZCNG1sSFdzYUoyUkNvSzB4ZGp6WDFkWDR1ZlZDMkxWdlBZSklRQ1RHM2plbVpxRGpDcWpZ?oc=5",
-    "publisher": "DW.com",
+    "title": "2027, a pivotal election year that could radically alter Europe's face",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWVF0MmpJOUpIVHU5SzFFMkZvcTI3b3h1bW5nZXBmc2lEeHg4SW1HVW9IVE1JaUxEb2ZGeVJNM3NjcDdORm9RNUlxdXdyUnE5aXNEYndlaWxKMXZ1N3QzYzlMQkxpbXBkOG81WTZTczZqTXZkY0MzZW8yZzRJa3hiRDcwelJVTTBVZUUtN2tva25XaUtJcGpsdWhhelJMM3VtQ295ZTJsRUYzc2VjeGY4eHdSMExjN0ZqZjFvb2FTZG83UUxhRG5XS2xsVENzZm15VDdWU1FjTVFxdWs?oc=5",
+    "publisher": "Le Monde.fr",
     "feed_occurrences": 5,
     "feed_count": 5,
-    "description_excerpt": " Untangling the German election process    DW.com "
-   },
-   {
-    "title": "Outgoing Sánchez pushes EU budget showdown into new year",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKMlZsUjNRaVE1MGlQVFctVXJoc19yQ3ljd2lXUjBzVjVwNEk5a3VwSXJWaHYzMUpObXNNczJUeHFuQ1dwdUdoSjlrWHZzZmU0RVJzRHRjR1JZNlZtSVByMXhCSzd3aTZvTk50OW10ZFQ5anJTNW9WcXlZczhNQjA?oc=5",
-    "publisher": "EU Perspectives",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " Outgoing Sánchez pushes EU budget showdown into new year    EU Perspectives "
-   },
-   {
-    "title": "French parliament passes 2027 budget as no-confidence measures fail",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FbllTV0hyellHVTFZX3JkejRFcTRhQXlxRjB3T0hqYWhmVGd5NWJXdVpVLUFWdlM3UW9DdUs4Qy1TQ2ZNQUEtVHhBYw?oc=5",
-    "publisher": "AFP.com",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " French parliament passes 2027 budget as no-confidence measures fail    AFP.com "
+    "description_excerpt": " 2027, a pivotal election year that could radically alter Europe's face    Le Monde.fr "
    },
    {
     "title": "How Consequential Was 2026 for Europe, Really?",
@@ -806,12 +807,20 @@
     "description_excerpt": " How Consequential Was 2026 for Europe, Really?    Hungarian Conservative "
    },
    {
-    "title": "From Oct. 7 survivors to a record number of women: 7 ways Knesset members stand out",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONVB5LW1JczVtUjB0dUJNVGFNajRKeHJxU0lJYk9oVmluV1N1NlBVamd5c09vWHZPenU0bTZWWUVIMzI2Z3ZGNzBSTUpDSjZMOW5qYUx5dUxhN2hybExFYmI3V0NSYjNxQ2NRUUxDWFc3T3ROUkU2TjJGNkM3X2JEWm50cTdjNkhUeHFYU2ZQVk5valpPbGZjNDZOd2ZMNFRONnRIeE1IZFFmZGN5ZW9QejR2UHA1cENFeTI5a3g4Zw?oc=5",
-    "publisher": "The Forward",
+    "title": "Outgoing Sánchez pushes EU budget showdown into new year",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKMlZsUjNRaVE1MGlQVFctVXJoc19yQ3ljd2lXUjBzVjVwNEk5a3VwSXJWaHYzMUpObXNNczJUeHFuQ1dwdUdoSjlrWHZzZmU0RVJzRHRjR1JZNlZtSVByMXhCSzd3aTZvTk50OW10ZFQ5anJTNW9WcXlZczhNQjA?oc=5",
+    "publisher": "EU Perspectives",
     "feed_occurrences": 5,
     "feed_count": 5,
-    "description_excerpt": " From Oct. 7 survivors to a record number of women: 7 ways Knesset members stand out    The Forward "
+    "description_excerpt": " Outgoing Sánchez pushes EU budget showdown into new year    EU Perspectives "
+   },
+   {
+    "title": "Branden Leslie reviews 2026 parliament work and priorities",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMHZFRHRsdURpNVlZbXFnaFd4aXV3eUFCQWwyYlEyZjNfbFpkOXhpLTNqQzNFR2Q4VE5xclJvYzNCeUJuUlNxWlNBRjRpWnlpZGxLSEtlV3RrZ0FFUjE0dy0tZjR6OS1yV3NIVVBhcTB5SVViTks5aWUyaTFnbW1BcUFZc3p5NkV2ZDNNcUdJbEpWNS1iRmtJNUk5ei1NWWdC?oc=5",
+    "publisher": "PembinaValleyOnline",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " Branden Leslie reviews 2026 parliament work and priorities    PembinaValleyOnline "
    },
    {
     "title": "Premier: Government Will Block Attempts to Influence Election from Abroad",
@@ -822,28 +831,20 @@
     "description_excerpt": " Premier: Government Will Block Attempts to Influence Election from Abroad    TASR "
    },
    {
+    "title": "Irene Campbell calls for urgent ban on trophy hunting imports, citing ‘massively disappointing’ delay",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV0MyaUFuUVk5LVB5N2x3WlZMRVkza2xJMm9FOTk4Rm9lMEZsU2I1bHBzaXByRnJEckliczBRRHZoT2FwdnZSbVFxRFhvWjA3NlRuVXVwUlZvS2JJN0VLc3Y4YWMwbHQwSFhnWlU1QmZiaEJUOE5kYlJwUmZJb2NQTTU2WVpzVVk2SU04eC1YdmdmazNDbmFvMm5rajhCSm54bExTUEYwM0xfanFpcWNETkpxNl9YZU40ak5sVnZnU2VMVVVJaXc?oc=5",
+    "publisher": "www.labourhome.co.uk",
+    "feed_occurrences": 5,
+    "feed_count": 5,
+    "description_excerpt": " Irene Campbell calls for urgent ban on trophy hunting imports, citing ‘massively disappointing’ delay    www.labourhome.co.uk "
+   },
+   {
     "title": "The Rakyat Are Not Stupid: Decoding the \"126 vs. GE16\" Political Noise",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR3piUUhKR1N1UnlDNEY5OFUxYTB2REFEQVRHUC1xRXVWVlQxNTd4blVyRVpjaHlNa1g4dTlVcjBPeVg3NmRnZ20tWlFKSnB2YWhCdE5BWE9UQXNYeWZOTG54TWpXLUhvVHl3TDRkSjlULTFIWEpPcGNqMVhWdzNJTHJrZTNuQ2lNNjE4UWUtSDlrOVVfQ1ZmQ1hSeGU4S2o5OFNXOGtuaER6QjA?oc=5",
     "publisher": "Newswav",
     "feed_occurrences": 5,
     "feed_count": 5,
     "description_excerpt": " The Rakyat Are Not Stupid: Decoding the \"126 vs. GE16\" Political Noise    Newswav "
-   },
-   {
-    "title": "How Europe’s march to the right could shape 2027",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZUdyaGJFY0thUGREOEJrTlpUN1NlT1I2SkVlT1RVYTlWakNsaGthZ0toTEFGc1QzT2l1RjlibFNfVHRRcFJydDkzcVpiWFN2LUhCNFZRUzJyUkFkSFJBZU1abk1kUjBBTHotMFV6SDVJRnJFc3llQ3F4SVZoOXVnTjduWTdTUzk1N0pMeGZPVk1jTk1SQy1jbWtYamgtb0NjTXcxVUowQXp2Mk1iQ3c?oc=5",
-    "publisher": "The Independent",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " How Europe’s march to the right could shape 2027    The Independent "
-   },
-   {
-    "title": "Wales' 2026 political earthquake started in Caerphilly",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EdjVKbXFyVjZfaFhMZDFYeUFQd0ZsRU9qTmN4VHdWaWZHdDJTMmJfM1h6a09rcHNMLWJYMXJkaUJkd0lFTTU3dDB3WThPdWM3NllIcms3MnkyVUE?oc=5",
-    "publisher": "BBC",
-    "feed_occurrences": 5,
-    "feed_count": 5,
-    "description_excerpt": " Wales' 2026 political earthquake started in Caerphilly    BBC "
    },
    {
     "title": "Uncertain election date: the President of the Republic awaits Meloni. No to caretaker governments",
@@ -854,12 +855,12 @@
     "description_excerpt": " Uncertain election date: the President of the Republic awaits Meloni. No to caretaker governments    la Repubblica "
    },
    {
-    "title": "Netanyahu draws accusations of incitement - The Arkansas Democrat-Gazette",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0U2MnRtdGMyR2NYUVVQQW9tV2V2Z2oydHYwd0hLdlZfT2JJV1R1bVJsYm53ODA2TFg4QzNEZ2FoemhjS19OZlR5Um01Y1MwLXlXVGxWQjZSVDhZLThDR2tyUEJ3VkRiVVhNbElBeUxhMDI0aEctUzVMZXdsZ3cyNXRMVWpoaElwZkpxaWExY3ByVnRJ?oc=5",
-    "publisher": "The Arkansas Democrat-Gazette",
+    "title": "Longer presidential terms will not solve governance problems – Bright Simons",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaXgxclhhS3JIaEpiWEZELTdadVJETjBGQWdRWERJVHEyeUFjc3phVkJ2TjRxZjJLYUhsM25HV3NaTzNTS0QyLU1uQzVHQjFVdE1BZy1uVHkzTXhtcW10T1RmOGNZM1czQ0JEV2YxQ2lVYmNiUVpvNDdOdmhFbXNwWE42Z3czZlhWUzRwSGpTUV8zUjNhcVVSMGw5aWZxY0Z3OWc5SUpR?oc=5",
+    "publisher": "MyJoyOnline",
     "feed_occurrences": 5,
     "feed_count": 5,
-    "description_excerpt": " Netanyahu draws accusations of incitement    The Arkansas Democrat-Gazette "
+    "description_excerpt": " Longer presidential terms will not solve governance problems – Bright Simons    MyJoyOnline "
    },
    {
     "title": "What Šoškić’s government’s economic programme will look like: liberal course tested by social promises",
@@ -878,12 +879,12 @@
     "description_excerpt": " Jamaat seeks to keep pressure on govt ahead of parliament session    Prothom Alo English "
    },
    {
-    "title": "2026 LGBTQ rights update: Bright spots in Europe despite far-right upsurge",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOXlkT3lscW1VZ2ExRDRENHFFS2lOOFpTMzYtSTNWSG8ycktteWc3b05ZM3FIZkRPY3p3YkF0cXdGR3U2VWFnbjkxbUEzZ19iWWw1dTdBeFlXS01wY2FOX0tIOGFLc3huWElicEw4b1JZd3VZa0w3YjVPb292bWFNTk9DbThfb3BpLTNGMU0xUWpiS2tRUUdmcWpLNVZzVzVna2E2WlVqUnM2UQ?oc=5",
-    "publisher": "Erasing 76 Crimes",
+    "title": "Parliamentary Affairs Minister describes Winter Session as productive and beneficial",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTVVWXdsZWRwc3MxVDhfYVI5M0dKaWxLQWVBNlpoanFMODdhSjNrZ2JYMDB3alE2a0Q3cVZoYllfc0FZdVZ3cFVUcE5DS0h4S2tfSmpTMjVwY29PNHI0QWRuRmFzNXVnNDZFV1JPWTB5Y05GdXFQWHM1Vk9CRlkwc3VJTFNLTHlzRjJnNC1PWGRIX1c3UGtVZFNLT2ZDRWgzb1Zhc1VBLWVXaEJ3X3dZ?oc=5",
+    "publisher": "News On AIR",
     "feed_occurrences": 5,
     "feed_count": 5,
-    "description_excerpt": " 2026 LGBTQ rights update: Bright spots in Europe despite far-right upsurge    Erasing 76 Crimes "
+    "description_excerpt": " Parliamentary Affairs Minister describes Winter Session as productive and beneficial    News On AIR "
    },
    {
     "title": "Nik Đeljošaj for \"Vijesti\": To the EU and through the transitional government:",
@@ -894,155 +895,151 @@
     "description_excerpt": " Nik Đeljošaj for \"Vijesti\": To the EU and through the transitional government:    vijesti.me "
    },
    {
-    "title": "Žugić is back at the helm of Žabljak, DPS accuses the government of violating procedure",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTGNhalNaYjlwVWY2aVEwMFEwalFrQ1dKcWdubllLdEJ3QThTRmpOT2E0eFc3VFVRODkzVENpY3VramthQzRaWUU0eUxtSHJ5ekF0QklfeXQ4al9LN2VxZllWZ0h5UE9Wc1RfeTBzVUczTF9Ib1NIczdvTnRlVzVpcExVRzlldDBKS29lT1RmLWxyeU5wS3BLdGZudmlMTTVOYjFVZ2NHdFhGcHNadERFbXJsa29RMGVYb3hIRTFxSdIBvwFBVV95cUxPTGNhalNaYjlwVWY2aVEwMFEwalFrQ1dKcWdubllLdEJ3QThTRmpOT2E0eFc3VFVRODkzVENpY3VramthQzRaWUU0eUxtSHJ5ekF0QklfeXQ4al9LN2VxZllWZ0h5UE9Wc1RfeTBzVUczTF9Ib1NIczdvTnRlVzVpcExVRzlldDBKS29lT1RmLWxyeU5wS3BLdGZudmlMTTVOYjFVZ2NHdFhGcHNadERFbXJsa29RMGVYb3hIRTFxSQ?oc=5",
-    "publisher": "vijesti.me",
+    "title": "Cabinet papers show 2011 was a year of winning a majority but with prospects of industrial action",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTEZXTUFwSkVmQ0FLTjlKTFVuaEY3UVhkM1ZRNnh1S1gxWkRtOTJSeFUtT0VGcVRZczNLd0FMcGp5eVVXTUZ5WkowcXp5VHFzT0Q5cjB2b21Ya0szNHFLWHo2aGxYMU1zeXFUV0VvYjFlQkVhQUk1VlRuM2Jfb2JmNTZnOE1jQ0ZibFc3alFvcEdpYklnOC1reUFmUmtPY0I2NUhHeW41T2lNaGFOLTE0SUtIMDRKUFBZWkJSOG5XYkktOFVZWk1j?oc=5",
+    "publisher": "Deadline News",
     "feed_occurrences": 5,
     "feed_count": 5,
-    "description_excerpt": " Žugić is back at the helm of Žabljak, DPS accuses the government of violating procedure    vijesti.me "
+    "description_excerpt": " Cabinet papers show 2011 was a year of winning a majority but with prospects of industrial action    Deadline News "
    }
   ],
   "country_label_concentration": {
    "largest_label": "Vietnam",
-   "largest_label_articles": 106,
-   "share_of_country_labelled_articles": 0.207
+   "largest_label_articles": 103,
+   "share_of_country_labelled_articles": 0.206
   },
   "note": "High concentration or unmapped examples require manual inspection; no automatic suppression, no inferred geolocation."
  },
  "publisher_network_contributions": {
-  "unique_direct_urls_not_in_google_sample": 200,
-  "unique_google_urls_not_in_direct_sample": 627,
+  "unique_direct_urls_not_in_google_sample": 130,
+  "unique_google_urls_not_in_direct_sample": 669,
   "urls_found_in_both_channels": 0,
   "warning": "URL comparisons underestimate syndication and Google News links often differ from publisher URLs; counts are not verified distinct real-world events",
   "direct_feed_unique_url_contributions": {
-   "The Guardian World": 25,
    "Al Jazeera": 24,
-   "France24": 21,
-   "AllAfrica East Africa": 20,
-   "France24 FR": 16,
-   "France24 ES": 14,
+   "France24 ES": 18,
+   "The Guardian World": 16,
+   "BBC World": 14,
    "ABC Australia": 12,
-   "AllAfrica West Africa": 11,
-   "BBC World": 10,
-   "AllAfrica Central Africa": 10,
-   "RNZ National": 8,
+   "AllAfrica Central Africa": 8,
+   "AllAfrica East Africa": 8,
+   "RNZ National": 7,
+   "BBC Science": 7,
    "BBC Brasil": 7,
-   "BBC Science": 5,
-   "Guardian Asia": 5,
+   "BBC Middle East": 6,
    "Mongabay Indonesia": 5,
-   "AllAfrica Southern Africa": 4,
    "NPR World": 4,
+   "Guardian Asia": 3,
    "BBC Asia": 3,
-   "DW World": 3,
-   "BBC Latin America": 2,
    "RNZ Pacific": 2,
-   "BBC Middle East": 2,
-   "Mongabay Global": 2,
-   "The Guardian Environment": 2,
-   "The Conversation Indonesia": 1,
-   "The Diplomat": 1,
+   "Guardian Africa": 2,
+   "BBC Latin America": 2,
+   "DW World": 1,
    "RNZ World": 1,
-   "ReliefWeb Updates": 1,
-   "Global Voices Spanish": 1,
-   "The Conversation Africa": 1
+   "AllAfrica West Africa": 1,
+   "The Conversation Indonesia": 1,
+   "BBC Business": 1,
+   "BBC Europe": 1,
+   "The Diplomat": 1,
+   "Global Voices Spanish": 1
   }
  },
  "coverage_overview": {
-  "country_labelled_articles": 513,
-  "country_labels_count": 78,
+  "country_labelled_articles": 499,
+  "country_labels_count": 73,
   "top_country_subjects": {
-   "Vietnam": 106,
-   "Israel": 69,
-   "Iran": 37,
-   "Ukraine": 35,
-   "India": 24,
-   "Cuba": 20,
-   "Nigeria": 14,
-   "China": 13,
-   "Colombia": 11,
-   "France": 10,
-   "Mexico": 8,
-   "Argentina": 8,
-   "Russia": 7,
+   "Vietnam": 103,
+   "Israel": 85,
+   "Iran": 53,
+   "India": 28,
+   "Ukraine": 25,
+   "Cuba": 19,
+   "Colombia": 14,
+   "Mexico": 13,
+   "Argentina": 11,
+   "China": 11,
    "Bangladesh": 7,
-   "Pakistan": 7,
-   "Canada": 6,
-   "Chile": 6,
-   "South Africa": 5,
-   "Ghana": 5,
-   "Malaysia": 5,
-   "Somalia": 4,
-   "Japan": 4,
-   "Uganda": 4,
-   "Guyana": 4,
-   "Sudan": 4,
-   "Malawi": 4,
-   "United States": 4,
-   "Ecuador": 4,
-   "Kenya": 4,
-   "New Zealand": 3
+   "Kenya": 6,
+   "United States": 6,
+   "Australia": 5,
+   "Pakistan": 5,
+   "Ecuador": 5,
+   "Nigeria": 4,
+   "Russia": 4,
+   "Spain": 4,
+   "Canada": 4,
+   "Chile": 4,
+   "Japan": 3,
+   "Guyana": 3,
+   "Uganda": 3,
+   "Thailand": 3,
+   "Fiji": 3,
+   "Kyrgyzstan": 2,
+   "Egypt": 2,
+   "New Zealand": 2,
+   "Malawi": 2
   },
-  "distinct_geographic_signal_centers": 234,
+  "distinct_geographic_signal_centers": 235,
   "warning": "Articles matched to cities/regions are not included in country-labelled counts; lack of mapped articles does not mean no news occurred"
  },
  "source_editions": {
   "US": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 141
+   "mapped_pre_dedupe": 140
   },
   "GB": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 128
+   "mapped_pre_dedupe": 140
   },
   "IN": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 140
+   "mapped_pre_dedupe": 132
   },
   "AU": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 126
+   "mapped_pre_dedupe": 139
   },
   "ZA": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 143
+   "mapped_pre_dedupe": 139
   },
   "NG": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 126
+   "mapped_pre_dedupe": 134
   },
   "PH": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 143
+   "mapped_pre_dedupe": 142
   },
   "CA": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 123
+   "mapped_pre_dedupe": 138
   },
   "BR": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 69
+   "mapped_pre_dedupe": 86
   },
   "MX": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 260
+   "mapped_pre_dedupe": 259
   },
   "KE": {
    "requests": 11,
    "successful": 11,
-   "mapped_pre_dedupe": 141
+   "mapped_pre_dedupe": 140
   }
  },
- "duplicates_removed": 962,
+ "duplicates_removed": 968,
  "gazetteer_entries": 1204,
  "contextual_alias_groups": 16,
  "global_gazetteer": {
@@ -1060,34 +1057,34 @@
   "retention_days": 90,
   "observations": [
    {
-    "at": "2027-01-02T06:30:02+00:00",
-    "mapped_articles": 810,
-    "geographic_signals": 368,
-    "feeds_ok": 170,
+    "at": "2027-01-02T14:05:36+00:00",
+    "mapped_articles": 780,
+    "geographic_signals": 356,
+    "feeds_ok": 169,
     "feeds_attempted": 173,
-    "rejected_matching_occurrences": 10,
+    "rejected_matching_occurrences": 4,
     "ambiguous_mapped_signal_count": 0
    }
   ],
   "latest": {
-   "at": "2027-01-02T06:30:02+00:00",
-   "mapped_articles": 810,
-   "geographic_signals": 368,
-   "feeds_ok": 170,
+   "at": "2027-01-02T14:05:36+00:00",
+   "mapped_articles": 780,
+   "geographic_signals": 356,
+   "feeds_ok": 169,
    "feeds_attempted": 173,
-   "rejected_matching_occurrences": 10,
+   "rejected_matching_occurrences": 4,
    "ambiguous_mapped_signal_count": 0
   },
   "recent_change": {
-   "baseline_at": "2027-01-02T06:30:02+00:00",
+   "baseline_at": "2027-01-02T14:05:36+00:00",
    "geographic_signals_delta": 0,
    "rejected_occurrences_delta": 0,
    "feed_successes_delta": 0
   },
   "rejected_place_labels_in_examples": {
-   "Union": 7,
    "David": 2,
-   "Forest": 1
+   "Forest": 1,
+   "Union": 1
   },
   "ambiguous_mapped_review": [],
   "limitations": [
